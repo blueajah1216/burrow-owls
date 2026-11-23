@@ -1,0 +1,81 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Symphony No. 70 in D major, Hob.I:70, was written by Joseph Haydn to mark the start of construction of a new opera house on the Eszterháza estate. It was premiered on December 18, 1779—one of the few Haydn symphonies whose exact date of the premiere is known."
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "The symphony is scored for flute, two oboes, bassoon, two horns, two trumpets, timpani and strings. The first draft had neither trumpet nor timpani parts; Haydn added those later."
+      ]
+    },
+    {
+      "heading": "I. Vivace con brio",
+      "paragraphs": [
+        "The first movement is a sonata-allegro form in time34 time, dominated by a motif established in the opening bars and consisting of two descending pairs of notes, firmly establishing the home key by using only notes in the D major triad.",
+        "The exposition is marked for repeat, as are the development and recapitulation. The development begins with a repetition of the exposition's ending, but on unison Cs in the woodwinds and strings. The Cs come as a surprise to the listener: the note does not appear at all in the exposition. The rest of the development consists mainly of sustained notes for the woodwinds and opening descending pairs of notes in three-part counterpoint in the strings. In the recapitulation, the second half of the first theme group is heard in canon."
+      ]
+    },
+    {
+      "heading": "II. Andante",
+      "paragraphs": [
+        "The second movement is a double variation canon in the form ABA1B1A2, beginning and ending in the minor. The minor episodes are in double-inverted counterpoint, while the major episodes are homophonic."
+      ]
+    },
+    {
+      "heading": "III. Allegretto",
+      "paragraphs": [
+        "The third movement returns to the major key in a minuet with trio.",
+        "As something of a surprise, fairly unusual in Haydn's symphonic minuets, \"a coda which is immensely affirmative\" is added for the da capo repeat of the minuet."
+      ]
+    },
+    {
+      "heading": "IV. Allegro con brio",
+      "paragraphs": [
+        "The final movement, in D minor, is structured in an ABABA form. The A section begins hesitantly with a five-note motif of repeated Ds, initially pianissimo, but quickly erupting into a \"triple [two-part] fugue of real power.\"",
+        "The B section is contrapuntal, with a singular theme somewhat based on the A section motif, and beginning with a fugue-like opening. This is developed at length and then winds down, leading to a short restatement of the A section and an even shorter restatement of the B section. The movement finishes with a playfully modified version of the A section in D major, ending on a single tonic note tutti. As all of the movements have the same tonic, the work is homotonal."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Symphony No. 70 (Haydn)",
+    "revision": 1361763297,
+    "date": "2026-06-29",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1361763297",
+    "history": "https://en.wikipedia.org/wiki/Symphony_No._70_(Haydn)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The symphonies — Esterházy recordings",
+      "performers": "Austro-Hungarian Haydn Orchestra",
+      "label": "Nimbus",
+      "source": "https://www.classical.net/music/recs/reviews/b/brl99925a.php",
+      "conductor": "Ádám Fischer",
+      "catalogue": "",
+      "date": "Original Nimbus releases 1987–2002",
+      "format": "Original CD / lossless reissues; avoid the MP3-disc compilation",
+      "interpretation_note": "Fischer’s complete survey is a consistent and characterful reference for Haydn’s orchestral world. Compare the rhetoric of a phrase, the weight of an accent and the timing of a surprise; the early symphonies reward attention to individual players as much as the familiar London works do.",
+      "sound_note": "Seek the original Nimbus CDs or a lossless reissue of these performances. Do not choose the inexpensive MP3-disc compilation as an audiophile source. The recordings span many years, so the balance varies: audition the room around the orchestra and the clarity of bass articulation on the specific volume containing the work."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The symphonies — Esterházy recordings",
+      "performers": "Austro-Hungarian Haydn Orchestra",
+      "label": "Nimbus",
+      "source": "https://www.classical.net/music/recs/reviews/b/brl99925a.php",
+      "conductor": "Ádám Fischer",
+      "catalogue": "",
+      "date": "Original Nimbus releases 1987–2002",
+      "format": "Original CD / lossless reissues; avoid the MP3-disc compilation",
+      "interpretation_note": "Fischer’s complete survey is a consistent and characterful reference for Haydn’s orchestral world. Compare the rhetoric of a phrase, the weight of an accent and the timing of a surprise; the early symphonies reward attention to individual players as much as the familiar London works do.",
+      "sound_note": "Seek the original Nimbus CDs or a lossless reissue of these performances. Do not choose the inexpensive MP3-disc compilation as an audiophile source. The recordings span many years, so the balance varies: audition the room around the orchestra and the clarity of bass articulation on the specific volume containing the work."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Ádám Fischer. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 400
+}

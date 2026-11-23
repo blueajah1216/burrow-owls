@@ -112,6 +112,51 @@ node music_history_build/verify_browser.cjs
 The route checks use an in-memory database and a mocked visitor counter. Browser
 screenshots go to `/private/tmp/music-history-qa/`.
 
+### Great Works
+
+`https://thegreatgallery.art/music/great-works` contains 700 curated repertoire
+selections by 98 composers, from medieval polyphony to living composers. Search
+and combine period, composer and ensemble/form filters; browsing is paginated.
+Each work has at least 200 words of attributed reference reading, composer
+context, performance history and separate interpretation and recorded-sound
+guides. Cycles can count as one selection. Release notes distinguish complete
+scores, suites, alternate scorings and remasters. These are research-based
+recommendations, not Gallery listening tests. Streaming links are deferred.
+
+The music landing page, history and shared music navigation link to the library.
+Works save to the existing private gallery using `music` IDs prefixed `work:`;
+there is no account/database migration. Runtime reads a cached small index and
+loads essays individually; it adds no public browsing SQL or external requests.
+Routes: `music_works.py`; templates/styles: `templates/music_works/` and
+`static/music_works/`. Restart workers after changing the checked-in JSON.
+
+`music_works_build/selection.json` fixes the published 700 IDs.
+`recordings.py` contains sourced, explicitly scoped release selections. The
+builder needs research-only `mwparserfromhell` (currently installed under
+`/private/tmp/great-works-python`); Flask has no new dependency. Research inputs
+and API caches stay outside git in `/private/tmp/great-works-research/`.
+Download the public-domain Open Opus work dump from
+`https://api.openopus.org/work/dump.json` to `/private/tmp/great-works-openopus.json`
+before collecting a fresh research cache. Preserve the checked-in texts and their
+revision links when merely updating a recording recommendation.
+
+```sh
+# Research only: fetch Open Opus input first; see research.py --help.
+.venv/bin/python music_works_build/research.py --direct
+.venv/bin/python music_works_build/research.py --composers
+.venv/bin/python music_works_build/build.py
+.venv/bin/python music_works_build/verify_works.py
+# With the isolated port-5058 preview running:
+node music_works_build/verify_browser.cjs
+```
+
+`build.py --draft` is an editorial research command that replaces the published
+index with the larger candidate pool. Always rebuild without `--draft` before
+QA or deployment. Do not commit unused draft essays. Work texts and composer
+excerpts retain Wikipedia revision/history attribution and CC BY-SA 4.0 terms;
+see `data/music_works/README.md` and the public about page. Open Opus metadata is
+public domain. Recording notes are original editorial writing.
+
 ### Concert data
 
 Data comes from per-presenter scrapers in `music_scrapers.py` (one function per source, registered with

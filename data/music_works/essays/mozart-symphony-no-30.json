@@ -1,0 +1,51 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Wolfgang Amadeus Mozart wrote Symphony No. 30 in D major, K. 202/186b in Salzburg, completing it on 5 May 1774.",
+        "The work is scored for two oboes, two horns and two trumpets in D (silent in the Andantino and Trio), timpani and strings, but the timpani part has been lost. There has been at least one attempt to reconstruct the timpani part.",
+        "The first movement is in sonata form and opens with a falling, dotted fanfare motif. A transitional section follows which contains a dialogue between violins and bass alternating between loud and soft dynamics and ending with a trill. The second theme a group of the sonata-form structure contains two sections. The first is a ländler scored for two violins against bass while the second is a minuet for the tutti featuring trills on almost every beat. The expositional coda returns to the ländler style. The development focuses on the minuet style with the phrase-lengths elongated. Following the recapitulation, the movement coda returns to this minuet and regularizes its phrase lengths before the final cadence. In the trio of the minuet, the first violin is syncopated an eighth note ahead of the accompaniment.",
+        "The finale starts with a falling dotted fanfare motif similar to the one that starts the opening movement. The answering phrase and the movement's second theme have a contradanse character."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Symphony No. 30 (Mozart)",
+    "revision": 1357644025,
+    "date": "2026-06-03",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1357644025",
+    "history": "https://en.wikipedia.org/wiki/Symphony_No._30_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "45 symphonies",
+      "performers": "Danish National Chamber Orchestra",
+      "label": "Dacapo",
+      "source": "https://dacapo-records.dk/en/recordings/mozart-45-symphonies",
+      "conductor": "Ádám Fischer",
+      "catalogue": "",
+      "date": "Complete set released 2013",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Fischer brings historically informed articulation to a modern-instrument ensemble. The complete survey makes it possible to follow Mozart’s developing orchestral imagination without changing the interpretive frame at every turn.",
+      "sound_note": "A modern complete-cycle option for comparing the placement of winds, string articulation and bass definition. The label identifies the Danish National Chamber Orchestra, not Fischer’s similarly named later Beethoven ensemble. Listen for the character of individual lines within the overall blend."
+    }
+  ],
+  "sound": [
+    {
+      "title": "45 symphonies",
+      "performers": "Danish National Chamber Orchestra",
+      "label": "Dacapo",
+      "source": "https://dacapo-records.dk/en/recordings/mozart-45-symphonies",
+      "conductor": "Ádám Fischer",
+      "catalogue": "",
+      "date": "Complete set released 2013",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Fischer brings historically informed articulation to a modern-instrument ensemble. The complete survey makes it possible to follow Mozart’s developing orchestral imagination without changing the interpretive frame at every turn.",
+      "sound_note": "A modern complete-cycle option for comparing the placement of winds, string articulation and bass definition. The label identifies the Danish National Chamber Orchestra, not Fischer’s similarly named later Beethoven ensemble. Listen for the character of individual lines within the overall blend."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Ádám Fischer. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 224
+}

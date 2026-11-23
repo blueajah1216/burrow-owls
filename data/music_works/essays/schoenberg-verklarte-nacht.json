@@ -1,0 +1,68 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Verklärte Nacht (Transfigured Night), Op. 4, is a string sextet in one movement composed by Arnold Schoenberg in 1899. Composed in just three weeks, it is considered his earliest important work. It was inspired by Richard Dehmel's poem of the same name and by Schoenberg's strong feelings upon meeting his future wife Mathilde Zemlinsky, who was the sister of his teacher, Alexander von Zemlinsky (1871–1942). Schoenberg and Zemlinsky married in 1901. The movement can be divided into five distinct sections which refer to the five stanzas of Dehmel's poem; however, there are no unified criteria regarding movement separation."
+      ]
+    },
+    {
+      "heading": "Poem",
+      "paragraphs": [
+        "Dehmel's poem (from 1896) describes a man and woman walking through a dark forest on a moonlit night. The woman shares a dark secret with her new lover: she bears the child of another man. The stages of Dehmel's poem are reflected throughout the composition, beginning with the sadness of the woman's confession, a neutral interlude wherein the man reflects upon the confession, and a finale reflecting the man's bright acceptance (and forgiveness) of the woman: \"O sieh, wie klar das Weltall schimmert! Es ist ein Glanz um alles her\" (See how brightly the universe gleams! There is a radiance on everything)."
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "Schoenberg, the 20th-century revolutionary and later inventor of the twelve-tone technique, is perhaps best known among audiences for this early tonal work. The piece derives its stylistic lineage from German late-Romanticism, as does the poem. Like his teacher Zemlinsky, Schoenberg was influenced by both Johannes Brahms and Richard Wagner and sought to combine the former's structural logic with the latter's harmonic language, evidenced in the work's rich chromaticism (deriving from Wagner's Tristan und Isolde) and frequent use of musical phrases which serve to undermine the metrical boundaries. Richard Swift has examined the various tonal relations in the work.",
+        "The work, a tone poem, consists of five sections which correspond to the structure of the poem on which it is based, with themes in each section being direct musical metaphors for the narrative and discourse found in the poem. As such, the piece is one of the earliest examples of program music written for a chamber ensemble.",
+        "The original score calls for two violins, two violas and two cellos. In 1917, Schoenberg produced an arrangement for string orchestra (a common practice at the time), and revised this version in 1943. There is also a version for piano trio by Eduard Steuermann. The string orchestra version is the one most often recorded and performed. The work has also served as the basis for several ballets."
+      ]
+    }
+  ],
+  "reception": [
+    "The work was premiered on 18 March 1902 in the Vienna Musikverein by the Rosé Quartet with Arnold Rosé and Albert Bachrich (violins), Anton Ruzitska (viola), and Friedrich Buxbaum (cello), extended by Franz Jelinek (second Viola) and Franz Schmidt (second cello).",
+    "The British premiere of the sextet was on 23 of January 1914 at the Bechstein Hall in the presence of the composer. It was played by the London String Quartet: Albert Sammons, Thomas Petre, Harry Waldo Warner and Warwick Evans, who were joined by James Lockyer on viola and Cedric Sharpe on cello.",
+    "The composer's first version for string orchestra received its premiere on 29 November 1916 in Prague, under the direction of Alexander von Zemlinsky. It received its British premiere in Newcastle upon Tyne in December 1924, conducted by Schoenberg's champion and former student Edward Clark.",
+    "Verklärte Nacht was controversial at its 1902 premiere. This was due to the highly advanced harmonic idiom, although Schoenberg did receive praise for his inventiveness. The work employs a richly chromatic language and often ventures far from the home key, though the work is clearly rooted in D minor. A particular point of controversy was the use of a single 'nonexistent' (that is, uncategorized and therefore unpermitted) inverted ninth chord, which resulted in its rejection by the Vienna Music Society. Schoenberg remarked \"and thus (the work) cannot be performed since one cannot perform that which does not exist\".",
+    "Some unfavorable reaction was also due to the use of Dehmel's poem as inspiration, questioning the viability of setting its themes to music, or being concerned about the situation of the woman in the story. The poem's content was considered improper for its failure to criticize (and possibly even its glorification of) premarital sex, and Schoenberg's lush harmonic treatment of the material further brought the work towards indecency in the minds of the Viennese."
+  ],
+  "source": {
+    "title": "Verklärte Nacht",
+    "revision": 1354483916,
+    "date": "2026-05-16",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1354483916",
+    "history": "https://en.wikipedia.org/wiki/Verkl%C3%A4rte_Nacht?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Schoenberg / Berg / Webern — Berlin recordings",
+      "performers": "Berliner Philharmoniker",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/schoenberg-berg-webern-herbert-von-karajan-13736",
+      "conductor": "Herbert von Karajan",
+      "catalogue": "",
+      "date": "2025 vinyl edition of earlier analogue performances",
+      "format": "Analogue stereo; CD/lossless and 2025 vinyl editions",
+      "interpretation_note": "Karajan’s sustained line places early Schoenberg within the late-Romantic orchestral tradition. Verklärte Nacht is the string-orchestra version; compare the original sextet before assuming the different scale is solely an interpretive choice.",
+      "sound_note": "The 2025 vinyl edition revisits the analogue Berlin recordings. Audition depth and the continuity of string tone in these dense scores; compare transfers at matched volume, retaining the original recording’s analogue character."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Schoenberg / Berg / Webern — Berlin recordings",
+      "performers": "Berliner Philharmoniker",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/schoenberg-berg-webern-herbert-von-karajan-13736",
+      "conductor": "Herbert von Karajan",
+      "catalogue": "",
+      "date": "2025 vinyl edition of earlier analogue performances",
+      "format": "Analogue stereo; CD/lossless and 2025 vinyl editions",
+      "interpretation_note": "Karajan’s sustained line places early Schoenberg within the late-Romantic orchestral tradition. Verklärte Nacht is the string-orchestra version; compare the original sextet before assuming the different scale is solely an interpretive choice.",
+      "sound_note": "The 2025 vinyl edition revisits the analogue Berlin recordings. Audition depth and the continuity of string tone in these dense scores; compare transfers at matched volume, retaining the original recording’s analogue character."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Herbert von Karajan. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 733
+}

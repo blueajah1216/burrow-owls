@@ -1,0 +1,82 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Joseph Haydn's Symphony No. 93 in D major, Hoboken I/93, is one of Haydn's twelve London symphonies (numbers 93–104). The symphony was completed in 1791 as one of the set of symphonies completed for his first trip to London. It was first performed at the Hanover Square Rooms in London on 17 February 1792.",
+        "Of the twelve London symphonies, No. 93 appears first in the Hoboken-Verzeichnis catalogue. However, it was likely the third to be composed of the set, after No. 96 in D major and No. 95 in C minor."
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "The symphony is scored for two flutes, two oboes, two bassoons, two horns, two trumpets, timpani and strings."
+      ]
+    },
+    {
+      "heading": "I. Adagio – Allegro assai",
+      "paragraphs": [
+        "The first movement is in sonata form: after an introduction follows an exposition that ends with a repeat sign, a development, a recapitulation and a coda.",
+        "The introduction is twenty measures long and marked \"Adagio\". It opens with the orchestra playing the tonic note, D, in unison, avoiding the establishment of the home key of D major with root-position harmony. The introduction then proceeds on an harmonic excursion, through the dominant (A major), a Neapolitan chord (Eflat major, built on G), a diminished seventh, the parallel minor (D minor), and the subdominant minor (G minor), before concluding with a dominant seventh chord.",
+        "After the dominant seventh chord, the main body of the movement, marked \"Allegro\", commences with the statement of the principal theme. The exposition then continues with a transitional passage before a secondary theme in the dominant, A major. The American musicologist A. Peter Brown compared the secondary theme to a Ländler.",
+        "The development involves significant re-working of a motif from the secondary theme. The motif is inverted, and passed through a series of remote keys. Unusually for a late Haydn work, the recapitulation involves few surprises. It reprises the principal and secondary themes in the tonic before a short coda."
+      ]
+    },
+    {
+      "heading": "II. Largo cantabile",
+      "paragraphs": [
+        "Towards the end of the second movement, the music gradually becomes slower and softer until an unexpected fortissimo bassoon \"fart\" brings the music back for the movement's closing. This shows Haydn's sense of humor—similar to the 2nd movement of the Surprise Symphony. Antony Hodgson identifies George Szell as a conductor who was not afraid to overdo \"the vulgarity of this joke\". Hodgson argues that \"if, in concert, none of the audience laughs, then the episode must have been underplayed.\""
+      ]
+    },
+    {
+      "heading": "III. Menuetto. Allegro",
+      "paragraphs": [
+        "The minuet proper has a ländler character. The minuet's trio is highly original and juxtaposes timpani-punctated fanfare outbursts with quieter passages scored only for strings."
+      ]
+    },
+    {
+      "heading": "IV. Finale: Presto ma non troppo",
+      "paragraphs": [
+        "Andreas Kluge in his liner notes for the recording by George Szell on Sony Classics, states that the oboe quotes from \"Viva La Liberta\", a section in the Act I Finale of Mozart’s Don Giovanni. This occurs at bar 292 but as the oboe simply plays a theme consisting of notes of a D major triad, and does not use the dotted rhythm employed by Mozart, it is not clear that this is a deliberate reference. Kluge also states that Haydn wrote in a letter to Maria Anna von Genzinger that he was not completely satisfied with the finale because he considered it weak compared to the first movement. He stated that he planned to revise it, but there is no evidence that any revision ever took place."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Symphony No. 93 (Haydn)",
+    "revision": 1354051711,
+    "date": "2026-05-14",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1354051711",
+    "history": "https://en.wikipedia.org/wiki/Symphony_No._93_(Haydn)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The symphonies — Esterházy recordings",
+      "performers": "Austro-Hungarian Haydn Orchestra",
+      "label": "Nimbus",
+      "source": "https://www.classical.net/music/recs/reviews/b/brl99925a.php",
+      "conductor": "Ádám Fischer",
+      "catalogue": "",
+      "date": "Original Nimbus releases 1987–2002",
+      "format": "Original CD / lossless reissues; avoid the MP3-disc compilation",
+      "interpretation_note": "Fischer’s complete survey is a consistent and characterful reference for Haydn’s orchestral world. Compare the rhetoric of a phrase, the weight of an accent and the timing of a surprise; the early symphonies reward attention to individual players as much as the familiar London works do.",
+      "sound_note": "Seek the original Nimbus CDs or a lossless reissue of these performances. Do not choose the inexpensive MP3-disc compilation as an audiophile source. The recordings span many years, so the balance varies: audition the room around the orchestra and the clarity of bass articulation on the specific volume containing the work."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The symphonies — Esterházy recordings",
+      "performers": "Austro-Hungarian Haydn Orchestra",
+      "label": "Nimbus",
+      "source": "https://www.classical.net/music/recs/reviews/b/brl99925a.php",
+      "conductor": "Ádám Fischer",
+      "catalogue": "",
+      "date": "Original Nimbus releases 1987–2002",
+      "format": "Original CD / lossless reissues; avoid the MP3-disc compilation",
+      "interpretation_note": "Fischer’s complete survey is a consistent and characterful reference for Haydn’s orchestral world. Compare the rhetoric of a phrase, the weight of an accent and the timing of a surprise; the early symphonies reward attention to individual players as much as the familiar London works do.",
+      "sound_note": "Seek the original Nimbus CDs or a lossless reissue of these performances. Do not choose the inexpensive MP3-disc compilation as an audiophile source. The recordings span many years, so the balance varies: audition the room around the orchestra and the clarity of bass articulation on the specific volume containing the work."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Ádám Fischer. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 543
+}

@@ -350,5 +350,7 @@ def init_music(app, db, ctx_fn):
 
     from music_history import register_history_routes
     register_history_routes(bp, ctx_fn)
+    from music_works import register_works_routes
+    register_works_routes(bp)
     app.register_blueprint(bp)
     return MusicEvent

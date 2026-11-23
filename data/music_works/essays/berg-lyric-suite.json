@@ -1,0 +1,74 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Alban Berg's Lyric Suite (1925–1926) is a six-movement string quartet using twelve-tone technique. Publicly dedicated to Alexander Zemlinsky (and quoting his Lyric Symphony), Berg secretly dedicated it to Hanna Fuchs-Robettin as program music about their romance and its dissolution. He arranged three of the movements as pieces for string orchestra in 1928."
+      ]
+    },
+    {
+      "heading": "Composition and analysis",
+      "paragraphs": [
+        "Theodor W. Adorno called the quartet \"a latent opera\". Redlich described \"the concealed vocality of the Lyric Suite\" despite having no knowledge of the setting of Baudelaire's De profundis clamavi in the finale movement, deciphered by Douglass M. Green from what Perle calls \"Berg's cryptic notations\".",
+        "Perle discovered a complete copy of the first edition annotated by Berg for his dedicatee, Hanna Fuchs-Robettin (Franz Werfel's sister, with whom Berg had an affair in the 1920s), later that year. Berg used the signature motif, A-B-H-F (in German notation, B means Bflat, while H means Bnatural), to combine Alban Berg (A. B.) and Hanna Fuchs-Robettin (H. F.). This is most prominent in the third movement. Berg also quotes a melody from Zemlinsky's Lyric Symphony in movement four which originally set the words \"You are mine own\". In the last movement, according to Berg's self-analysis, the \"entire material, the tonal element too... as well as the Tristan motif\" is developed \"by strict adherence to the 12-note series\"."
+      ]
+    },
+    {
+      "heading": "I. Allegretto giovale",
+      "paragraphs": [
+        "Pople adds a bar line to group the first and the last six pitches.",
+        "Whenever a given row-form is immediately repeated, a reversed coupling of the hexachords is employed to produce a secondary set. Berg had used the row previously, in 1925, in his first twelve-tone work, his second setting of \"Schliesse mir die Augen beide\"."
+      ]
+    },
+    {
+      "heading": "III. Allegro misterioso – Trio estatico",
+      "paragraphs": [
+        "In the third movement, the outer sections of the Allegro misterioso present the same music forwards and then backwards, while the Trio estatico, the B section of the ABA, is through-composed. Berg generates a characteristic rhythmic cell through partitioning the series into a seven-note chromatic segment and a complementary five-note motive from the remaining notes."
+      ]
+    },
+    {
+      "heading": "Version for string orchestra",
+      "paragraphs": [
+        "In 1928, Berg arranged the second, third and fourth movements of the Lyric Suite for string orchestra."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Lyric Suite (Berg)",
+    "revision": 1366063760,
+    "date": "2026-07-26",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1366063760",
+    "history": "https://en.wikipedia.org/wiki/Lyric_Suite_(Berg)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Schoenberg / Berg / Webern / Zemlinsky: complete string quartets",
+      "performers": "LaSalle Quartet; additional artists where required by the score",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/schoenberg-berg-webern-zemlinsky-string-quartets-164",
+      "conductor": "",
+      "catalogue": "4791977",
+      "date": "Collection issued 2013",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "The LaSalle Quartet’s sustained advocacy of the Second Viennese School makes these recordings central historical documents. Follow the continuity between late-Romantic phrasing and the increasingly concentrated gestures of the later works.",
+      "sound_note": "Choose lossless stereo from the identified 2013 collection. These are earlier recordings gathered together, not new 2013 sessions. Audition the four instruments’ shared acoustic and the audibility of inner parts at quiet dynamics; avoid making every isolated attack unnaturally prominent."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Schoenberg / Berg / Webern / Zemlinsky: complete string quartets",
+      "performers": "LaSalle Quartet; additional artists where required by the score",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/schoenberg-berg-webern-zemlinsky-string-quartets-164",
+      "conductor": "",
+      "catalogue": "4791977",
+      "date": "Collection issued 2013",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "The LaSalle Quartet’s sustained advocacy of the Second Viennese School makes these recordings central historical documents. Follow the continuity between late-Romantic phrasing and the increasingly concentrated gestures of the later works.",
+      "sound_note": "Choose lossless stereo from the identified 2013 collection. These are earlier recordings gathered together, not new 2013 sessions. Audition the four instruments’ shared acoustic and the audibility of inner parts at quiet dynamics; avoid making every isolated attack unnaturally prominent."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include LaSalle Quartet; additional artists where required by the score. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 344
+}

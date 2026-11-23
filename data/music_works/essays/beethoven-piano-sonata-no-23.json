@@ -1,0 +1,86 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Ludwig van Beethoven's Piano Sonata No. 23 in F minor, Op. 57 (colloquially known as the Appassionata, meaning \"passionate\" in Italian) is among the three famous piano sonatas of his middle period (the others being the Waldstein, Op. 53 and Les Adieux, Op. 81a); it was composed during 1804 and 1805, and perhaps 1806, and Beethoven dedicated it to cellist and his friend, Count Franz von Brunsvik. The first edition was published in February 1807 in Vienna.",
+        "Unlike the early Sonata No. 8, Pathétique, the Appassionata was not named during the composer's lifetime, but was so labelled in 1838 by the publisher of a four-hand arrangement of the work. Instead, Beethoven's autograph manuscript of the sonata has \"La Pasionata\" written on the cover, in Beethoven's hand.",
+        "One of his greatest and most technically challenging piano sonatas, the Appassionata was considered by Beethoven to be his most tempestuous piano sonata until the twenty-ninth piano sonata (known as the Hammerklavier). 1803 was the year Beethoven came to grips with the irreversibility of his progressive hearing loss.",
+        "An average performance of the entire Appassionata sonata lasts about twenty-five to twenty-seven minutes."
+      ]
+    },
+    {
+      "heading": "I. Allegro assai",
+      "paragraphs": [
+        "A sonata-allegro form in time128 time, the first movement progresses quickly through startling changes in tone and dynamics, and is characterised by an economic use of themes.",
+        "The main theme, in octaves, is quiet and ominous. It consists of a down-and-up arpeggio in dotted rhythm that cadences on the tonicized dominant, immediately repeated a semitone higher (in Gflat). This use of the Neapolitan chord (i.e. the flattened supertonic) is an important structural element in the work, also being the basis of the main theme of the finale.",
+        "As in Beethoven's Waldstein sonata, the coda is unusually long, containing quasi-improvisational arpeggios which span most of the early 19th-century piano's range. The choice of F minor becomes very clear when one realises that this movement makes frequent use of the deep, dark tone of the lowest F1 on the piano, which was the lowest note available to Beethoven at the time.",
+        "The total performance time of this movement is usually between and 11 minutes."
+      ]
+    },
+    {
+      "heading": "II. Andante con moto",
+      "paragraphs": [
+        "A set of variations in Dflat major, on a theme remarkable for its melodic simplicity combined with the use of unusually thick voicing and a peculiar counter-melody in the bass.",
+        "The fourth variation ends with a deceptive cadence containing the dominant 7th chord instead of the tonic that resolves to a soft diminished seventh on B marked (pianissimo), followed by a much louder diminished seventh, marked (fortissimo), at an octave higher that serves as a transition (without pause) to the finale.",
+        "The total performance time of this movement is about 6 to 8 minutes."
+      ]
+    },
+    {
+      "heading": "III. Allegro ma non troppo – Presto",
+      "paragraphs": [
+        "The total performance time of this movement is about 7 to 8 minutes with the repeats and about to 6 minutes without them."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 23 (Beethoven)",
+    "revision": 1380300889,
+    "date": "2026-10-14",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380300889",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._23_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano sonatas — Tonhalle cycle",
+      "performers": "András Schiff, piano",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/product/ludwig-van-beethoven-the-piano-sonatas-volume-i-andras-schiff/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Recorded live in Zürich, 2004–06",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s live Zürich cycle treats the sonatas as an evolving musical language. Follow the conversation between the hands and the relation of a movement’s opening gesture to what follows. The complete cycle is distributed across eight volumes.",
+      "sound_note": ""
+    },
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano; Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 467
+}

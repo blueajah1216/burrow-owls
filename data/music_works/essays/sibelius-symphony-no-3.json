@@ -1,0 +1,82 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Symphony No. 3 in C major, Op. 52, is a three-movement work for orchestra written from 1904 to 1907 by the Finnish composer Jean Sibelius.",
+        "The first recording featured the Finnish conductor Robert Kajanus and the London Symphony Orchestra, for the His Master's Voice label in June 1932."
+      ]
+    },
+    {
+      "heading": "Composition",
+      "paragraphs": [
+        "The Third Symphony represents a turning point in Sibelius's symphonic output. His First and Second symphonies are grandiose Romantic and patriotic works. The Third, however, shows a distinct, almost Classical desire to contain the largest amount of musical material in the fewest possible melodic figures, harmonies, and durations. This musical economy is most apparent in the first movement, almost reminiscent of Beethoven in its clear and cleanly developed sections. A typical performance of the whole symphony runs slightly under 30 minutes."
+      ]
+    },
+    {
+      "heading": "I. Allegro moderato",
+      "paragraphs": [
+        "The symphony opens with a strident and rhythmic melody in the celli and double basses, after the announcement of which the brass and the remaining strings enter in turn. The C–Fsharp tritone, which plays such an important role in both this and the next symphony, is clearly articulated and emphasised as early as the beginning of bar 15 by a rinforzando marking.",
+        "A lilting, almost folk-like flute solo gives way to a horn call over brush-like strings in the first of three major climaxes in the first movement.",
+        "After this rush of sound, the gentle serenity of the opening is recalled by the celli once again, but this time in a more vulnerable and sostenuto manner in the more remote key of B minor.",
+        "From this point, the music gently winds down. Then, a succession of woodwind instruments recall the second cello melody over soft string scales, which repeatedly recall the opening of the movement. The tension grows and finally explodes into the opening theme, underscored by timpani, the violins playing over a pulsating cushion of brass-and-woodwind chorales and offbeat pizzicatos in the cellos. The flute theme is once again recalled, and the second cello theme is re-stated by the entire orchestra; played in the string section, the timpani and woodwind provide rhythmic material while more brass chorales are sustained throughout the section.",
+        "this dichotomy is then finally resolved (for the time-being) by a single plagal cadence in C (F major, then C major)."
+      ]
+    },
+    {
+      "heading": "II. Andantino con moto, quasi allegretto",
+      "paragraphs": [
+        "The opening of the second movement is a nocturne. The first section almost waltzes out of the pervading darkness, but, in a constrained manner, the music refuses to do so.",
+        "Commentators disagree over exactly what form the structure of this movement represents; however the four appearances of the theme with developmental episodes suggest a kind of rondo. After the extended introduction, a brief moment of lightness gives way to the string section taking over the theme, with comments from woodwinds and horns. The music is propelled to the end by perpetual cello pizzicatos, and then the second movement ends in several string pulses in which the tune is still almost recognizable."
+      ]
+    },
+    {
+      "heading": "III. Moderato",
+      "paragraphs": [
+        "The last movement is really two movements compacted into a single finale. Sibelius described it as \"the crystallisation of ideas from chaos\". The opening contains thematic fragments from previous material and of material yet to come.",
+        "A hushed, tense scherzo breaks into a chorale (with a prominent C–Fsharp tritone) which is repeated several times.",
+        "The coda brings the chorale-type theme into greater and greater expanses, until the symphony concludes in a compendium of the chorale theme and a rush of string figures and woodwind scales. The cadence brings the piece to an almost abrupt halt with a single, arpeggiated C major triad in the brass."
+      ]
+    }
+  ],
+  "reception": [
+    "Coming between the romantic intensity of Sibelius's first two symphonies and the more austere complexity of his later symphonies, it is a good-natured, triumphal, and deceptively simple-sounding piece. The symphony's first performance was given by the Helsinki Philharmonic Society, conducted by the composer, on 25 September 1907. In the same concert, his suite from the incidental music to Belshazzar's Feast, Op. 51, was also performed for the first time. It is dedicated to the British composer Granville Bantock, an early champion of his work in the UK."
+  ],
+  "source": {
+    "title": "Symphony No. 3 (Sibelius)",
+    "revision": 1369358712,
+    "date": "2026-08-14",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369358712",
+    "history": "https://en.wikipedia.org/wiki/Symphony_No._3_(Sibelius)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete symphonies — Lahti cycle",
+      "performers": "Lahti Symphony Orchestra",
+      "label": "BIS",
+      "source": "https://www.naxos.com/CatalogueDetail/?id=BIS-CD-1286-88",
+      "conductor": "Osmo Vänskä",
+      "catalogue": "BIS-CD-1286/88",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Vänskä’s Lahti cycle helped establish an especially influential modern Sibelius viewpoint. Compare the precision of rhythmic detail, the treatment of sustained pedals and the way small motifs build a much larger musical form. These are the Lahti performances, not the later Minnesota cycle.",
+      "sound_note": "A CD-era stereo reference whose interest lies in the orchestral presentation rather than a format badge. Audition the low-level wind detail, the position of the brass and the sense of space around sustained strings. Later high-resolution Minnesota releases are different performances."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete symphonies — Lahti cycle",
+      "performers": "Lahti Symphony Orchestra",
+      "label": "BIS",
+      "source": "https://www.naxos.com/CatalogueDetail/?id=BIS-CD-1286-88",
+      "conductor": "Osmo Vänskä",
+      "catalogue": "BIS-CD-1286/88",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Vänskä’s Lahti cycle helped establish an especially influential modern Sibelius viewpoint. Compare the precision of rhythmic detail, the treatment of sustained pedals and the way small motifs build a much larger musical form. These are the Lahti performances, not the later Minnesota cycle.",
+      "sound_note": "A CD-era stereo reference whose interest lies in the orchestral presentation rather than a format badge. Audition the low-level wind detail, the position of the brass and the sense of space around sustained strings. Later high-resolution Minnesota releases are different performances."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Osmo Vänskä. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 677
+}

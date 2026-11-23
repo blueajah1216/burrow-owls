@@ -1,0 +1,88 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Sonata No. 25 in G major, Op. 79, was composed by Ludwig van Beethoven in 1809. It is alternatively titled \"Cuckoo\" or \"Sonatina,\" and it is notable for its shortness. A typical performance lasts only about nine minutes. The work is in three movements: a fast-paced Presto alla tedesca, a slower Andante, and a lively Vivace."
+      ]
+    },
+    {
+      "heading": "Analysis",
+      "paragraphs": [
+        "It is one of Beethoven's shortest sonatas with an approximate performance time of only nine minutes, if Beethoven's prescribed repeats are all observed. It is also the shortest of all his sonatas with a three movement structure."
+      ]
+    },
+    {
+      "heading": "I. Presto alla tedesca",
+      "paragraphs": [
+        "The first movement opens forcefully with a three-note motif (G–B–G) heard frequently throughout the movement. The second theme group in D major is based on fast scale and arpeggio passages and leads very swiftly into the forceful codetta. A few hesitant octave notes are played before the exposition repeats. The entire exposition is about 35 seconds long (without the repeat).",
+        "The development section dominates this movement, being approximately 60 seconds long. It features frequent modulation as well as themes borrowed and fragmented from the exposition including the opening three note motive which is heard in the form of left-hand crossovers. This motive starts on E major, then moves on to B major seventh and later to C minor followed by G seventh, ending in a strange Eb major, Bb seventh combination. The recapitulation snaps the listener back to the home key forcefully with its opening three-note motif, then proceeds to repeat the exposition entirely in the home key.",
+        "The development and recapitulation together are enclosed in a second, longer repeat mark.",
+        "As a final touch, the coda features the main theme played in G major in the left hand with a treble clef, then the theme again in A minor in the right hand with bass accompaniment, then again with comedic acciaccatura inserted. The recapitulation and coda together take up approximately another minute.",
+        "The whole movement with the exposition repeated lasts approximately three minutes. If the second repeat prescribed by Beethoven, encompassing the development and recapitulation, is observed, this brings the total performance time to around four and a half minutes."
+      ]
+    },
+    {
+      "heading": "II. Andante",
+      "paragraphs": [
+        "The andante movement, in G minor, uses a tranquil theme in time98 time, quite uncommon in Beethoven's works, and a gentle, light atmosphere to present contrast to the ecstatic first movement. It is about two and a half minutes long."
+      ]
+    },
+    {
+      "heading": "III. Vivace",
+      "paragraphs": [
+        "The finale movement is the most playful and the shortest at barely two minutes long. The movement is constructed in rondo form (ABACA′ and a coda), with a two-part theme and contrasting episodes in key (B) and in rhythm (C). A very brief coda brings this quick, lighthearted sonata to a brisk end. Beethoven later uses the chord progression found at the beginning of the A section to start his Sonata No. 30. A comparison of the two pieces gives a dramatic illustration of how Beethoven's piano-writing developed in the 11 years that intervened between the two sonatas. The Op. 109 theme is altogether subtler and subject to dramatic twists that lead the listener into quite unexpected harmonic territory."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 25 (Beethoven)",
+    "revision": 1353627413,
+    "date": "2026-05-11",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1353627413",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._25_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano sonatas — Tonhalle cycle",
+      "performers": "András Schiff, piano",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/product/ludwig-van-beethoven-the-piano-sonatas-volume-i-andras-schiff/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Recorded live in Zürich, 2004–06",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s live Zürich cycle treats the sonatas as an evolving musical language. Follow the conversation between the hands and the relation of a movement’s opening gesture to what follows. The complete cycle is distributed across eight volumes.",
+      "sound_note": ""
+    },
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano; Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 515
+}

@@ -1,0 +1,65 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Franz Schubert's Piano Sonata in A minor, D 784 (posthumously published as Op. 143), is one of Schubert's major compositions for the piano. Schubert composed the piano sonata in February 1823, perhaps as a response to his illness the year before. It was however not published until 1839, eleven years after his death. It was given the opus number 143 and a dedication to Felix Mendelssohn by its publishers.",
+        "The D 784 sonata, Schubert's last to be in three movements, is seen by many to herald a new era in Schubert's output for the piano, and to be a profound and sometimes almost obsessively tragic work."
+      ]
+    },
+    {
+      "heading": "I. Allegro giusto",
+      "paragraphs": [
+        "This movement, in the tonic key of A minor, employs a new, sparse piano texture not found in Schubert's previous works: indeed, over one-fifth of the movement is in bare octaves. Additionally, Schubert also offers a new method of temporal organization to the movement (its tempo and rhythm), and he very unusually does not use much modulation.",
+        "The first subject's half-note rhythm, with some dotted notes, is related to the first subject of the D 625 sonata. The \"sigh motive\" first encountered in bars 2 and 4, minim quaver (with an accented first note), plays a very important role throughout the movement, both in its accentuation (on the downbeat) and its rhythm (abruptly breaking off on a short note). The proliferation of this motive means that rhythm is of key importance for a pianist to maintain coherence throughout the movement. Melodically, the first subject is based around the resolution of the dissonance D–E (scale4–scale5) and the falling third C–A. Bar 9 transfers this rhythm to the bass, and uses repeated plagal cadences (iv-i) to evoke the atmosphere of a funeral march. At b.26 the first subject returns, now in fortissimo and being followed by parallel chords in dotted rhythms suggesting the French overture – but still ending abruptly on an eighth note on a weak beat.",
+        "The transition (b.47) to the second subject is accomplished by accelerating the descending-third motive, now Bb–G, and then reinterpreting the Bb as A and resolving it to B to prepare the arrival of E major, the dominant major, the key where the second subject will be cast (unusual for a minor-key movement). A victorious passage then follows, firmly establishing E major, and seen by Eva Badura-Skoda to express the rhythm and sentiment of the words \"Non confundar in aeternam\" (\"I shall not perish in eternity\") from the Te Deum. The calm, hymn-like second subject then follows, is thematically related to the first subject in rhythm and melody. It contains the same downbeat accentuation, although the abrupt breaking off on a short note is not encountered until the subject begins to break into distinct registers at b.75 (it is nevertheless suggested throughout by the portato indication), allowing sudden fortissimo intrusions in the minor and firmly reestablishing the sigh rhythm. The second subject area is shorter than normal for Schubert movements, which Brian Newbould speculates as being due to its creating \"such an illusion of space in [its] scarcely-varied somnambulistic tread\".",
+        "The development section (b.104ff) is based on various incarnations of the first subject, the second subject, and the dotted rhythm that first appeared at b.27. The key oscillates between the submediant (F major, the key of the Andante), and the subdominant (D minor, which has previously appeared at b.34ff). The recapitulation (b.166ff) is a varied repeat of the exposition, but forgoes the dramatic transition passage that appears at b.47ff at the exposition in favour of a pianissimo resolution of Eb (D) and C as part of a fully harmonized augmented sixth to the tonic of A major: Robert S. Hatten notes that, in comparison to the \"heroic\" and \"willful\" transition in the exposition, the recapitulation's transition (b.213ff) is \"miraculous\", and it ties into the even calmer mood of the second subject this time. The calmness of the second subject is further ensured by the triplets that only now appear to lessen the impact of the downbeat accent, and the fortissimo intrusions are now followed by diminuendos that suggest that the tragic weight of the sonata is being resolved in this passage.",
+        "A coda concludes the movement at b.260ff, based on the \"heroic\" transition in the exposition, therefore restoring what was initially excluded from the recapitulation. The long-short rhythm then reappears on a tonic pedal in contrasting high and low registers from b.278ff, suggesting once again the calmness of the second theme; but the rude interruption by the descending third in fortissimo at b.286–9 (albeit now C–A) suggest that this calmness may prove to be only temporary."
+      ]
+    },
+    {
+      "heading": "II. Andante (in F major)",
+      "paragraphs": [
+        "Leo Black has commented that Schubert made use of the same rhythm of the 1818 song \"An den Mond, in einer Herbstnacht\" in this sonata's slow movement. In addition, Black has noted that Schubert made a musical allusion in the slow movement of the Arpeggione Sonata to the D. 784 sonata."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata in A minor, D 784 (Schubert)",
+    "revision": 1382121464,
+    "date": "2026-10-26",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382121464",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_in_A_minor,_D_784_(Schubert)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Piano sonatas, impromptus & other piano works",
+      "performers": "András Schiff, piano",
+      "label": "Decca",
+      "source": "https://www.deccaclassics.com/de/katalog/produkte/schubert-piano-sonatas-impromptus-2809",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Decca collection reissued 2011",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s Decca survey offers a modern-piano reference for Schubert’s long melodic spans and sudden harmonic changes. Compare how a return to familiar material can feel altered by everything that has happened in between.",
+      "sound_note": "Use the Decca studio cycle named here, rather than assuming that Schiff’s later fortepiano recordings are the same performances. Audition singing treble against bass resonance, and allow the quietest passages enough playback level to retain their harmonic detail."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Piano sonatas, impromptus & other piano works",
+      "performers": "András Schiff, piano",
+      "label": "Decca",
+      "source": "https://www.deccaclassics.com/de/katalog/produkte/schubert-piano-sonatas-impromptus-2809",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Decca collection reissued 2011",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s Decca survey offers a modern-piano reference for Schubert’s long melodic spans and sudden harmonic changes. Compare how a return to familiar material can feel altered by everything that has happened in between.",
+      "sound_note": "Use the Decca studio cycle named here, rather than assuming that Schiff’s later fortepiano recordings are the same performances. Audition singing treble against bass resonance, and allow the quietest passages enough playback level to retain their harmonic detail."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 818
+}

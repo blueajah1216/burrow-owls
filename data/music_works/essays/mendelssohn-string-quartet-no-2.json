@@ -1,0 +1,64 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The String Quartet No. 2 in A minor, Op. 13, was composed by Felix Mendelssohn in 1827. Written when he was 18 years old, it was, despite its official number, Mendelssohn's first mature string quartet."
+      ]
+    },
+    {
+      "heading": "Composition",
+      "paragraphs": [
+        "Mendelssohn wrote the quartet a few months after the death of Ludwig van Beethoven, and the influence of Beethoven's late string quartets (written only shortly before and some of which had not even been published when Mendelssohn started his composition) is evident in this work. Beethoven's late works received a lukewarm reception at best, and many – including Mendelssohn's own father Abraham – agreed with composer Louis Spohr that they were an \"indecipherable, uncorrected horror\". Mendelssohn, however, was fascinated by them: he studied all the scores he could obtain and included several allusions to Beethoven's quartets in Opus 13. But more than being simply a homage to his great predecessor, Mendelssohn's quartet takes the implications of Beethoven's late quartets – above all their suggestions of cyclic formal organization – and develops them in radically new directions.",
+        "As a unifying motif, Mendelssohn included a quotation from his song \"Ist es wahr?\" ('Is it true?', Op. 9, no. 1) – \"Is it true that you wait for me in the arbour by the vineyard wall?\" – composed a few months earlier. Mendelssohn includes the title of the song in the score of the quartet, recalling the title Beethoven wrote on the last movement of his Op. 135 string quartet \"Muss es sein?\" (Must it be?). But, unlike the introspective, existential quality of Beethoven's quartet, Mendelssohn's work is passionate and richly romantic. \"...This quartet, relying heavily on compositional techniques of late Beethoven, links Classical form to Romantic expression,\" writes Lucy Miller."
+      ]
+    },
+    {
+      "heading": "Analysis",
+      "paragraphs": [
+        "The three-note motif from \"Ist es wahr?\", presented in an opening Adagio in the key of A Major, establishes the cyclic form of the quartet; derivatives of the motif appear in all four of the movements, and the opening theme concludes the quartet. After the Adagio introduction, the quartet breaks into a tumultuous Allegro Vivace in Sonata form in A minor. \"You will hear its notes resound in the first and last movements, and sense its feeling in all four\" wrote Mendelssohn to a friend. So the quartet, which is mostly in minor keys, and is primarily minor in character, opens and closes in a major key – a rather daring departure from standard quartet-writing practice of the time. Many writers have seen a resemblance to Beethoven's Op. 132 quartet: that quartet, also, has an opening adagio, then a first theme built of running sixteenth notes and a lyrical passage, which is loosely akin to an inversion of Mendelssohn's theme.",
+        "The Adagio movement has a middle slow, fugal section which is modelled after the fugal middle section of the slow movement of Beethoven's Op. 95. The subjects of both fugues are sinuous melodies that slide down chromatically, moving from viola to second violin and then to the other voices. Like the Beethoven model, the fugue goes through a series of increasingly complex variations with cross-rhythms in the different instruments.",
+        "The Intermezzo movement opens with a light, gossamer theme which is Mendelssohn's signature style. The lilting theme in the first violin, with pizzicato accompaniment in the other instruments, recalls the A Midsummer Night's Dream Overture and scherzo movements from many of Mendelssohn's chamber works.",
+        "The final movement of Beethoven's Op. 132 quartet is a prototype for the opening of Mendelssohn's last movement: it begins with a cadenza interlude in the first violin, leading into a fast, melodic movement with a driving bass line in the cello which is similar to the cello part of Op. 132."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "String Quartet No. 2 (Mendelssohn)",
+    "revision": 1356007574,
+    "date": "2026-05-25",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1356007574",
+    "history": "https://en.wikipedia.org/wiki/String_Quartet_No._2_(Mendelssohn)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete string quartets & octet",
+      "performers": "Emerson String Quartet; expanded/overdubbed ensemble in the Octet",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.emersonquartet.com/album/mendelssohn-the-complete-string-quartets-winner-of-2-grammy-awards-including-best-chamber-music-performance",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Collection released 2005",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "The Emerson survey places Mendelssohn’s mature quartets beside youthful works and the Octet. It is a useful reference for the connection between virtuoso ensemble playing and a remarkably assured sense of form.",
+      "sound_note": "Audition the clarity of rapid exchanges and the physical scale of the quartet. The Octet uses a different recording construction from a single quartet performance; the source explains the ensemble’s expanded presentation. Compare texture and musical continuity as well as apparent precision."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete string quartets & octet",
+      "performers": "Emerson String Quartet; expanded/overdubbed ensemble in the Octet",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.emersonquartet.com/album/mendelssohn-the-complete-string-quartets-winner-of-2-grammy-awards-including-best-chamber-music-performance",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Collection released 2005",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "The Emerson survey places Mendelssohn’s mature quartets beside youthful works and the Octet. It is a useful reference for the connection between virtuoso ensemble playing and a remarkably assured sense of form.",
+      "sound_note": "Audition the clarity of rapid exchanges and the physical scale of the quartet. The Octet uses a different recording construction from a single quartet performance; the source explains the ensemble’s expanded presentation. Compare texture and musical continuity as well as apparent precision."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Emerson String Quartet; expanded/overdubbed ensemble in the Octet. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 608
+}

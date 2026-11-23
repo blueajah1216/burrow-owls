@@ -1,0 +1,55 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The musicologist Wolfgang Plath, after critically analysing the autograph score of all five of Mozart's violin concertos, discovered that the last two digits of the date on each had been tampered with. According to Plath, all dates were altered to read 1780 at some point, and subsequently changed back to 1775 later. Using evidence displayed in the handwriting and watermarks, Plath argued that the latter date was most likely correct for the last four concertos, but he refuted the claim of K. 207 being written in the same year; he proposed that the work, instead, originally bore a date of 1773.",
+        "The reason for the composition of the violin concertos is generally uncertain, although it is evident that the composer performed them in public on several occasions. Contrary to the erroneous statement that implies otherwise, they could not have been written for Antonio Brunetti, the concertmaster of the Salzburg court orchestra, due to the fact that (as observed by Zaslaw) the violinist only assumed the post in 1776.",
+        "Zaslaw also addresses the Kolb issue. This is in reference to a violin concerto mentioned by Wolfgang's father, Leopold, in a letter from August 1778, reading: \"the concerto you [Wolfgang] wrote for Kolb\". This refers to Salzburg violinist Franz Xaver Kolb, who is recorded to have performed said concerto to great success in September 1777 and July 1778. The identity of the concerto that Kolb performed has been speculated by scholars, as there are no specific details regarding the work on which musicologists can build upon. It was proposed by Carl Bär in 1963 that the spurious violin concerto, K. 271a was the mentioned work performed by Kolb, and has ergo been given the nickname the Kolb Concerto. The authenticity of the work has been doubted and dismissed by several Mozart experts, and was excluded in the first edition of the Köchel catalogue.",
+        "Daniel E. Freeman has recently brought to light new evidence that supports the dating of April 1773, when Mozart had just returned to Salzburg from Italy, where he maintained close contacts with his close friend Josef Mysliveček, one of the most prominent composers of violin concertos in Italy at the time.",
+        "The most striking connection between the first concerto of Mozart and the work of Mysliveček is the opening theme of Mozart's first movement, which appears to be quoted directly from Mysliveček’s Violin Concerto No. 1 in D major, a work that was certainly written earlier, since it appears for sale in the Breitkopf catalog of 1769. The absence of a rondo finale in the original version of Mozart’s concerto is consistent with preferences throughout Europe in the early 1770s (by the time Mozart’s later concertos were written, rondo finales had started to become common). The formal scheme of the fast movements conforms precisely to a distinctive formal scheme that is standard in all of Mysliveček’s violin concertos. Passages for the soloist accompanied only by two violins in this Mozart concerto was a trait of Mysliveček’s violin concertos likely picked up from his contact with Giuseppe Tartini in Padua in the late 1760s.",
+        "The concerto is full of intricate passage work with running sixteenth notes and characterized generally by high spirits. Its simpler, less developed style in comparison to Mozart's Violin Concertos Nos. 2-5 serves as another likely confirmation of its earlier composition. The composer's abilities had advanced markedly between 1773 and 1775. Multi-work recordings of Mozart's violin concertos often omit his first violin concerto, since it reveals a musical inspiration less compelling than in the others.",
+        "The Rondo in Bflat, K. 269, for violin and orchestra, also is connected to this concerto. It was intended to replace the finale movement and was composed to fulfil the recommendation of Antonio Brunetti, a violinist in Salzburg at the time. It was obviously composed to \"modernise\" the concerto in light of the new trend for rondo finales in solo concertos during the mid-1770s.",
+        "Nonetheless, typically the concerto is performed with the original finale and the K. 269 Rondo remains a separate concert piece."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Violin Concerto No. 1 (Mozart)",
+    "revision": 1381992590,
+    "date": "2026-10-25",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381992590",
+    "history": "https://en.wikipedia.org/wiki/Violin_Concerto_No._1_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The five violin concertos",
+      "performers": "Isabelle Faust, violin; Il Giardino Armonico",
+      "label": "Harmonia Mundi",
+      "source": "https://www.harmoniamundi.com/wp-content/uploads/pdf/mozart-violin-concertos-HMC902230.31-en.pdf",
+      "conductor": "Giovanni Antonini",
+      "catalogue": "HMC 902230.31",
+      "date": "Released 2016",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Faust and Antonini bring a historically informed instrumental perspective to all five concertos. Compare articulation, ornament and the interaction between soloist and ensemble with a larger modern-instrument account.",
+      "sound_note": "A modern period-instrument recording for auditioning the solo violin’s place in a clearly differentiated ensemble. Listen to the body of the strings, the character of wind entries and the acoustic space between phrases. A lighter orchestral texture should still have physical presence."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The five violin concertos",
+      "performers": "Isabelle Faust, violin; Il Giardino Armonico",
+      "label": "Harmonia Mundi",
+      "source": "https://www.harmoniamundi.com/wp-content/uploads/pdf/mozart-violin-concertos-HMC902230.31-en.pdf",
+      "conductor": "Giovanni Antonini",
+      "catalogue": "HMC 902230.31",
+      "date": "Released 2016",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Faust and Antonini bring a historically informed instrumental perspective to all five concertos. Compare articulation, ornament and the interaction between soloist and ensemble with a larger modern-instrument account.",
+      "sound_note": "A modern period-instrument recording for auditioning the solo violin’s place in a clearly differentiated ensemble. Listen to the body of the strings, the character of wind entries and the acoustic space between phrases. A lighter orchestral texture should still have physical presence."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Giovanni Antonini. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 672
+}

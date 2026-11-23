@@ -1,0 +1,56 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Dmitri Shostakovich's String Quartet No. 3 in F major, Op. 73, was composed in 1946. He wrote most of it between May and August of 1946 at his summer home in Kellomäki (presently known as Komarovo). The quartet was premiered in Moscow by the Beethoven Quartet, to which it is dedicated, in December 1946."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "Rudolph Barshai arranged the piece for chamber symphony (Op. 73a). It calls for flute, oboe, English horn, clarinet, bassoon, harp, and strings. It adds winds for tonal colour in the style of Shostakovich's symphonies."
+      ]
+    }
+  ],
+  "reception": [
+    "Shostakovich originally provided programmatic subtitles for each movement, but retracted them immediately after the Beethoven Quartet's 1946 premiere. The consensus among music history scholars is that he did so because tying each movement directly to a topic was too limiting, or because of worries about backlash from Soviet society, particularly the Union of Soviet Composers. The subtitles, translated from their original Russian, are as follows:The first movement is in sonata allegro form. The first theme appears in the first violin in F major, accompanied by the other three instruments. It includes each of the twelve tones of the chromatic scale and is echoed by the cello. The second theme, in E minor, is stated in the first violin as well and is imitated and transformed by the second violin, viola, and cello. The development lasts over 100 measures and pulls its material mainly from the first theme, beginning with a fugue that starts with the first theme and devolves into dissonance. After a brief recapitulation, which includes the second theme not in the tonic but in B minor, the cello takes over the closing theme. The coda arrives with an acceleration and crescendo, borrowing the main theme as its material, and the movement abruptly closes with a first violin harmonic and pizzicato in the other voices."
+  ],
+  "source": {
+    "title": "String Quartet No. 3 (Shostakovich)",
+    "revision": 1352973128,
+    "date": "2026-05-07",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1352973128",
+    "history": "https://en.wikipedia.org/wiki/String_Quartet_No._3_(Shostakovich)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete string quartets",
+      "performers": "Emerson String Quartet",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/shostakovich-the-string-quartets-emerson-977",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "The Emerson cycle is a significant modern comparison across the quartets. Listen for how the musicians distinguish a private, almost speech-like exchange from a collective public gesture, and how repeated figures change meaning through emphasis and pacing.",
+      "sound_note": "A quartet cycle to audition for the relationship between individual detail and ensemble weight. Compare the grain of soft bowing, the physical location of a pizzicato note and the continuity of the room around the group. Use the original performance lineage when comparing later reissues."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete string quartets",
+      "performers": "Emerson String Quartet",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/shostakovich-the-string-quartets-emerson-977",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "The Emerson cycle is a significant modern comparison across the quartets. Listen for how the musicians distinguish a private, almost speech-like exchange from a collective public gesture, and how repeated figures change meaning through emphasis and pacing.",
+      "sound_note": "A quartet cycle to audition for the relationship between individual detail and ensemble weight. Compare the grain of soft bowing, the physical location of a pizzicato note and the continuity of the room around the group. Use the original performance lineage when comparing later reissues."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Emerson String Quartet. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 304
+}

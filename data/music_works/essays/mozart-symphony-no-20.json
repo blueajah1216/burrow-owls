@@ -1,0 +1,58 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Symphony No. 20 in D major, K. 133, was composed by Wolfgang Amadeus Mozart in July 1772, when Mozart was sixteen years old. This symphony is one of many written during the period Mozart stayed in Salzburg, between two trips to Italy. Compared to other symphonies Mozart wrote in this period, the scoring is extravagant, featuring two trumpets in addition to the standard oboes, horns, and strings. The key of D major, which is a key often reserved for ceremonial music, is well suited to the presence of these trumpets."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "The symphony is scored for one flute, two oboes, two horns, two trumpets and strings.",
+        "The first movement, in D major and time44 time, is written in sonata allegro form, with the notable deviation of the recapitulation being the mirror image of the exposition. That is, the recapitulation starts with the second theme, and Mozart waits until the very end to unveil the return of the first theme. He does so by first bringing the theme in softly with the strings, then repeating with the strings now doubled by the trumpets.",
+        "The second movement, in A major and time24, features strings with a solo flute, which typically doubles the first violin one octave higher. The violins play with mutes throughout the movement, and the bass part is played pizzicato. These features, in combination, give the movement a delicate texture.",
+        "The minuet in D major starts boldly. A more subdued trio in G major written primarily for strings (with a bit of oboe).",
+        "The fourth movement, also in D major, is a long dance in time128 time cast in sonata-allegro form. Though Mozart himself did not label the tempo of the fourth movement, the character of the piece and the standard symphonic form of the time indicates that Mozart probably intended the piece to go at an \"allegro\" tempo."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Symphony No. 20 (Mozart)",
+    "revision": 1376661103,
+    "date": "2026-09-25",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1376661103",
+    "history": "https://en.wikipedia.org/wiki/Symphony_No._20_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "45 symphonies",
+      "performers": "Danish National Chamber Orchestra",
+      "label": "Dacapo",
+      "source": "https://dacapo-records.dk/en/recordings/mozart-45-symphonies",
+      "conductor": "Ádám Fischer",
+      "catalogue": "",
+      "date": "Complete set released 2013",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Fischer brings historically informed articulation to a modern-instrument ensemble. The complete survey makes it possible to follow Mozart’s developing orchestral imagination without changing the interpretive frame at every turn.",
+      "sound_note": "A modern complete-cycle option for comparing the placement of winds, string articulation and bass definition. The label identifies the Danish National Chamber Orchestra, not Fischer’s similarly named later Beethoven ensemble. Listen for the character of individual lines within the overall blend."
+    }
+  ],
+  "sound": [
+    {
+      "title": "45 symphonies",
+      "performers": "Danish National Chamber Orchestra",
+      "label": "Dacapo",
+      "source": "https://dacapo-records.dk/en/recordings/mozart-45-symphonies",
+      "conductor": "Ádám Fischer",
+      "catalogue": "",
+      "date": "Complete set released 2013",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Fischer brings historically informed articulation to a modern-instrument ensemble. The complete survey makes it possible to follow Mozart’s developing orchestral imagination without changing the interpretive frame at every turn.",
+      "sound_note": "A modern complete-cycle option for comparing the placement of winds, string articulation and bass definition. The label identifies the Danish National Chamber Orchestra, not Fischer’s similarly named later Beethoven ensemble. Listen for the character of individual lines within the overall blend."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Ádám Fischer. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 308
+}

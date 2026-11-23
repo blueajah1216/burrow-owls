@@ -1,0 +1,63 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Nuper rosarum flores (\"Recently Flowers of Roses/The Rose Blossoms Recently\"), is a motet composed by Guillaume Dufay for the 25 March 1436 consecration of the Florence Cathedral, on the occasion of the completion of the dome built under the instructions of Filippo Brunelleschi. Technically, the dome itself was not finished until five months later, at which time a separate consecration was celebrated by Benozzo Federighi, the bishop of Fiesole, substituting for the newly appointed archbishop of Florence, Cardinal Vitelleschi. The title of the piece stems from the name of the cathedral itself: Santa Maria del Fiore, or St. Mary of the Flower. The opening lines refer to Pope Eugene IV's gift (a week before the dedication) of a golden rose to decorate the high altar.",
+        "It has been argued that the motet presents 'homographic' tenors and is therefore not an isorhythmic motet as it often classified, since there are no isorhythms in its compositional proceedings. The two tenors are notated as a mensural canon employing the rhythmic ratios 6:4:2:3. These appear to be derived from the proportions of Solomon's Temple, if not those of Florence's Cathedral as sometimes assumed. Regardless, the motet is striking for its synthesis of the older isorhythmic style and the new contrapuntal style that Dufay himself would explore further in the coming decades, as would successors such as Ockeghem and Josquin des Prez. The work has \"come to be treated as an icon in the history of Western musical culture\"."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "The two homographic tenors, which define the overall structural plan of the piece, are both based on a Gregorian cantus firmus melody taken from the introit for the consecration of churches, Terribilis est locus iste ('Awesome is this place', Genesis 28:17), a fifth apart and with different, interlocking rhythmic configurations. This double-tenor motet construction, which Dufay had used previously only in Ecclesie militantis in (probably) 1431, became a regular feature of his later motets, though Nuper rosarum flores is the sole example in which the tenor secundus draws on the same plainchant as the tenor primus.",
+        "Although the standard modern version of this chant has seventeen notes for the first four words, late medieval chant books such as the ones used in Florence in the early 15th century, have only fourteen notes. These fourteen notes are used as a canonic color in the two tenors, with an interlocking talea pattern (the rhythm patterns of the two tenor parts are different from each other) that totals 28 longa notes, of which the first 14 are rests. This interlocked pair of tenor parts is stated four times, following a diminution scheme in which the identical notation is interpreted under four different mensuration signs, first in tempus perfectum in integer valor (each longa transcribed as a 6/2 bar), then in tempus imperfectum in integer valor (transcribed as 4/2), then in tempus imperfectum diminutum (4/4), and finally in tempus perfectum diminutum (6/4), resulting in total length proportions of 6:4:2:3. This is unusual for isorhythmic motets, in which the sections normally become progressively shorter, but this proportional structure achieves its own equally effective balance. Moreover, the final isorhythmic section provides the usual drive to an accelerated finish by giving the upper voices the shortest note values in the piece. Each of the motet's four proportional sections has two sub-sections, suggesting even an eight-part structure. The first of these sub-sections includes just the two upper voices (bicinium), while the second not only is sung by all voices but also features the entry of the two instrumental tenor parts.",
+        "This large-scale plan contradicts the poetic structure of the text in the upper voices, which is divided into four strophes of seven lines, each consisting of either seven or eight syllables. The first two strophes describe the event being celebrated: \"recently roses bloomed in the bitter cold of winter, adorning the Church; today it will be consecrated by Pope Eugenius with holy hands and oils\". The last two strophes run together and are a prayer to the Virgin on behalf of the people of Florence."
+      ]
+    },
+    {
+      "heading": "Controversy",
+      "paragraphs": [
+        "The musicologist Charles Warren claimed that the proportional structure of the motet mimicked the proportions of Santa Maria del Fiore, the cathedral for whose consecration it was composed. However, David Fallows, Charles Turner, and others subsequently cast doubt on Warren's figures. Following these critiques, Craig Wright published a compelling refutation, demonstrating that Warren's analysis \"does violence to the architecture of the church\", and that the \"unique ratio 6:4:2:3, which governs Dufay's motet, is... in no way immanent, or even superficially apparent, in the design of the cathedral of Florence\". Instead, he concludes that Dufay's inspiration was the biblical passage 1 Kings 6:1–20, which gives the dimensions of the Temple of Solomon as 60 x 40 x 20 x 30 cubits."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Nuper rosarum flores",
+    "revision": 1346052520,
+    "date": "2026-03-29",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1346052520",
+    "history": "https://en.wikipedia.org/wiki/Nuper_rosarum_flores?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "O gemma, lux — isorhythmic motets",
+      "performers": "Huelgas Ensemble",
+      "label": "Harmonia Mundi",
+      "source": "https://www.harmoniamundi.com/wp-content/uploads/pdf/dufay-o-gemma-lux-HMG501700-en.pdf",
+      "conductor": "Paul van Nevel",
+      "catalogue": "HMG 501700 reissue",
+      "date": "Reissued 2011",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Van Nevel places the cathedral-dedication motet inside Du Fay’s larger isorhythmic practice. Follow the long structural repetitions and the different rates of motion in the parts, rather than expecting the text to move uniformly through the ensemble.",
+      "sound_note": "The lossless stereo edition is a revealing early-music reference. Audition the separation of sustained lower parts from the more active upper voices and the acoustic that joins them into a coherent ceremonial space."
+    }
+  ],
+  "sound": [
+    {
+      "title": "O gemma, lux — isorhythmic motets",
+      "performers": "Huelgas Ensemble",
+      "label": "Harmonia Mundi",
+      "source": "https://www.harmoniamundi.com/wp-content/uploads/pdf/dufay-o-gemma-lux-HMG501700-en.pdf",
+      "conductor": "Paul van Nevel",
+      "catalogue": "HMG 501700 reissue",
+      "date": "Reissued 2011",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Van Nevel places the cathedral-dedication motet inside Du Fay’s larger isorhythmic practice. Follow the long structural repetitions and the different rates of motion in the parts, rather than expecting the text to move uniformly through the ensemble.",
+      "sound_note": "The lossless stereo edition is a revealing early-music reference. Audition the separation of sustained lower parts from the more active upper voices and the acoustic that joins them into a coherent ceremonial space."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Paul van Nevel. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 791
+}

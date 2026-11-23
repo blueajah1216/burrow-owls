@@ -1,0 +1,85 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Symphony, Op. 21 was composed by Anton Webern between 1927 and 1928. It was his first twelve-tone orchestral work. The two-movement work lasts 10–20 minutes and contains Alpine topics, abstraction, and intricate musical form, including some fixed register. The Symphony was influenced by Gustav Mahler. Alexander Smallens conducted the world premiere at New York's Town Hall on 18 December 1929."
+      ]
+    },
+    {
+      "heading": "Historical background",
+      "paragraphs": [
+        "In 1926, Webern was pleading for financial assistance from his publisher, Emil Hertzka at Universal Edition (U.E.). By the end of 1927, however, he was pointing to a steady increase in performances of his works as evidence of growing recognition. Though still struggling financially, he viewed this gradual success as more meaningful than rapid fame and grew increasingly confident that his music would find its audience.",
+        "He was an alpinist whose favorite mountain was the Schneealpe, and he climbed it and the Hochschwab twice while writing the Symphony, summiting the former that July. He loved the quiet otherworldliness of the altitude and referred to these landscapes as \"up there\", a spiritual, utopian realm. He continued Mahler's practice of portraying Alpine stillness and spaciousness in his music.",
+        "After finishing the Symphony, Webern wrote to the poet Hildegard Jone on 6 August 1928. Replying to her suggestion that \"progress is made only inwards\", he concurred, \"I understand 'Art' to mean the faculty of bringing a thought into the clearest, simplest, i.e. 'most comprehensible' form.\" Pointing to previous masters like Beethoven, he continued, \" I have always only endeavoured to do exactly as they did: to represent as clearly as possible that which is given to me to say.\""
+      ]
+    },
+    {
+      "heading": "Orchestration",
+      "paragraphs": [
+        "Webern's Symphony is scored for clarinet, bass clarinet, two horns, harp, and strings without basses. Concurrently in 1928, he rescored the Six Pieces for Orchestra, Op. 6 (afterward, he wrote Alban Berg, it looked \"like an old Haydn score\"). The Symphony's wind section is limited to clarinets and horns. With their wide ranges and strong pastoral connections, they are often paired together. The horn is an archetypal symbol of wide Alpine space.",
+        "In the summer of 1929, the League of Composers offered him the windfall sum of $350 to premiere a chamber orchestra work by October. Unable to meet that deadline, he consulted with U.E. and offered the newly published Symphony. The League accepted, and he wrote them that the string parts, with their occasional solo passages, could be performed entirely solo or in multiples. After conducting the work himself, he wrote in his diary: \"Better with multiple strings.\""
+      ]
+    },
+    {
+      "heading": "Tone row",
+      "paragraphs": [
+        "Webern saw variations as \"the primeval form\" which yields \"the most comprehensive unity\". He pointed to the second Netherland school's use of canons as the simplest method of variation because \"everyone sings the same thing\", and a great deal of material can be generated through simple methods like reversing or inverting the melody. Almost the entire Symphony is a series of canons, turning it into a kind of \"essay in symmetry\".",
+        "He used the same tone row for both movements. The material is even more cohesive because the second half of the row is derived from the first, a technique he relied on extensively. The first six notes (hexachord) are transposed up a diminished fifth and reversed to generate the last six notes. These symmetries are part of what make the Symphony one of the most unified works of its type. Since it is a mirrored row, there are only 24 permutations instead of the usual 48."
+      ]
+    },
+    {
+      "heading": "Movements",
+      "paragraphs": [
+        "Webern's first sketch for the symphony is dated November–December 1927. He finished the variations in March 1928. He wrote a canonic Adagio as the second movement that summer. He began drafting the third movement in August but quickly abandoned it. While deciding to jettison the third movement, Webern found comfort in the models of Beethoven's two-movement piano sonatas and Bach's two-movement orchestral suites. He also decided to reverse the movements, putting the adagio before the variations."
+      ]
+    },
+    {
+      "heading": "I.",
+      "paragraphs": [
+        "The first movement consists of an inverted double canon with frequent palindromes. Webern's experience in vocal writing predisposed him to compose linear, song-like material. The first canon features lilting pastoral rhythms in the lower strings and Ländler-like horns. Webern's rhythms and orchestration for the second canon are less homogenous with ornaments, double stops, mutes, harmonics, pizzicati, and plucked harp. Eventually, the more chaotic second canon affects the character of the first. Because the fitful canon is so attenuated and broadly dispersed among the instruments and their registers, it is difficult to perceive.",
+        "Webern marshals his double canon into a rough, tempo-demarcated sonata form (exposition, mm. 1–26; development, mm. 25–44b; recapitulation, mm. 61–66). He introduces both themes simultaneously, repeats sections to recall early sonatas, and lets the second canon finish alone like a stretto. But his music often features several overlapping formal strategies, and scholars debate these labels' descriptive and explanatory power in particular."
+      ]
+    }
+  ],
+  "reception": [
+    "Alexander Smallens and the Orchestra of the League of Composers gave the world premiere at New York's Town Hall on 18 December 1929, meeting jeers. The New York Times Olin Downes wrote that the \"audience laughed it out of court\"."
+  ],
+  "source": {
+    "title": "Symphony (Webern)",
+    "revision": 1386450281,
+    "date": "2026-11-18",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386450281",
+    "history": "https://en.wikipedia.org/wiki/Symphony_(Webern)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Schoenberg / Berg / Webern — Berlin recordings",
+      "performers": "Berliner Philharmoniker",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/schoenberg-berg-webern-herbert-von-karajan-13736",
+      "conductor": "Herbert von Karajan",
+      "catalogue": "",
+      "date": "",
+      "format": "Analogue stereo; transfer editions vary",
+      "interpretation_note": "Karajan’s Berlin players bring a sustained orchestral sonority to Webern’s compressed symphony. Compare the continuity between isolated gestures with a leaner chamber-scale reading.",
+      "sound_note": "Choose the stereo transfer or the identified 2025 vinyl reissue. Quiet instrumental entries and the resonance between them are the revealing tests; raising the volume until every detail is equally prominent destroys the intended dynamic relationships."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Schoenberg / Berg / Webern — Berlin recordings",
+      "performers": "Berliner Philharmoniker",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/schoenberg-berg-webern-herbert-von-karajan-13736",
+      "conductor": "Herbert von Karajan",
+      "catalogue": "",
+      "date": "",
+      "format": "Analogue stereo; transfer editions vary",
+      "interpretation_note": "Karajan’s Berlin players bring a sustained orchestral sonority to Webern’s compressed symphony. Compare the continuity between isolated gestures with a leaner chamber-scale reading.",
+      "sound_note": "Choose the stereo transfer or the identified 2025 vinyl reissue. Quiet instrumental entries and the resonance between them are the revealing tests; raising the volume until every detail is equally prominent destroys the intended dynamic relationships."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Herbert von Karajan. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 841
+}

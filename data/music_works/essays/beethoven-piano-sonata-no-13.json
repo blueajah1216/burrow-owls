@@ -1,0 +1,92 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Piano Sonata No. 13 in Eflat major, Op. 27 No. 1, \"Quasi una fantasia\", is a sonata composed by Ludwig van Beethoven in 1800–01."
+      ]
+    },
+    {
+      "heading": "Composition and publication",
+      "paragraphs": [
+        "Beethoven was about 30 years old when he wrote the sonata. He had already made a name for himself in Vienna as pianist and composer and was beginning to explore alternatives to the classical-era compositional procedures that he had largely adhered to during the 18th century. The most famous works of his \"middle period\", often emphasizing heroism, were yet to come.",
+        "Beethoven's sketches for the first, second, and final movements survive, but the original autograph copy is lost. The sonata was published separately from its more famous companion, Op. 27 No. 2 (the \"Moonlight\" Sonata), but at the same time, by Cappi in Vienna; the first advertisements for the work appeared 3 March 1802. Both Op. 27 sonatas were originally titled Sonata quasi una fantasia.",
+        "The dedicatee of the work was (as was typical of the time) an aristocrat, Princess Josephine von Liechtenstein. Little is known of Beethoven's relationship with her."
+      ]
+    },
+    {
+      "heading": "Quasi una fantasia",
+      "paragraphs": [
+        "Grove Music Online translates the Italian title Sonata quasi una fantasia as \"sonata in the manner of a fantasy\". While we cannot know precisely why Beethoven used this description for the two Op. 27 sonatas, several explanations are available. In the case of the present work (though not its companion), the entire sonata is played continuously without pauses between movements, in the manner of most fantasias. The movements are not in the usual order for a sonata: the opening movement is a slow movement and the scherzo and slow movement are in inverted order. The first movement is not in sonata form, as is true for most sonatas. As Kenneth Drake has pointed out, the movements are in extreme contrast with each other, a common trait of the sections of a fantasia. Lastly, the appearance of a quotation from one movement within another (here, from the third movement within the fourth) is a form of freedom not ordinarily employed in classical sonatas."
+      ]
+    },
+    {
+      "heading": "I. Andante – Allegro – Andante",
+      "paragraphs": [
+        "The first movement is in five-part rondo form instead of sonata form, unusual for Beethoven. The tempo is slow, interrupted by a fast medial section in the submediant, C major."
+      ]
+    },
+    {
+      "heading": "II. Allegro molto e vivace",
+      "paragraphs": [
+        "The second movement is a scherzo and is in ternary form (the norm for scherzi). Beethoven specifically notates the first phrase to start in the second bar. The main theme consists of mostly quarter notes in parallel octaves. Inside the theme, the first 16 bars are repeated outside an 8-bar middle strain. When it returns following the trio section, the left hand plays staccato and the notes of the right hand part (still legato) are offset half a beat later. The movement includes a brief coda and concludes on the chord C major, a Picardy third."
+      ]
+    },
+    {
+      "heading": "III. Adagio con espressione",
+      "paragraphs": [
+        "The third movement is slow in tempo and features a lyrical, noble theme, set against an eighth note accompaniment (in the recapitulation, sixteenth notes). The movement does not conclude in its tonic key, but instead reaches a final cadenza (on the dominant seventh) that leads directly to the finale. The movement is brief and thus might be heard by some listeners as an introduction to the final movement rather than as an independent movement, as Jonathan Del Mar suggests."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 13 (Beethoven)",
+    "revision": 1361041578,
+    "date": "2026-06-25",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1361041578",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._13_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano sonatas — Tonhalle cycle",
+      "performers": "András Schiff, piano",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/product/ludwig-van-beethoven-the-piano-sonatas-volume-i-andras-schiff/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Recorded live in Zürich, 2004–06",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s live Zürich cycle treats the sonatas as an evolving musical language. Follow the conversation between the hands and the relation of a movement’s opening gesture to what follows. The complete cycle is distributed across eight volumes.",
+      "sound_note": ""
+    },
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano; Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 542
+}

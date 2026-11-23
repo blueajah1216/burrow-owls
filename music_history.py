@@ -10,7 +10,8 @@ from flask import abort, render_template, request
 
 
 def search_text(value):
-    return "".join(c for c in unicodedata.normalize("NFKD", value.casefold())
+    value = value.casefold().translate(str.maketrans({'ł': 'l', 'ø': 'o', 'æ': 'ae', 'œ': 'oe', 'đ': 'd'}))
+    return "".join(c for c in unicodedata.normalize("NFKD", value)
                    if not unicodedata.combining(c))
 
 

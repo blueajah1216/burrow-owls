@@ -1,0 +1,79 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The String Quartet No. 6 in Bflat major, Op. 18, No. 6, was written between 1798 and 1800 by Ludwig van Beethoven and published in 1801, and dedicated to Joseph Franz von Lobkowitz."
+      ]
+    },
+    {
+      "heading": "I. Allegro con brio",
+      "paragraphs": [
+        "This work begins with a sonata form. The first theme starts in Bflat major with a conversation between the first violin and the cello. After a little bit of back and forth, the second violin takes over the conversation from the cello. Then the piece modulates to the dominant of F major and then F minor for the second theme. After a repeat of the first and second themes, the development section starts in F major. It then shifts to D major and on to G minor and eventually returns to F major before shifting to Bflat for the recapitulation. This time around the second theme stays in Bflat."
+      ]
+    },
+    {
+      "heading": "II. Adagio ma non troppo",
+      "paragraphs": [
+        "The second movement is in Eflat major and starts with the first violin playing a lyrical melody in time24 time. The mood shifts with the move to a minor key and unexpected accents and silences. The viola and cello interject with an odd motif marked \"queste note ben marcato\"."
+      ]
+    },
+    {
+      "heading": "IV. La Malinconia",
+      "paragraphs": [
+        "The fourth movement is the crux of the piece and possibly the highlight of Op. 18. It is marked \"Questo pezzo si deve trattare colla più gran delicatezza\" (\"This piece is to be played with the greatest delicacy\".). The first section, in time24 time is marked Adagio and on one reading matches the \"Melancholy\" of the title. The second section marked \"Allegretto quasi allegro\" is in time38 time and is more sanguine. It is a fast and simple evocation of a Viennese ballroom or German country dance. This proceeds in contrast to the first section but eventually grinds to a halt on a fortissimo diminished chord. There follows a brief return of section 1 (10 bars) followed by a briefer return of section 2 (5 bars) (in A minor) followed by an ever briefer return of section 1 (only 2 bars).",
+        "This is followed by section 3, which is really a lengthier return of section 2, which starts in G and moves back to Bflat. A similar procedure can be found in Beethoven's piano concerto Op. 19 in the same key. In the last movement, the A section returns in G major rather than Bflat and modulates back to Bflat via the same chord progression as in this quartet. Also, the main themes of the movements share the same initial pulse (short note on the first beat followed by a longer accentuated note on the second beat in a triple metre)."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "String Quartet No. 6 (Beethoven)",
+    "revision": 1382453396,
+    "date": "2026-10-28",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382453396",
+    "history": "https://en.wikipedia.org/wiki/String_Quartet_No._6_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete string quartets",
+      "performers": "Takács Quartet",
+      "label": "Decca",
+      "source": "https://www.deccaclassics.com/en/catalogue/products/beethoven-string-quartets-takacs-quartet-612",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "An expressive modern-instrument reference across Beethoven’s early, middle and late quartet writing. Listen to the changing role of the first violin: leadership repeatedly gives way to argument, accompaniment and a more equal conversation.",
+      "sound_note": ""
+    },
+    {
+      "title": "Beethoven Around the World — complete audio cycle",
+      "performers": "Quatuor Ébène",
+      "label": "Erato",
+      "source": "https://www.warnerclassics.com/release/quatuor-ebene-beethoven",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Audio performances recorded 2019–20",
+      "format": "Complete audio cycle: CD / lossless; venues vary",
+      "interpretation_note": "A twenty-first-century account recorded in performances across several cities. Compare the ensemble’s immediate response to changes of character with the more settled studio approach of an older complete cycle.",
+      "sound_note": "Choose the 2019–20 audio cycle, rather than the separate 2020 Paris video cycle discussed on the label page. Because the audio performances come from several halls, this is also an invitation to hear how venue and microphone perspective change the apparent size of a quartet."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Beethoven Around the World — complete audio cycle",
+      "performers": "Quatuor Ébène",
+      "label": "Erato",
+      "source": "https://www.warnerclassics.com/release/quatuor-ebene-beethoven",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Audio performances recorded 2019–20",
+      "format": "Complete audio cycle: CD / lossless; venues vary",
+      "interpretation_note": "A twenty-first-century account recorded in performances across several cities. Compare the ensemble’s immediate response to changes of character with the more settled studio approach of an older complete cycle.",
+      "sound_note": "Choose the 2019–20 audio cycle, rather than the separate 2020 Paris video cycle discussed on the label page. Because the audio performances come from several halls, this is also an invitation to hear how venue and microphone perspective change the apparent size of a quartet."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Takács Quartet; Quatuor Ébène. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 432
+}

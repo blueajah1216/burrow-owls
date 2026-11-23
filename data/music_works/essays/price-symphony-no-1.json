@@ -1,0 +1,86 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Symphony No. 1 in E minor is the first symphony written by the American composer Florence Price. The work was completed in 1932 and was first performed by the Chicago Symphony Orchestra under the conductor Frederick Stock in June 1933. The piece was Price's first full-scale orchestral composition and was the first symphony by a Black woman to be performed by a major American orchestra."
+      ]
+    },
+    {
+      "heading": "Background",
+      "paragraphs": [
+        "In this symphony, Price calls upon multiple sources of inspiration from both the Western classical tradition and Black musical idioms. Most obvious is her replacement of the conventional third-movement scherzo with a Juba dance, but similarly the influence of African-American spirituals can be heard in many of the pentatonic themes used throughout the work."
+      ]
+    },
+    {
+      "heading": "Form",
+      "paragraphs": [
+        "The symphony has a duration of roughly 40 minutes and is composed in four numbered movements."
+      ]
+    },
+    {
+      "heading": "I. Allegro ma non troppo",
+      "paragraphs": [
+        "The first movement is written in a sonata form, with deviations in the recapitulation. The main themes of the exposition are predominantly based on the pentatonic scales of E minor and G major. Following the development section, a traditional recapitulation of the opening material is declined, and instead the themes are fragmented and combined to bring the movement to a striking close."
+      ]
+    },
+    {
+      "heading": "II. Largo, maestoso",
+      "paragraphs": [
+        "The second movement opens with a hymn-like theme played by a brass choir. The theme is composed in the verse-refrain form and features interjections by the flutes and clarinets. A contrasting section in C♯ minor marked Poco più mosso functions as an interlude between statements of the hymn theme. After a long developmental section, the hymn theme returns again, this time decorated with a clarinet obbligato and cathedral chimes. The movement comes to a gentle close on an E major chord played by the strings."
+      ]
+    },
+    {
+      "heading": "III. Juba Dance: Allegro",
+      "paragraphs": [
+        "In this movement Price evokes the musical accompaniment to the Afro-American Juba dance, an American derivation of the African Djouba and the Caribbean Majumba dances. This type of dance music features the use of lively body percussion and upbeat melodies played on the fiddle. The spirit of this dance is captured in the opening bars with the syncopated pentatonic melody in the violins, the pizzicato ‘oom-pah’ accompaniment in the lower strings, and the inclusions of the African drums, replacing the body percussion. This movement is in Rondo form."
+      ]
+    },
+    {
+      "heading": "IV. Finale: Presto",
+      "paragraphs": [
+        "The stormy main theme of the final movement is in E minor and uses the whole orchestra. The movement is written in a loose rondo form, with repetitions of the main theme broken up by calmer passages with reduced orchestration and texture. The movement builds to a frantic prestissimo coda which brings the work to a dramatic close."
+      ]
+    }
+  ],
+  "reception": [
+    "The symphony was composed between January 1931 and early 1932 while Price recovered from a broken foot. In February 1932, Price entered the symphony in the Rodman Wanamaker Competition, in addition to three other concert works that she composed. While all of Price's entries received recognition, her Symphony in E minor won the first place $500 prize for a symphonic work. The award brought Price national recognition and caught the attention of the conductor Frederick Stock of the Chicago Symphony Orchestra. Stock later premiered the symphony with the Chicago Symphony Orchestra on 15 June 1933 at the Auditorium Theatre, Chicago."
+  ],
+  "source": {
+    "title": "Symphony No. 1 (Price)",
+    "revision": 1341332856,
+    "date": "2026-03-02",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1341332856",
+    "history": "https://en.wikipedia.org/wiki/Symphony_No._1_(Price)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Symphonies Nos. 1 & 3",
+      "performers": "The Philadelphia Orchestra",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/de/katalog/produkte/price-symphonies-nos-1-3-nezet-seguin-12476",
+      "conductor": "Yannick Nézet-Séguin",
+      "catalogue": "4862029",
+      "date": "Recorded 2021",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "A prominent document of Price’s return to the modern orchestral repertoire. Compare the treatment of her symphonic architecture with the character of the dances and the singing quality of the slower music; the performance helps place these works within mainstream concert life.",
+      "sound_note": "Recorded in Philadelphia’s Verizon Hall in 2021. Audition the string body, the warmth of the wind choir and the rhythmic definition of the dance movements. The orchestral character should remain recognisable at both intimate and full-ensemble scale."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Symphonies Nos. 1 & 3",
+      "performers": "The Philadelphia Orchestra",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/de/katalog/produkte/price-symphonies-nos-1-3-nezet-seguin-12476",
+      "conductor": "Yannick Nézet-Séguin",
+      "catalogue": "4862029",
+      "date": "Recorded 2021",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "A prominent document of Price’s return to the modern orchestral repertoire. Compare the treatment of her symphonic architecture with the character of the dances and the singing quality of the slower music; the performance helps place these works within mainstream concert life.",
+      "sound_note": "Recorded in Philadelphia’s Verizon Hall in 2021. Audition the string body, the warmth of the wind choir and the rhythmic definition of the dance movements. The orchestral character should remain recognisable at both intimate and full-ensemble scale."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Yannick Nézet-Séguin. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 529
+}

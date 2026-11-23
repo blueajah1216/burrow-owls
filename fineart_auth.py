@@ -389,12 +389,15 @@ def gallery_catalog():
     if not hasattr(g, "gallery_catalog"):
         import photography
         from music_history import load_history
+        from music_works import load_works
         history, composers, eras = load_history()
         practice_path = Path(__file__).parent / "data" / "choir" / "library.json"
         g.gallery_catalog = {
             "painting": fineart.load()["by_id"],
             "photo": {key: p for key, p in photography.load()["by_id"].items() if not p.get("n")},
-            "music": {w["id"]: w for w in history["works"]} | _practice_catalog(practice_path.stat().st_mtime),
+            "music": ({w["id"]: w for w in history["works"]}
+                      | _practice_catalog(practice_path.stat().st_mtime)
+                      | {"work:" + w["id"]: w for w in load_works()["works"]}),
         }
     return g.gallery_catalog
 
@@ -417,6 +420,12 @@ def _gallery_item(kind, item_id):
     elif item_id.startswith("practice:"):
         base.update(title=item["title"], creator=item.get("origin") or item["category"], label="Practice song",
                     href=public_url("choir.index", song=item["id"]), date="Four-part singing")
+    elif item_id.startswith("work:"):
+        from music_works import load_works
+        composer = load_works()["composer_by_id"][item["composer"]]
+        base.update(title=item["title"], creator=composer["name"], date=item["era_name"],
+                    label="Great Works · " + item["category"],
+                    href=public_url("music.great_work", slug=item["id"]))
     else:
         from music_history import load_history
         history, composers, eras = load_history()

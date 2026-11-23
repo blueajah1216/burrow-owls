@@ -1,0 +1,68 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Wolfgang Amadeus Mozart's Piano Sonata No. 2 in F major, K. 280/189e, (1774) is a piano sonata in three movements. The work was written down along with other piano sonatas during the visit Mozart paid to Munich for the production of La finta giardiniera from late 1774 to the beginning of the following March."
+      ]
+    },
+    {
+      "heading": "I. Allegro assai",
+      "paragraphs": [
+        "The first movement of the sonata is in sonata form, and consists of an exposition of three themes of new material, a development varying and combining the themes from the exposition, and a recapitulation, in which the exposition is repeated and varied.",
+        "The sonata begins with the first theme of the exposition, which itself begins with a forte arpeggiated chord, followed by three thirds. The theme next contains a series of falling quarter notes over block chords and Alberti bass, rapid sixteenth notes, and falling fifths. The second theme consists of legato triplets in the right hand over octaves in the left. The theme is somewhat chromatic, with frequent accidentals. The third theme is mostly quarter and eighth notes with an irregular accompaniment. The exposition ends with a C major chord.",
+        "The development and recapitulation follow, varying and combining these themes before restating them, as is normal in sonata form."
+      ]
+    },
+    {
+      "heading": "II. Adagio",
+      "paragraphs": [
+        "The second movement of the sonata is an adagio in F minor. It is the only piano sonata by Mozart with a slow movement in a minor key. While not marked as such, the movement is a siciliana, which Mozart would later revisit in the slow movement of his A major piano concerto (K.488). The mood of this movement is mournful and tragic, with the opening somewhat resembling a funeral march. Estonian composer Arvo Pärt's 1992 (rev. 2005) piece Mozart's Adagio reimagined the music from this movement in a work for violin, cello and piano."
+      ]
+    },
+    {
+      "heading": "III. Presto",
+      "paragraphs": [
+        "The sonata ends with a presto (sonata form) in F major. It is relatively short for a presto, taking between two and three minutes to play."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 2 (Mozart)",
+    "revision": 1338694863,
+    "date": "2026-02-16",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1338694863",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._2_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Complete solo keyboard music",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "Original CD / lossless stereo",
+      "interpretation_note": "Brautigam’s complete Mozart keyboard survey supplies a period-instrument alternative to modern-piano cycles. Listen for the way quick decay, register changes and the character of the bass influence articulation and phrase length.",
+      "sound_note": "Audition the fortepiano’s scale and colour on the specific sonata volume. The source identifies a complete Mozart project, but these are CD-era recordings and should not be confused with Brautigam’s later SACD concerto cycle. The comparison is about instrument and presentation, not simply higher file resolution."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Complete solo keyboard music",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "Original CD / lossless stereo",
+      "interpretation_note": "Brautigam’s complete Mozart keyboard survey supplies a period-instrument alternative to modern-piano cycles. Listen for the way quick decay, register changes and the character of the bass influence articulation and phrase length.",
+      "sound_note": "Audition the fortepiano’s scale and colour on the specific sonata volume. The source identifies a complete Mozart project, but these are CD-era recordings and should not be confused with Brautigam’s later SACD concerto cycle. The comparison is about instrument and presentation, not simply higher file resolution."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 325
+}

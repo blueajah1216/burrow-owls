@@ -1,0 +1,63 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Concerto for Cello and Orchestra is a cello concerto by György Ligeti written in 1966. It is dedicated to cellist Siegfried Palm, who gave the concerto its premiere performance."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "Originally, Ligeti had planned to compose a single movement work. As progress on composition developed he decided to expand the initial material of the concerto into a movement in its own right and placed the remainder of the material into a second movement. In performance, however, the second movement follows immediately from the first, without a break."
+      ]
+    },
+    {
+      "heading": "Structure and style",
+      "paragraphs": [
+        "The concerto is written for solo cello with a small orchestra of flute (doubling piccolo), oboe (doubling cor anglais), 2 clarinets (second doubling bass clarinet), bassoon, horn, trumpet, trombone, harp and strings.",
+        "The work has been described as an \"anti-concerto\" due to the nature of the relationship between the soloist and the orchestra. The solo cello begins extremely quietly (the initial entry has the dynamic marking (8 s)) and continues in a role which is almost disassociated from the orchestra and avoids the usual virtuosic writing associated with a concerto soloist, in favour of creating mood and atmosphere."
+      ]
+    }
+  ],
+  "reception": [
+    "The concerto was given its first performance in Berlin on 19 April 1967 with Siegfried Palm (cello) and the Berlin Radio Symphony Orchestra conducted by Henryk Czyż."
+  ],
+  "source": {
+    "title": "Cello Concerto (Ligeti)",
+    "revision": 1359765359,
+    "date": "2026-06-17",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1359765359",
+    "history": "https://en.wikipedia.org/wiki/Cello_Concerto_(Ligeti)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The three concertos",
+      "performers": "Jean-Guihen Queyras, cello; Pierre-Laurent Aimard, piano; Saschko Gawriloff, violin; Ensemble intercontemporain",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/ligeti-concertos-for-vc-vl-piano-boulez-10586",
+      "conductor": "Pierre Boulez",
+      "catalogue": "4398082",
+      "date": "Issued 1994",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Boulez and the ensemble offer an important modernist reference, with a different specialist soloist for each concerto. Listen to how virtuosity is distributed through the ensemble rather than confined to the player named on the cover.",
+      "sound_note": "The 1994 stereo release is a rewarding test of instrumental identity in dense, rapidly changing textures. Audition tiny attacks, overlapping rhythms and the transition from a barely audible sound to an exposed solo entry; volume alone cannot reveal these relationships."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The three concertos",
+      "performers": "Jean-Guihen Queyras, cello; Pierre-Laurent Aimard, piano; Saschko Gawriloff, violin; Ensemble intercontemporain",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/ligeti-concertos-for-vc-vl-piano-boulez-10586",
+      "conductor": "Pierre Boulez",
+      "catalogue": "4398082",
+      "date": "Issued 1994",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Boulez and the ensemble offer an important modernist reference, with a different specialist soloist for each concerto. Listen to how virtuosity is distributed through the ensemble rather than confined to the player named on the cover.",
+      "sound_note": "The 1994 stereo release is a rewarding test of instrumental identity in dense, rapidly changing textures. Audition tiny attacks, overlapping rhythms and the transition from a barely audible sound to an exposed solo entry; volume alone cannot reveal these relationships."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Pierre Boulez. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 212
+}

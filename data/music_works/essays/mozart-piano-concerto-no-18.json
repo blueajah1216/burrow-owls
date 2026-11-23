@@ -1,0 +1,69 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Concerto No. 18 in Bflat major, K. 456, subtitled the Paradis, is a piano concerto by Wolfgang Amadeus Mozart. In Mozart's own catalogue of his works, this concerto is dated 30 September 1784."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "For years, historical speculation was that Mozart had written this concerto for Maria Theresia von Paradis, based on a letter written around that time for his sister by their father. However, Hermann Ullrich has discounted this theory, based on the date of entry in Mozart's catalogue and the fact that von Paradis had left Paris at the start of October 1784, which indicated that there was not sufficient time to send her the concerto for performance. Richard Maunder has countered with the idea that Mozart could still have sent the concerto to Paris and that it would have been forwarded to von Paradis in London, where it was possible that she performed the work in March 1785."
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "The work is orchestrated for solo piano, flute, two oboes, two bassoons, two horns (in Bb, second movement in G), and strings.",
+        "The slow movement is a theme and variations. Martha Kingdon Ward has commented that the slow movement of this concerto contains one of the \"most tranquil\" of Mozart's flute solos, specifically in the G-major variation.",
+        "M. S. Cole has noted Mozart's use of meter changes in the finale, starting at measure 171, from time68 to time24 in the winds, with the piano following at measure 179. This changing of tempo in rondo finales was contrary to common practice at the time. Joel Galand has performed a Schenkerian analysis of the rondo finale and noted features such as its novel use of ♭ as a remote key. In practical terms, this means that the last movement leaves the home key of B-flat major for an episode in the apparently-unrelated key of B minor and changes metre while maintaining the same beat – a highly unusual procedure in the musical language of the time.",
+        "Mozart wrote out two cadenzas for the first movement. Joseph Swain has performed a Schenkerian analysis of each first-movement cadenza."
+      ]
+    },
+    {
+      "heading": "\"Paradis\"",
+      "paragraphs": [
+        "The subtitle Paradis originated with the concerto's association with the blind Viennese musician Maria Theresia von Paradis. It is suggested by historical evidence that Mozart may have composed this concerto for her as a commission."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Concerto No. 18 (Mozart)",
+    "revision": 1360214740,
+    "date": "2026-06-19",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1360214740",
+    "history": "https://en.wikipedia.org/wiki/Piano_Concerto_No._18_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano concertos — fortepiano edition",
+      "performers": "Ronald Brautigam, fortepiano; Kölner Akademie; additional soloists/ensemble in the multiple-keyboard concertos",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/mozart-complete-piano-concertos.html",
+      "conductor": "Michael Alexander Willens; see individual credits for multiple-keyboard works",
+      "catalogue": "BIS-2544 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A period-keyboard perspective on Mozart’s concerto writing. Compare the solo instrument’s lighter bass and quicker decay with a modern grand, and listen to the balance between keyboard figuration and independent wind lines. Consult the track credits for the multiple-keyboard concertos.",
+      "sound_note": "The named complete SACD set is a useful audition choice for natural instrumental scale. Listen for the keyboard’s changing colour rather than sheer weight; a revealing system should keep the orchestral bass and the fortepiano’s bass distinct."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano concertos — fortepiano edition",
+      "performers": "Ronald Brautigam, fortepiano; Kölner Akademie; additional soloists/ensemble in the multiple-keyboard concertos",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/mozart-complete-piano-concertos.html",
+      "conductor": "Michael Alexander Willens; see individual credits for multiple-keyboard works",
+      "catalogue": "BIS-2544 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A period-keyboard perspective on Mozart’s concerto writing. Compare the solo instrument’s lighter bass and quicker decay with a modern grand, and listen to the balance between keyboard figuration and independent wind lines. Consult the track credits for the multiple-keyboard concertos.",
+      "sound_note": "The named complete SACD set is a useful audition choice for natural instrumental scale. Listen for the keyboard’s changing colour rather than sheer weight; a revealing system should keep the orchestral bass and the fortepiano’s bass distinct."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Michael Alexander Willens; see individual credits for multiple-keyboard works. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 381
+}

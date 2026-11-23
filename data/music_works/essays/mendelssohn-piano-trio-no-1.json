@@ -1,0 +1,76 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Felix Mendelssohn's Piano Trio No. 1 in D minor, Op. 49, was completed on 23 September 1839 and published the following year. The work is scored for a standard piano trio consisting of violin, cello and piano. It is one of Mendelssohn's most popular chamber works and is recognized as one of his greatest along with his Octet, Op. 20. During the initial composition of the work, Mendelssohn took the advice of fellow composer Ferdinand Hiller to revise the piano part. Hiller wrote, \"with his usual conscientious earnestness when once he had made up his mind, he undertook the length and rewrite the whole pianoforte part.\"",
+        "The revised version was in a more romantic, Schumannesque style with the piano given a more important role in the trio. Indeed, the revised piece was reviewed by Schumann, who declared Mendelssohn to be \"the Mozart of the nineteenth century, the brightest musician, who most clearly understands the contradictions of the age and is the first to reconcile them.\""
+      ]
+    },
+    {
+      "heading": "I. Molto allegro agitato",
+      "paragraphs": [
+        "The first movement is in sonata form without an introduction. The exposition has two parts: Part 1 has two large phrases in D minor, begins with a cantabile main theme played by the cello, with the piano providing a syncopated accompaniment, and the violin then joins the cello with a distorted version of the theme. The transition, more variation of the main theme, ends with the minor dominant (v) pedal of the secondary key. Part 2 begins in A major, with a new secondary theme in the cello.",
+        "The development stays in a minor till it begins to modulate to Bflat major of the secondary theme, the most magical moment when it shifts to C major. The violin and cello are playing in unison while the piano is doing triplet arpeggios. The recapitulation has two parts as well and it is much shorter. In the first part, it only takes around 43 measures to reach the dominant pedal. The second part, closes with a perfect authentic cadence in d minor and a 38-bars of coda (marked as assai animato)."
+      ]
+    },
+    {
+      "heading": "II. Andante con moto tranquillo",
+      "paragraphs": [
+        "The piano introduces the second movement, with the eight-bar melody in the right hand and the accompaniment divided between the hands, as in a number of Mendelssohn's Songs without Words. Below this, the bass line in the piano moves methodically, carefully balancing with the accompaniment and the melody. After the piano plays the main theme, the violin repeats it with a counterpoint played on the cello."
+      ]
+    },
+    {
+      "heading": "III. Scherzo. Leggiero e vivace",
+      "paragraphs": [
+        "The short and light scherzo is essentially in sonata form. As in the second movement, the main theme is first played on the piano, which then reduces itself to fragmentary accompaniment almost immediately. The rhythmic motif of the main theme is present throughout the movement, except in the more lyrical central section, whose theme resembles material from the first movement."
+      ]
+    },
+    {
+      "heading": "IV. Finale. Allegro assai appassionato",
+      "paragraphs": [
+        "After Hiller gave Mendelssohn his advice, the finale was the most revised movement and unsurprisingly has a busy piano part. Various keyboard techniques are called upon in the movement, from close chords to sweeping arpeggios and chromatic octaves. The cantabile moments provide a refreshing contrast. The trio finishes with a shift to D major shortly before the end."
+      ]
+    }
+  ],
+  "reception": [
+    "On January 21, 1832, while Mendelssohn was in Paris, he wrote a letter to his sister, Fanny Mendelssohn, about writing a work in which the piano takes a more active role in relation to the violin and cello. The trio was premiered on February 1, 1840, at the Leipzig Gewandhaus by violinist Ferdinand David, cellist Franz Karl Witmann, and Mendelssohn at the piano."
+  ],
+  "source": {
+    "title": "Piano Trio No. 1 (Mendelssohn)",
+    "revision": 1386481541,
+    "date": "2026-11-18",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386481541",
+    "history": "https://en.wikipedia.org/wiki/Piano_Trio_No._1_(Mendelssohn)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The piano trios",
+      "performers": "Florestan Trio",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67485",
+      "conductor": "",
+      "catalogue": "CDA67485",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "The Florestan partnership offers a conversational reference for Mendelssohn’s trios. Compare the piano’s brilliant writing with the sustained string lines and the way the players keep the phrase moving through changing textures.",
+      "sound_note": "Audition piano-string balance and the changing role of the cello. A natural recording should keep the piano’s fast figuration clear while allowing the strings to retain body and a shared acoustic space."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The piano trios",
+      "performers": "Florestan Trio",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67485",
+      "conductor": "",
+      "catalogue": "CDA67485",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "The Florestan partnership offers a conversational reference for Mendelssohn’s trios. Compare the piano’s brilliant writing with the sustained string lines and the way the players keep the phrase moving through changing textures.",
+      "sound_note": "Audition piano-string balance and the changing role of the cello. A natural recording should keep the piano’s fast figuration clear while allowing the strings to retain body and a shared acoustic space."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Florestan Trio. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 591
+}

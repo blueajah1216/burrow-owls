@@ -1,0 +1,64 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Ballade No. 1 in G minor, Op. 23 is a ballade for solo piano by Frédéric Chopin. Completed in 1835 and published in 1836, it is generally considered one of Chopin's greatest and most popular works. A typical performance spans nine to ten minutes."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "The ballade dates to sketches Chopin made in 1831, during his eight-month stay in Vienna. It was completed in 1835 after his move to Paris, where he dedicated it to Baron Nathaniel von Stockhausen, the Hanoverian ambassador to France.",
+        "After Chopin had visited Robert Schumann in Leipzig in fall 1836, Schumann wrote: \"I have a new Ballade by Chopin. It seems to me to be the work closest to his genius (though not the most brilliant). I even told him that it is my favourite of all his works. After a long, reflective pause he told me emphatically: 'I am glad, because I too like it the best, it is my dearest work."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "The piece begins in the first inversion of the Aflat major chord, a Neapolitan chord, which implies a majestic aura, ending in a dissonant left-hand chord D, G, and Eflat that is not resolved until later on in the piece. Though Chopin's original manuscript clearly marks an Eflat as the top note, the chord has caused some degree of controversy, and thus, some versions of the work – such as the Klindworth edition – include D, G, D as an ossia.",
+        "The main section of the ballade is built from two main themes. The brief introduction fades into the first theme in G minor, introduced at measure 8. After dramatic development, the second theme in Eflat major is introduced softly at measure 68. The exposition is once again followed by development, in which the two themes, transferred to another tonal center (A minor and A major), undergo transformation. Then, a reprise presents the two themes in their original keys, albeit in reverse order.",
+        "A thundering chord introduces the coda, marked Presto con fuoco, to which the initial Neapolitan harmony re-emerges in constant dynamic forward propulsion, which eventually ends the piece in a fiery double octave scale run down the keyboard.",
+        "As a whole, the piece is structurally complex and not strictly confined to any particular form, but incorporates ideas from mainly the sonata and variation forms. A distinguishing feature is its time signature. While the other three ballades are written in strict compound duple time with a time68 time signature, Ballade No. 1 bears deviations from this. The introduction is written in time44 time, and the more extensive Presto con fuoco coda is written in time22. The rest of the piece is written in time64, rather than the time68 which characterizes the others. Like the other three ballades, this ballade is considered one of Chopin's most technically and musically demanding works."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Ballade No. 1 (Chopin)",
+    "revision": 1385863937,
+    "date": "2026-11-15",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385863937",
+    "history": "https://en.wikipedia.org/wiki/Ballade_No._1_(Chopin)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete works",
+      "performers": "Garrick Ohlsson, piano; collaborating artists in concertos, chamber music and songs",
+      "label": "Hyperion / originally Arabesque",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDS44351%2F66",
+      "conductor": "",
+      "catalogue": "CDS44351/66",
+      "date": "Hyperion reissue 2008",
+      "format": "Lossless stereo; recording venues vary",
+      "interpretation_note": "Ohlsson’s comprehensive survey offers a consistent point of reference across Chopin’s forms. Compare the rhythmic freedom of a singing line with the steadiness of its accompaniment, and distinguish a structural climax from a merely loud passage.",
+      "sound_note": "This is a lossless stereo reference spanning several sessions, venues and engineers, so the presentation varies across the set. Audition the precise disc containing the work: listen for bass pitch, the space around the piano and the length of a note after its attack. A complete set is not a guarantee of identical sound."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete works",
+      "performers": "Garrick Ohlsson, piano; collaborating artists in concertos, chamber music and songs",
+      "label": "Hyperion / originally Arabesque",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDS44351%2F66",
+      "conductor": "",
+      "catalogue": "CDS44351/66",
+      "date": "Hyperion reissue 2008",
+      "format": "Lossless stereo; recording venues vary",
+      "interpretation_note": "Ohlsson’s comprehensive survey offers a consistent point of reference across Chopin’s forms. Compare the rhythmic freedom of a singing line with the steadiness of its accompaniment, and distinguish a structural climax from a merely loud passage.",
+      "sound_note": "This is a lossless stereo reference spanning several sessions, venues and engineers, so the presentation varies across the set. Audition the precise disc containing the work: listen for bass pitch, the space around the piano and the length of a note after its attack. A complete set is not a guarantee of identical sound."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Garrick Ohlsson, piano; collaborating artists in concertos, chamber music and songs. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 469
+}

@@ -1,0 +1,38 @@
+{% extends 'music_history/base.html' %}
+{% from 'shared/gallery_save.html' import save_button with context %}
+{% block title %}Great Works · The classical repertoire · The Great Gallery{% endblock %}
+{% block description %}Explore {{ data.works|length }} great works of Western classical music, from the Middle Ages to today. Discover their stories, interpreters and recordings.{% endblock %}
+{% block head %}<link rel="stylesheet" href="{{ url_for('static', filename='music_works/works.css') }}?v=1"><link rel="canonical" href="https://thegreatgallery.art/music/great-works">{% endblock %}
+{% block content %}
+<div class="gw-page page-width">
+  <nav class="gw-breadcrumb" aria-label="Breadcrumb"><a href="{{ url_for('music.music_index') }}">Music</a><span>/</span><span>Great Works</span></nav>
+  <header class="gw-hero">
+    <div><p class="eyebrow">The repertoire · A listener’s companion</p><h1>Great <em>Works.</em></h1><p class="gw-lede">A lifetime of listening.<br>A new place to begin.</p><p class="gw-intro">The music we return to, and the music still waiting to be discovered. Explore the works, the people who bring them to life, and the recordings that let us hear them anew.</p><a class="gw-primary" href="#catalogue">Find your next work <span>↓</span></a></div>
+    <div class="gw-sleeve" aria-hidden="true"><span class="gw-sleeve-top">THE GREAT GALLERY <b>LISTENING LIBRARY</b></span><div class="gw-record"><span>Great<br><i>Works</i><small>FROM PAGE TO PERFORMANCE</small></span></div><span class="gw-sleeve-bottom">MIDDLE AGES — PRESENT <b>{{ data.works|length }} WORKS</b></span></div>
+  </header>
+  <div class="gw-intro-bar"><p><strong>{{ data.works|length }}</strong> works <span>·</span> <strong>{{ data.composers|length }}</strong> composers <span>·</span> Seven musical worlds</p><a href="{{ url_for('music.great_works_about') }}">About the selection &amp; recordings ↗</a></div>
+  {% if not filtered and page == 1 %}
+  <section class="gw-paths" aria-labelledby="paths-heading"><div class="gw-section-title"><p class="eyebrow">Follow your curiosity</p><h2 id="paths-heading">A few doors into the music.</h2></div><div class="gw-path-grid">
+    <a href="{{ url_for('music.great_works', type='Orchestra') }}#catalogue"><span>01 / THE BIG PICTURE</span><h3>The orchestra</h3><p>Symphonies, tone poems, and whole worlds of sound.</p><b>Explore orchestral works →</b></a>
+    <a href="{{ url_for('music.great_works', type='Chamber') }}#catalogue"><span>02 / A CLOSER CONVERSATION</span><h3>In good company</h3><p>Quartets, trios, and the art of listening to one another.</p><b>Discover chamber music →</b></a>
+    <a href="{{ url_for('music.great_works', era='contemporary') }}#catalogue"><span>03 / THE STORY CONTINUES</span><h3>New sound worlds</h3><p>Living traditions, fresh voices, and unexpected discoveries.</p><b>Hear the recent repertoire →</b></a>
+  </div></section>
+  {% endif %}
+  <section class="gw-catalogue" id="catalogue" aria-labelledby="catalogue-heading">
+    <div class="gw-section-title gw-catalogue-title"><div><p class="eyebrow">Make a discovery</p><h2 id="catalogue-heading">The listening library.</h2></div><a href="{{ url_for('music.history') }}">Prefer a timeline? Explore music history ↗</a></div>
+    <form class="gw-filters" method="get" action="{{ url_for('music.great_works') }}#catalogue" role="search">
+      <label class="gw-search"><span>Search the repertoire</span><input type="search" name="q" value="{{ query }}" maxlength="150" placeholder="Try Beethoven, a quartet, or a concerto…"></label>
+      <div class="gw-filter-row"><label><span>Period</span><select name="era"><option value="">Every period</option>{% for id, name, dates in era_options %}<option value="{{ id }}" {{ 'selected' if selected_era == id }}>{{ name }}</option>{% endfor %}</select></label><label><span>Forces &amp; form</span><select name="type"><option value="">Every kind of work</option>{% for category in categories %}<option {{ 'selected' if selected_type == category }}>{{ category }}</option>{% endfor %}</select></label><label><span>Composer</span><select name="composer"><option value="">All composers</option>{% for c in data.composers %}<option value="{{ c.id }}" {{ 'selected' if selected_composer == c.id }}>{{ c.sort_name }} ({{ c.count }})</option>{% endfor %}</select></label><label><span>Order by</span><select name="sort"><option value="composer" {{ 'selected' if selected_sort == 'composer' }}>Composer A–Z</option><option value="title" {{ 'selected' if selected_sort == 'title' }}>Work A–Z</option><option value="period" {{ 'selected' if selected_sort == 'period' }}>Historical period</option></select></label><button class="gw-primary" type="submit">Explore <span>→</span></button></div>
+    </form>
+    <div class="gw-results"><p role="status">{% if total %}{{ start }}–{{ end }} of <strong>{{ total }} works</strong>{% else %}No works match these filters{% endif %}</p>{% if filtered %}<a href="{{ url_for('music.great_works') }}#catalogue">Clear filters ×</a>{% else %}<span>Choose a work. Follow the story.</span>{% endif %}</div>
+    <div class="gw-grid">
+      {% for work in works %}{% set composer = composers[work.composer] %}
+      <article class="gw-card"><div class="gw-card-top"><span>{{ work.category }}</span><span aria-hidden="true">♩</span></div><a class="gw-card-link" href="{{ url_for('music.great_work', slug=work.id) }}"><p class="gw-composer">{{ composer.name }}</p><h3>{{ work.title }}</h3>{% if work.subtitle %}<p class="gw-subtitle">{{ work.subtitle }}</p>{% endif %}<p class="gw-card-excerpt">{{ work.teaser }}</p><span class="gw-card-action">Discover the work <b>↗</b></span></a><div class="gw-card-bottom"><span>{{ work.era_name }}</span>{{ save_button('music', 'work:' ~ work.id, compact=true) }}</div></article>
+      {% else %}<div class="gw-empty"><h3>A different way in?</h3><p>Try a surname or a shorter title, or widen the period and ensemble filters.</p><a class="gw-primary" href="{{ url_for('music.great_works') }}#catalogue">Browse the whole library →</a></div>{% endfor %}
+    </div>
+    {% if pages > 1 %}<nav class="gw-pagination" aria-label="Catalogue pages">{% if page > 1 %}<a href="{{ page_url(page - 1) }}">← Previous</a>{% else %}<span></span>{% endif %}<span>Page {{ page }} of {{ pages }}</span>{% if page < pages %}<a href="{{ page_url(page + 1) }}">Next →</a>{% else %}<span></span>{% endif %}</nav>{% endif %}
+  </section>
+  {% include 'shared/gallery_invitation.html' %}
+  <section class="gw-colophon"><div><p class="eyebrow">Always more to hear</p><h2>A repertoire, still growing.</h2><p>A canon is a living conversation. Alongside familiar landmarks are rediscoveries and recent works finding their place in concert life. A cycle counts as one work when it is presented as a whole; the catalogue is a guide, not a ranking.</p></div><div><h3>Listen with curiosity.</h3><p>Interpretation and sound are two different pleasures. Our recording notes separate the performance from its engineering and identify the edition wherever possible.</p><a href="{{ url_for('music.great_works_about') }}">Read our listening &amp; source notes →</a></div></section>
+</div>
+{% endblock %}

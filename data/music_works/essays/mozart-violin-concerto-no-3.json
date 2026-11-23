@@ -1,0 +1,73 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Violin Concerto No. 3 in G major, K. 216, was composed by Wolfgang Amadeus Mozart in Salzburg in 1775 when he was 19 years old. In a letter to his father, Mozart called it the \"Strasbourg Concerto\". Researchers believe this epithet comes from the motive in the third movement's Allegretto in the central section, a local dance that already had appeared as a musette-imitating tune in a symphony by Carl Ditters von Dittersdorf."
+      ]
+    },
+    {
+      "heading": "Instrumentation",
+      "paragraphs": [
+        "The work is scored for solo violin, two flutes (second movement only), two oboes (tacet in the second movement), two horns in G and D, and strings."
+      ]
+    },
+    {
+      "heading": "I. Allegro",
+      "paragraphs": [
+        "The Allegro is in sonata form, opening with a G major theme played by the orchestra. The first theme takes up the orchestral ritornello similar to Aminta's aria \"Aer tranquillo e dì sereni\" from Mozart's opera Il re pastore. The main theme is a bright and happy discussion between the solo violin and the accompaniment, followed by a modulation to the dominant D major, then to its parallel key D minor. It experiments in other keys, but does not settle and eventually, heads back to the tonic, G major, in the recapitulation."
+      ]
+    },
+    {
+      "heading": "II. Adagio",
+      "paragraphs": [
+        "The second movement is in ternary form in the dominant key of D major. The orchestra begins with the main theme, which the violin imitates one octave higher. The winds then play a dance-like motif in A major, which the violin concludes. The violin restates the main theme in A major, although the melody features A sharp instead of A natural, creating a brief modulation to B minor. It soon modulates back to A major, then to the home key of D major through the main theme. After the cadenza, the violin plays the main theme again, thus concluding the movement in D.",
+        "This is the only movement in any of the five violin concertos by Mozart where a pair of flutes are used instead of oboes."
+      ]
+    },
+    {
+      "heading": "III. Rondeau",
+      "paragraphs": [
+        "The finale is a rondo in G major and in time38 time. Mozart inserts into the rondo a short G minor Andante section followed by a longer G major Allegretto section, both in cut time."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Violin Concerto No. 3 (Mozart)",
+    "revision": 1359485014,
+    "date": "2026-06-15",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1359485014",
+    "history": "https://en.wikipedia.org/wiki/Violin_Concerto_No._3_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The five violin concertos",
+      "performers": "Isabelle Faust, violin; Il Giardino Armonico",
+      "label": "Harmonia Mundi",
+      "source": "https://www.harmoniamundi.com/wp-content/uploads/pdf/mozart-violin-concertos-HMC902230.31-en.pdf",
+      "conductor": "Giovanni Antonini",
+      "catalogue": "HMC 902230.31",
+      "date": "Released 2016",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Faust and Antonini bring a historically informed instrumental perspective to all five concertos. Compare articulation, ornament and the interaction between soloist and ensemble with a larger modern-instrument account.",
+      "sound_note": "A modern period-instrument recording for auditioning the solo violin’s place in a clearly differentiated ensemble. Listen to the body of the strings, the character of wind entries and the acoustic space between phrases. A lighter orchestral texture should still have physical presence."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The five violin concertos",
+      "performers": "Isabelle Faust, violin; Il Giardino Armonico",
+      "label": "Harmonia Mundi",
+      "source": "https://www.harmoniamundi.com/wp-content/uploads/pdf/mozart-violin-concertos-HMC902230.31-en.pdf",
+      "conductor": "Giovanni Antonini",
+      "catalogue": "HMC 902230.31",
+      "date": "Released 2016",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Faust and Antonini bring a historically informed instrumental perspective to all five concertos. Compare articulation, ornament and the interaction between soloist and ensemble with a larger modern-instrument account.",
+      "sound_note": "A modern period-instrument recording for auditioning the solo violin’s place in a clearly differentiated ensemble. Listen to the body of the strings, the character of wind entries and the acoustic space between phrases. A lighter orchestral texture should still have physical presence."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Giovanni Antonini. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 355
+}

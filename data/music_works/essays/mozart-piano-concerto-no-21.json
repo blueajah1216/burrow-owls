@@ -1,0 +1,78 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Concerto No. 21 in C major, K. 467, was completed on 9 March 1785 by Wolfgang Amadeus Mozart, four weeks after the completion of the previous D minor concerto, K. 466.",
+        "The autograph manuscript of the concerto is preserved in the Morgan Library & Museum, New York City."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "The concerto is scored for solo piano, flute, two oboes, two bassoons, two horns in C, two trumpets in C, timpani and strings."
+      ]
+    },
+    {
+      "heading": "I. Allegro maestoso",
+      "paragraphs": [
+        "The tempo marking is in Mozart's catalog of his own works, but not in the autograph manuscript.",
+        "The opening movement begins quietly with a march figure but quickly moves to a more lyrical melody interspersed with a fanfare in the winds. The music grows abruptly in volume, with the violins taking up the principal melody over the march theme, which is now played by the brass. This uplifting theme transitions to a brief, quieter interlude distinguished by a sighing motif in the brass. The march returns, eventually transitioning to the entrance of the soloist. The soloist plays a brief Eingang (a type of abbreviated cadenza) before resolving to a trill on the dominant G while the strings play the march in C major.",
+        "The piano then introduces new material in C major and begins transitioning to the dominant key of G major. Immediately after an orchestral cadence finally announces the arrival of the dominant, the music abruptly shifts to G minor in a passage that foreshadows the main theme of the Symphony No. 40 in that key. A series of rising and falling chromatic scales then transition the music to the true second theme of the piece, an ebullient G major theme, which can also be heard in a different phrasing in Mozart's Horn Concerto No. 3.",
+        "The usual development and recapitulation follow. There is a cadenza at the end of the movement, although Mozart's original has been lost."
+      ]
+    },
+    {
+      "heading": "II. Andante",
+      "paragraphs": [
+        "The Andante movement, in the subdominant key of F major, is in three parts. The opening section is for orchestra only and features muted strings. The first violins play a dreamlike melody over an accompaniment consisting of second violins and violas playing repeated-note triplets and the cellos and bass playing pizzicato arpeggios. All of the main melodic material of the movement is contained in this orchestral introduction, in either F major or F minor.",
+        "The second section introduces the solo piano and starts off in F major. It is not a literal repeat, though, as after the first few phrases, new material is interjected which ventures off into different keys. When familiar material returns, the music is now in the dominant keys of C minor and C major. Then it modulates to G minor, then Bflat major, then F minor, which transitions to the third section of the movement.",
+        "The third section begins with the dreamlike melody again, but this time in the relative key of F major's parallel key, Aflat major. Over the course of this final section, the music makes its way back to the tonic keys of F minor and then F major and a short coda concludes the movement."
+      ]
+    },
+    {
+      "heading": "III. Allegro vivace assai",
+      "paragraphs": [
+        "The final rondo movement begins with the full orchestra espousing a joyous theme. After a short cadenza, the piano joins in and further elaborates. A \"call and response\" style is apparent, with the piano and ensemble exchanging themes. The soloist plays scale and arpeggio figurations that enhance the themes, as well as a short cadenza that leads back to the main theme. The main theme appears one final time, leading to an upward rush of scales that ends on a triumphant note."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Concerto No. 21 (Mozart)",
+    "revision": 1387091822,
+    "date": "2026-11-22",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387091822",
+    "history": "https://en.wikipedia.org/wiki/Piano_Concerto_No._21_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano concertos — fortepiano edition",
+      "performers": "Ronald Brautigam, fortepiano; Kölner Akademie; additional soloists/ensemble in the multiple-keyboard concertos",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/mozart-complete-piano-concertos.html",
+      "conductor": "Michael Alexander Willens; see individual credits for multiple-keyboard works",
+      "catalogue": "BIS-2544 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A period-keyboard perspective on Mozart’s concerto writing. Compare the solo instrument’s lighter bass and quicker decay with a modern grand, and listen to the balance between keyboard figuration and independent wind lines. Consult the track credits for the multiple-keyboard concertos.",
+      "sound_note": "The named complete SACD set is a useful audition choice for natural instrumental scale. Listen for the keyboard’s changing colour rather than sheer weight; a revealing system should keep the orchestral bass and the fortepiano’s bass distinct."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano concertos — fortepiano edition",
+      "performers": "Ronald Brautigam, fortepiano; Kölner Akademie; additional soloists/ensemble in the multiple-keyboard concertos",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/mozart-complete-piano-concertos.html",
+      "conductor": "Michael Alexander Willens; see individual credits for multiple-keyboard works",
+      "catalogue": "BIS-2544 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A period-keyboard perspective on Mozart’s concerto writing. Compare the solo instrument’s lighter bass and quicker decay with a modern grand, and listen to the balance between keyboard figuration and independent wind lines. Consult the track credits for the multiple-keyboard concertos.",
+      "sound_note": "The named complete SACD set is a useful audition choice for natural instrumental scale. Listen for the keyboard’s changing colour rather than sheer weight; a revealing system should keep the orchestral bass and the fortepiano’s bass distinct."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Michael Alexander Willens; see individual credits for multiple-keyboard works. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 597
+}

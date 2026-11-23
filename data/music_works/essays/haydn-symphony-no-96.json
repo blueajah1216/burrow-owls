@@ -1,0 +1,76 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Symphony No. 96 in D major, Hob. I:96, was completed by Joseph Haydn in 1791 as part of the set of symphonies composed on his first trip to London. It was first performed at the Hanover Square Rooms in London on 11 March 1791. Although it is the fourth of the twelve London symphonies (numbers 93–104) by number, it was actually the first one written and performed. It is popularly known as the Miracle Symphony.",
+        "The autograph manuscript of the symphony is preserved in the British Library."
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "The symphony is scored for two flutes, two oboes, two bassoons, two horns, two trumpets, timpani and strings."
+      ]
+    },
+    {
+      "heading": "I. Adagio – Allegro",
+      "paragraphs": [
+        "The first movement is in sonata form. Following a slow introduction, the first theme of the exposition is actually two overlapping themes, a short–short–short–long repeated-note theme in the first violins over a falling motif in the middle strings and bassoons. Following a brief transitional section, the first theme returns giving the opening section a ternary structure. The first theme group closes with fanfares featuring repeated notes. What follows is a more extended transition featuring three repeated eighth-notes as in the opening of the Allegro. There is no true second theme group making this a three-key exposition. The expositional coda also features motifs containing three eighth notes.",
+        "The development can be divided into three sections. The first section develops the exposition's first theme and the second develops themes from the exposition's coda. Both of these sections touch on the relative minor, B minor. Following a two-measure grand pause, the third section opens with a false recapitulation of the exposition in the wrong key of G major which quickly collapses into more development of the first theme. When the recapitulation arrives, it proceeds quickly. Following another transition, the fanfares from the first theme group return building up to an unexpected stormy climax in D minor leaving just seven measures of D major to bring the movement to a close."
+      ]
+    },
+    {
+      "heading": "II. Andante",
+      "paragraphs": [
+        "The slow movement in G major is in ternary form (A–B–A) featuring a lightly scored, lilting theme with three upbeats. The central \"B\" section of the movement is for full tutti in G minor and is highly contrapuntal. The second \"A\" section finishes suspended on a cadential six-four chord. The following coda is indeed an orchestral cadenza featuring solos from the two principal violinists (including Salomon) and solos from the principal winds as well."
+      ]
+    },
+    {
+      "heading": "IV. Finale: Vivace",
+      "paragraphs": [
+        "The finale is a five-part rondo form (A–B–A–C–A), although it does include some elements of sonata form, implying that it could be a hybrid of both forms. The principal A section is primarily for the strings but are joined by the woodwinds in other areas. The B section revolves around D minor, while the C section features a short modulation to A major, thus showing a similarity to sonata form as mentioned above. Rhythmic patterns from both sections are referenced in the movement's coda."
+      ]
+    }
+  ],
+  "reception": [
+    "The nickname \"Miracle\" is not Haydn's own. Rather, it originated from the story that, during the symphony's premiere, a chandelier fell from the ceiling of the concert hall in which it was performed. The audience managed to dodge the chandelier successfully as they had all crowded to the front for the post-performance applause, resulting in no casualties. More careful and recent research suggests that this event actually took place during the 1795 premiere of his Symphony No. 102."
+  ],
+  "source": {
+    "title": "Symphony No. 96 (Haydn)",
+    "revision": 1367627545,
+    "date": "2026-08-04",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1367627545",
+    "history": "https://en.wikipedia.org/wiki/Symphony_No._96_(Haydn)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The symphonies — Esterházy recordings",
+      "performers": "Austro-Hungarian Haydn Orchestra",
+      "label": "Nimbus",
+      "source": "https://www.classical.net/music/recs/reviews/b/brl99925a.php",
+      "conductor": "Ádám Fischer",
+      "catalogue": "",
+      "date": "Original Nimbus releases 1987–2002",
+      "format": "Original CD / lossless reissues; avoid the MP3-disc compilation",
+      "interpretation_note": "Fischer’s complete survey is a consistent and characterful reference for Haydn’s orchestral world. Compare the rhetoric of a phrase, the weight of an accent and the timing of a surprise; the early symphonies reward attention to individual players as much as the familiar London works do.",
+      "sound_note": "Seek the original Nimbus CDs or a lossless reissue of these performances. Do not choose the inexpensive MP3-disc compilation as an audiophile source. The recordings span many years, so the balance varies: audition the room around the orchestra and the clarity of bass articulation on the specific volume containing the work."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The symphonies — Esterházy recordings",
+      "performers": "Austro-Hungarian Haydn Orchestra",
+      "label": "Nimbus",
+      "source": "https://www.classical.net/music/recs/reviews/b/brl99925a.php",
+      "conductor": "Ádám Fischer",
+      "catalogue": "",
+      "date": "Original Nimbus releases 1987–2002",
+      "format": "Original CD / lossless reissues; avoid the MP3-disc compilation",
+      "interpretation_note": "Fischer’s complete survey is a consistent and characterful reference for Haydn’s orchestral world. Compare the rhetoric of a phrase, the weight of an accent and the timing of a surprise; the early symphonies reward attention to individual players as much as the familiar London works do.",
+      "sound_note": "Seek the original Nimbus CDs or a lossless reissue of these performances. Do not choose the inexpensive MP3-disc compilation as an audiophile source. The recordings span many years, so the balance varies: audition the room around the orchestra and the clarity of bass articulation on the specific volume containing the work."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Ádám Fischer. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 559
+}

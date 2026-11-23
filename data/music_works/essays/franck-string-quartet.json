@@ -1,0 +1,78 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The String Quartet in D major is the only string quartet composed by César Franck. The work was written from 1889 to 1890."
+      ]
+    },
+    {
+      "heading": "Background",
+      "paragraphs": [
+        "The creative life of Franck is broadly divided into three periods. During the first period (1841–1858), when his ambitious father forced him to be active as a virtuoso pianist, Franck wrote works for chamber music, including four piano trios numbered as the composer's Opp. 1 and 2. Franck received advice from Franz Liszt, who commented, about 40 years later, on hearing an organ performance by Franck at Sainte-Clotilde, Paris, \"How could I ever forget the composer of those trios?\" However, during the second period (1858–1876), when Franck dedicated himself to the organ, he did not compose any notable works for this genre. Franck’s masterpieces, including the Piano Quintet F minor (1879), the Violin Sonata A major (1886), and this quartet, were written in the third period (1876–1890). Since his next chamber work, the second violin sonata, was unfinished at the time of his death in 1890, this string quartet is his last completed chamber work.",
+        "Franck was influenced by Beethoven's late string quartets, but it was the work of his student Sylvio Lazzari that inspired him to his own contribution to the genre. Lazzari's expansive string quartet, composed in 1887-1888, impressed Franck when the young composer from Bolzano, who had settled in Paris, handed him the score. It startled him into 'a shock of recognition'. Franck started a sketch of his work at the beginning of 1889. He commenced with the first movement, and, through at least three different versions, completed the final version of it on October 29. After quickly finishing the second movement by November 9, he completed the entire work on January 15, 1890. Vincent d'Indy, one of Franck's celebrated pupils, noted (in the detailed analysis he includes in his biography of the master) that Franck had already considered writing a string quartet as early as the 1870s. It was in the 1870s that the Société nationale de musique, which Franck joined as one of the founding members, was established in order to promote the French classical music tradition instead of stage music; it dominated the country's music scene at that time under influential musicians including Jacques Offenbach. Although Franck abandoned his string quartet, he resumed in 1888 when, as d'Indy recalled, he found scores of string quartets by Beethoven, Schubert and 'even' Brahms on his piano for intensive study. Many elements of Franck's string quartet are considered to stem from Beethoven's later works, but traces of Beethoven are not superficially visible.",
+        "The score of this work was published in 1892, and the edition by Hamelle, Paris, was widely used in 1906."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "Franck's quartet is a major work, symphonic in scale, consisting of four movements which are tightly united by cyclic form. A complete performance lasts approximately 50 minutes, making it one of the longer string quartets in the repertory."
+      ]
+    },
+    {
+      "heading": "I. Poco lento – Allegro",
+      "paragraphs": [
+        "This movement, written in unusual sonata form combined with ternary form, begins with a large introduction, which d'Indy calls the Lied (song) and also L'idée mère (fundamental or generative idea). The first violin plays the main theme of the introduction over the harmonic accompaniment of strings (Excerpt 1). This subject will appear in this and later movements as the first cyclic theme. The introduction comprises Excerpt 1 and Excerpt 2, which is played quietly in contrast.",
+        "A stepwise-falling dotted rhythm, suggested at the very end of the introduction, leads into the main part of sonata form in D minor starting with exposition of first subject (Excerpt 3). Excerpt 4, played by cello during an energetic transition, will play an important role in the finale as the second cyclic theme. Excerpt 4 is also played by violin. The passionate climax is smoothly connected to the exposition of the second subject, in F major, which appeared in dialogue between the first violin and viola (Excerpt 5).",
+        "The next climax calms down with a codetta using Excerpt 3, which closes the exposition. In the development section, Poco Lento, the viola starts a fugue based on Excerpt 1, followed by second violin, cello, and then first violin. A conventional development of the first subject (Excerpt 3), again Allegro, comes after the emotional end of the fugue. The development also includes Excerpts 4, 5 and many other materials. The reappearance of the first subject in D minor proclaims the opening of the recapitulation, followed by Excerpt 4. The second subject begins in B major, but, just four bars later, modulates into D major, which leads to the reappearance of the introductory Lied (Poco lento), in the same tonality. Echoes of Excerpt 3, following Excerpt 1 and 2, conclude the movement."
+      ]
+    },
+    {
+      "heading": "II. Scherzo: Vivace",
+      "paragraphs": [
+        "The second movement is coloured by Mendelssohnian lightness. Impressive ascending repeated notes, as shown in Excerpt 6, open the movement’s F-sharp minor scherzo. Effective frequent tacet insertions are observed here. Another main subject, Excerpt 7, is played by first violin in contrasting fluent manner. The D minor trio, based on Excerpt 8, is also interrupted by whole rests elongated with fermata. In the middle of the trio, the cello covertly plays Excerpt 1. Afterwards, the Scherzo returns (Excerpt 6), now with pizzicato bars plugging the original silent bars, and is soon bridged to Excerpt 7. The movement ends with a quiet pizzicato coda featuring Excerpt 8. This is the shortest and most immediately accessible of the quartet's movements: imitated for example by Frank Bridge in the second of his three Novelletten just a few years later (1904)."
+      ]
+    }
+  ],
+  "reception": [
+    "The String Quartet was Franck’s first public success during his life. Franck, known as a late-flowering composer, had attracted little attention from audiences. Even the Symphony in D minor and the Prélude, Aria et Final, whose reputation is well established today, were disastrously premiered. However, he never pandered to the French public taste of the day and never ceased pursuing his ideal of music, gradually attracting interest from the public as well as professionals through masterpieces such as his violin sonata. Finally, on 19 April 1890, in the concert of the Société nationale de musique at Salle Pleyel, the premiere of this work was received with thunderous applause. This was just seven months before his death."
+  ],
+  "source": {
+    "title": "String Quartet (Franck)",
+    "revision": 1386017469,
+    "date": "2026-11-16",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386017469",
+    "history": "https://en.wikipedia.org/wiki/String_Quartet_(Franck)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Complete chamber music",
+      "performers": "Queen Elisabeth Music Chapel musicians, including Augustin Dumay, Gary Hoffman, Frank Braley and participating ensembles; consult the work credits",
+      "label": "Fuga Libera",
+      "source": "https://bru-zane.com/en/pubblicazione/integrale-della-musica-da-camera-di-cesar-franck/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Issued 2022",
+      "format": "CD / lossless; ensembles and sessions vary",
+      "interpretation_note": "This bicentenary survey places Franck’s familiar Sonata beside his larger chamber works. The partnerships vary by work. Compare the transformation of recurring themes and the balance between passionate gestures and long architectural spans.",
+      "sound_note": "Choose the lossless edition of the four-CD 2022 collection. Check each work’s personnel and session details before comparing it with another release. Franck’s rich chamber textures make the distinction between tonal warmth and obscured inner voices especially revealing."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Complete chamber music",
+      "performers": "Queen Elisabeth Music Chapel musicians, including Augustin Dumay, Gary Hoffman, Frank Braley and participating ensembles; consult the work credits",
+      "label": "Fuga Libera",
+      "source": "https://bru-zane.com/en/pubblicazione/integrale-della-musica-da-camera-di-cesar-franck/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Issued 2022",
+      "format": "CD / lossless; ensembles and sessions vary",
+      "interpretation_note": "This bicentenary survey places Franck’s familiar Sonata beside his larger chamber works. The partnerships vary by work. Compare the transformation of recurring themes and the balance between passionate gestures and long architectural spans.",
+      "sound_note": "Choose the lossless edition of the four-CD 2022 collection. Check each work’s personnel and session details before comparing it with another release. Franck’s rich chamber textures make the distinction between tonal warmth and obscured inner voices especially revealing."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Queen Elisabeth Music Chapel musicians, including Augustin Dumay, Gary Hoffman, Frank Braley and participating ensembles; consult the work credits. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 1034
+}

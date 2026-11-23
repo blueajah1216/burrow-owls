@@ -1,0 +1,68 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Symphonic Variations (Variations symphoniques), M. 46, is a work for piano and orchestra written in 1885 by César Franck. It has been described as \"one of Franck's tightest and most finished works\", \"a superb blending of piano and orchestra\", and \"a flawless work and as near perfection as a human composer can hope to get in a work of this nature\". It is a fine example of Franck's use of cyclic unity, with one theme growing into various others. The piano and orchestra share equally in the development of ideas. The work is in Fsharp minor (with the last movement in Fsharp major). Duration in performance is about fifteen minutes, and the instrumentation is piano solo and orchestra: pairs of flutes, oboes, clarinets, and bassoons; four horns; two trumpets; timpani; and strings."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "The work was dedicated to Louis Diémer, who on 15 March 1885 had premiered Les Djinns, a symphonic poem for piano and orchestra that brought Franck one of his rare critical successes. He promised to reward Diémer with \"a little something\", and the similarly scored Symphonic Variations was the result. Franck started work in the summer of 1885, and completed the piece on 12 December."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "While there is no doubt that it demonstrates Franck's mastery of variation form, the overall structure of the Symphonic Variations has been a matter of debate. Donald Tovey called it \"a finely and freely organized fantasy, with an important episode in variation form\". It has three broad parts, played without a break: introduction, theme and variations, and finale. These parts resemble the fast–slow–fast layout of a three-movement concerto. While the whole piece is thematically unified, the proper variations occupy only the central third of the work. The introduction has reminded many commentators of the theme of the slow movement of Beethoven's Piano Concerto No. 4 in G.",
+        "The entire work is based on two themes. The first part begins in the home key of Fsharp minor with different elements of the themes played by the orchestra and the piano (Poco allegro). Soon both themes get a proper statement, the first (ascending) in A major by the orchestra (L'istesso tempo), the second (descending) in Csharp minor by the piano (Poco più lento). A transitional section with orchestra and piano interplay (Allegro — Allegretto quasi andante) lead to the second part of the work.",
+        "It is this second part that contains the variations. The main theme (the ascending one) is announced by the piano. It is in Fsharp minor. The variations follow. Their number is debated, ranging from six to fifteen, depending on how one counts: brief variations having similar character can be analyzed as just sections of longer and more complex variations.",
+        "The last variation is marked Molto più lento. It changes the mode from minor to major (Fsharp major). After this, the music returns to minor for a new transitional episode, in which the descending theme reappears played by the strings con sordini with a mysterious piano arpeggio accompaniment. It is quite long (about 2 minutes) and ends with a piano trill announcing the final part.",
+        "The work ends with a brilliant final in the parallel Fsharp major (Allegro non troppo). It is a compact sonata-form movement, complete with first (the descending theme) and second (the ascending theme) subjects, development, and recapitulation. The second subject appears at first in D major and returns in Fsharp major."
+      ]
+    }
+  ],
+  "reception": [
+    "The premiere on 1 May 1886, at the annual orchestral concert of the Société Nationale de Musique, went almost unnoticed. The soloist was Diémer, and the composer conducted. The second performance was not until 30 January 1887, at a concert devoted entirely to Franck under the conductor Jules Pasdeloup, with Diémer again as soloist. It still failed to impress.",
+    "Before and after Franck's death, however, his works were championed by his students, including Vincent d'Indy, Henri Duparc, Paul Dukas, and Ernest Chausson; and the Symphonic Variations soon entered the repertoire of major pianists. It was mainly through the Symphony in D minor and the Symphonic Variations that Franck became posthumously famous. The work is now regularly performed, and has been recorded many times. It was later arranged for two pianos, four hands.",
+    "The British premiere occurred on 23 October 1902 at the Promenade Concerts, under the baton of Henry Wood."
+  ],
+  "source": {
+    "title": "Symphonic Variations (Franck)",
+    "revision": 1373473283,
+    "date": "2026-09-06",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1373473283",
+    "history": "https://en.wikipedia.org/wiki/Symphonic_Variations_(Franck)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Franck: orchestral works",
+      "performers": "BBC Philharmonic; Louis Lortie, piano in the Variations",
+      "label": "Chandos",
+      "source": "https://www.chandos.net/products/catalogue/CHAN%209875",
+      "conductor": "Yan Pascal Tortelier",
+      "catalogue": "CHAN 9875",
+      "date": "Recorded January 2000",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Tortelier’s programme places the concerto-like Variations beside Franck’s orchestral writing. Follow the continuity of the musical argument through changes of tempo and the solo piano’s changing relationship with the ensemble.",
+      "sound_note": "The January 2000 Manchester recordings offer a modern lossless stereo comparison with older French accounts. Audition the piano’s tonal body and the presence of inner orchestral lines under the warm string sound."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Franck: orchestral works",
+      "performers": "BBC Philharmonic; Louis Lortie, piano in the Variations",
+      "label": "Chandos",
+      "source": "https://www.chandos.net/products/catalogue/CHAN%209875",
+      "conductor": "Yan Pascal Tortelier",
+      "catalogue": "CHAN 9875",
+      "date": "Recorded January 2000",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Tortelier’s programme places the concerto-like Variations beside Franck’s orchestral writing. Follow the continuity of the musical argument through changes of tempo and the solo piano’s changing relationship with the ensemble.",
+      "sound_note": "The January 2000 Manchester recordings offer a modern lossless stereo comparison with older French accounts. Audition the piano’s tonal body and the presence of inner orchestral lines under the warm string sound."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Yan Pascal Tortelier. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 714
+}

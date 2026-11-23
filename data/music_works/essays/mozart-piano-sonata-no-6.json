@@ -1,0 +1,69 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Wolfgang Amadeus Mozart's Piano Sonata No. 6 in D major, K. 284/205b, is a piano sonata composed in 1775.",
+        "This piano sonata is the last of the sonatas that Mozart composed in Munich. The piece is subtitled \"Dürnitz\", as it was written for Baron von Dürnitz, an amateur bassoonist and keyboard-player, who failed to pay for the work. The work was written during Mozart's stay in Munich from December 1774 to March 1775 for the production of La finta giardiniera. It is the only one of Mozart's six Munich piano sonatas to be published in his lifetime, ten years later.",
+        "The autograph and the first edition of the sonata have numerous inconsistencies."
+      ]
+    },
+    {
+      "heading": "I. Allegro",
+      "paragraphs": [
+        "A first version of the beginning of the first movement, written on one and a half pages, was abandoned by Mozart. On the same page, he started anew to write the final version underneath. The thematic material of this opening movement (and to a lesser degree also that of the following movements) is laid out on a more ample, nearly orchestral scale, a departure from the intimacy of the early sonatas. The tremolo effect in measures 13-16 and the unison announcements of the first subject read very much like a piano reduction of an orchestral tutti. The second subject, a supple melodic line, unaccompanied in its opening bar, incorporates a descending chain of first inversions, a favourite harmonic formula of the baroque and classical periods. (There are analogous passages in the subsidiary themes in Gluck's overture Iphigénie en Tauride and the first movements of J. S. Bach's Italian Concerto). This functions as a solo passage in contrast to the ensuing tutti entries in m.30. The development moves through a circle of minor keys before the recapitulation begins in measure 72."
+      ]
+    },
+    {
+      "heading": "II. Rondeau en polonaise",
+      "paragraphs": [
+        "Mozart called the second movement a \"Rondeau en Polonaise\" (Rondo in the style of a Polonaise), and it is hence a dance. The opening four measures form a kind of dialogue (like the theme of the first movement of the preceding G Major Sonata), and Mozart subjects them to felicitous counter-statement, heightened by his meticulous dynamic markings."
+      ]
+    },
+    {
+      "heading": "III. Tema con variazione",
+      "paragraphs": [
+        "The last movement of the sonata is a theme followed by twelve variations, which, up to the tenth variation, has the character of a gavotte. The theme is marked 'Andante' in the first edition (published during Mozart's lifetime), but has no indication in the autograph. The theme and the first eleven variations are in cut time, with the first 10 in the tempo of the theme. The eleventh variation is marked Adagio cantabile in the first edition and the autograph. The twelfth and final variation is marked Allegro in the first edition only and is in 3/4 time. All variations, including the theme, except for the seventh are in D major; with the seventh being the minor mode variation, as it's the parallel minor.",
+        "This movement shows Mozart's special gift for writing variations at its most brilliant. The superficial impression of a diffuse form does not stand up to a closer inspection: it would not be at all easy to omit one of the twelve variations, or to add an extra one. The eleventh variation is of special interest to Mozart scholars, for it gives us some insights into his concept of impromptu ornamentation. The autograph is only modestly ornamented, and Mozart presumably embellished it in performance as his fancy dictated. But a richly ornamented version survived in the first edition, and this embellished version is most likely Mozart's own work."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 6 (Mozart)",
+    "revision": 1357904799,
+    "date": "2026-06-05",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1357904799",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._6_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Complete solo keyboard music",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "Original CD / lossless stereo",
+      "interpretation_note": "Brautigam’s complete Mozart keyboard survey supplies a period-instrument alternative to modern-piano cycles. Listen for the way quick decay, register changes and the character of the bass influence articulation and phrase length.",
+      "sound_note": "Audition the fortepiano’s scale and colour on the specific sonata volume. The source identifies a complete Mozart project, but these are CD-era recordings and should not be confused with Brautigam’s later SACD concerto cycle. The comparison is about instrument and presentation, not simply higher file resolution."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Complete solo keyboard music",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "Original CD / lossless stereo",
+      "interpretation_note": "Brautigam’s complete Mozart keyboard survey supplies a period-instrument alternative to modern-piano cycles. Listen for the way quick decay, register changes and the character of the bass influence articulation and phrase length.",
+      "sound_note": "Audition the fortepiano’s scale and colour on the specific sonata volume. The source identifies a complete Mozart project, but these are CD-era recordings and should not be confused with Brautigam’s later SACD concerto cycle. The comparison is about instrument and presentation, not simply higher file resolution."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 580
+}

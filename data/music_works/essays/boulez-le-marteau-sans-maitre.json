@@ -1,0 +1,88 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Le Marteau sans maître (; The Hammer without a Master) is a chamber cantata by French composer Pierre Boulez. The work, which received its premiere in 1955, sets surrealist poetry by René Char for contralto and six instrumentalists. It is among his most acclaimed compositions."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "Before Le Marteau, Boulez had established a reputation as the composer of modernist and serialist works such as Structures I, Polyphonie X, as well as his infamously \"unplayable\" Second Piano Sonata. Le Marteau was first written as a six-movement composition between 1953 and 1954, and was published in that form in the latter year, \"imprimée pour le festival de musique, 1954, Donaueschingen\" (though in the end it was not performed there) in a photographic reproduction of the composer's manuscript by Universal Edition, given the catalog number UE 12362.",
+        "In 1955 Boulez revised the order of these movements and interpolated three newly composed ones. The original, six-movement form lacked the two \"Bel Édifice\" settings and the third commentaire on \"Bourreaux de solitude\". In addition, the movements were grouped in two closed cycles: first the three \"Artisanat furieux\" movements, then the three \"Bourreaux de solitude\" ones, otherwise in the order of the final score. The first movement, though fundamentally the same composition, was originally scored as a duet for vibraphone and guitar—the flute and viola were added only in the revision—and numerous less significant alterations were made to playing techniques and notation in the other movements.",
+        "It received its première in 1955 at the 29th Festival of the International Society for Contemporary Music in Baden-Baden. Boulez's work was chosen to represent France at this festival. The French members of the committee were against this, but Heinrich Strobel, then director of the Baden-Baden Südwestfunk Orchestra, which was scheduled to give all of the concerts at the festival, threatened to withdraw the orchestra if the work was not accepted. The first performance was given on 18 June 1955 conducted by Hans Rosbaud, with Sybilla Plate as the solo singer.",
+        "Boulez, notorious for considering his works to be always \"in progress\", made further, smaller revisions to Le Marteau in 1957, in which year Universal Edition issued an engraved score, UE 12450. In the years that have followed, it has become Pierre Boulez's most famous and influential work."
+      ]
+    },
+    {
+      "heading": "Movements",
+      "paragraphs": [
+        "The work has nine movements, four of which set the text of three poems of René Char.",
+        "These movements are grouped into three cycles by Boulez. The first cycle consists of movements I, III, and VII. The second cycle is movements II, IV, VI, and VIII. Movements V and IX make up the third cycle."
+      ]
+    },
+    {
+      "heading": "Composition",
+      "paragraphs": [
+        "Despite having been published in 1954 and 1957, analysts were unable to explain Boulez's compositional methods until Lev Koblyakov in 1977. This is partially due to the fact that Boulez believes in strict control tempered with \"local indiscipline\", or rather, the freedom to choose small, individual elements while still adhering to an overall structure compatible with serialist principles. Boulez opts to change individual notes based on sound or harmony, choosing to abandon adherence to the structure dictated by strict serialism, making the detailed serial organization of the piece difficult for the listener to discern."
+      ]
+    },
+    {
+      "heading": "Orchestration",
+      "paragraphs": [
+        "The instrumentation was quite novel for Western music at the time, lacking any kind of bass instrument, and drew some influence from the sound of non-Western instruments. The xylorimba recalls the African balafon; the vibraphone, the Balinese gamelan; and the guitar, the Japanese koto, though \"neither the style nor the actual use of these instruments has any connection with these different musical civilizations\". Boulez chose the collection with a continuum of sonorities in mind: \"a number of features shared by these instruments (forms) a continuous passage from voice to vibraphone\". The purpose is to allow a graduated deconstruction of the voice into percussive noises, a compositional technique which has been common throughout Boulez's work (e.g. Sur Incises of 1998 similarly breaks down the sounds of the piano by combining it with harp and percussion).",
+        "The vocal writing is challenging for the singer, containing wide leaps, glissandi, humming (notated bouche fermée in the score), and even Sprechstimme, a device found in the work of the Second Viennese School before Boulez."
+      ]
+    },
+    {
+      "heading": "First cycle: \"L'Artisanat furieux\"",
+      "paragraphs": [
+        "Boulez uses many serial composition techniques, including pitch multiplication and pitch-class association. According to Koblyakov, Movements I, III, and VII, are based on multiplying together various sets derived from the following tone row: 3 5 2 1 10 11 9 0 8 4 7 6. However, Mosch argues that this is not the basic form, but rather the \"série renversée\" (inversion) of the basic row.",
+        "Boulez groups these notes into five sets according to five different rotations on the pattern 2–4–2–1–3, reflecting the highly mathematical nature in which this piece is composed. Following the first rotation of this pattern, the row would be grouped as 3 5 – 2 1 10 11 – 9 0 – 8 – 4 7 6."
+      ]
+    }
+  ],
+  "reception": [
+    "Le Marteau sans maître was hailed by critics, fellow composers, and other musical experts as a masterpiece of the post-war avant-garde from its first performance in 1955. Interviewed in 2014, the composer Harrison Birtwistle declared that Le Marteau sans maître \"is the kind of piece, in all the noise of contemporary music that's gone on in my lifetime, I'd like to have written\".",
+    "Writing some 40 years since Le Marteau first appeared, composer and music psychologist Fred Lerdahl criticized Koblyakov's approach to analyzing Le Marteau: Lerdahl cautions, however, that \"There is no obvious relationship between the comprehensibility of a piece and its value\". While considering \"complicatedness to be a neutral value and complexity to be a positive one\", and therefore that only musical surfaces leading to complexity employ \"the full potential of our cognitive resources\", many kinds of music satisfy such criteria (e.g., Indian raga, Japanese koto, jazz, and most Western art music), while other types \"fall short\": Balinese gamelan because of its \"primitive pitch space\" and rock music on grounds of \"insufficient complexity\", while much contemporary music (without specific reference to Boulez) \"pursues complicatedness as compensation for a lack of complexity\".",
+    "Roger Scruton finds Boulez's preoccupation with timbre and sonority in the instrumental writing has the effect of preventing \"simultaneities from coalescing as chords\". As a result, Scruton says that, especially where pitches are concerned, Le Marteau \"contains no recognizable material – no units of significance that can live outside the work that produces them\". Scruton also feels that the involved overlapping metres notated in the score beg \"a real question as to whether we hear the result as a rhythm at all\". Richard Taruskin found \"Le Marteau exemplified the lack of concern on the part of modernist composers for the comprehensibility of their music\"."
+  ],
+  "source": {
+    "title": "Le Marteau sans maître",
+    "revision": 1243772325,
+    "date": "2024-09-03",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1243772325",
+    "history": "https://en.wikipedia.org/wiki/Le_Marteau_sans_ma%C3%AEtre?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The composer edition",
+      "performers": "Ensemble intercontemporain and featured soloists; personnel vary by work",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/pierre-boulez-complete-works-9905",
+      "conductor": "Pierre Boulez in the selections discussed here",
+      "catalogue": "",
+      "date": "2013 edition; reissued 2025",
+      "format": "CD / lossless; sessions vary",
+      "interpretation_note": "Boulez’s own performances are central documents of these scores’ performing history. The edition brings together different sessions and revisions. Check the work’s version and soloists, then follow how instrumental colour helps articulate the musical structure.",
+      "sound_note": "The 2025 thirteen-disc reissue reprises the edition first issued in 2013. Choose the lossless audio and check the individual recording credits. Audition very quiet attacks, percussion decay and the continuity between instrumental groups; small sounds matter as much as the climaxes."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The composer edition",
+      "performers": "Ensemble intercontemporain and featured soloists; personnel vary by work",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/pierre-boulez-complete-works-9905",
+      "conductor": "Pierre Boulez in the selections discussed here",
+      "catalogue": "",
+      "date": "2013 edition; reissued 2025",
+      "format": "CD / lossless; sessions vary",
+      "interpretation_note": "Boulez’s own performances are central documents of these scores’ performing history. The edition brings together different sessions and revisions. Check the work’s version and soloists, then follow how instrumental colour helps articulate the musical structure.",
+      "sound_note": "The 2025 thirteen-disc reissue reprises the edition first issued in 2013. Choose the lossless audio and check the individual recording credits. Audition very quiet attacks, percussion decay and the continuity between instrumental groups; small sounds matter as much as the climaxes."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Pierre Boulez in the selections discussed here. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 1112
+}

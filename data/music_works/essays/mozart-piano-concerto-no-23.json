@@ -1,0 +1,76 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Concerto No. 23 in A major, K. 488, is a concerto for piano and orchestra written by Wolfgang Amadeus Mozart. It was finished, according to Mozart's own catalogue, on 2 March 1786, two months prior to the premiere of his opera, Le nozze di Figaro, and some three weeks prior to the completion of his next piano concerto. It was one of three subscription concerts given that spring and was probably played by Mozart himself at one of these."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "The piano concerto is scored for piano solo and an orchestra consisting of one flute, two clarinets, two bassoons, two horns and strings."
+      ]
+    },
+    {
+      "heading": "I. Allegro",
+      "paragraphs": [
+        "The first movement is in A major and is in sonata form. The piece begins with a double exposition, the first played by the orchestra, and the second when the piano joins in. The first exposition is static from a tonal point of view and is quite concise, the third theme is not yet revealed. The second exposition includes the soloist and is modulatory. It also includes the previously unheard third theme. The second exposition is ornamented as opposed to the first exposition which is not. The second theme has harmonic tension. This is expressed by dissonances that are played on the beat, and then solved by an interval of a descending second. This is also expressed in the use of chromatics in the melody and bass lines which is a source of harmonic tension, as the listeners anticipate the arrival of the tonic."
+      ]
+    },
+    {
+      "heading": "II. Adagio",
+      "paragraphs": [
+        "The slow second movement, in ternary form, is somewhat operatic in tone. The piano begins alone with a theme in Siciliano rhythm characterized by unusually wide leaps.",
+        "This is the only movement by Mozart in Fsharp minor. The dynamics are soft throughout most of the piece. The middle of the movement contains a brighter section in A major announced by flute and clarinet that Mozart would later use to introduce the trio \"Ah! taci ingiusto core!\" in his 1787 opera Don Giovanni."
+      ]
+    },
+    {
+      "heading": "III. Allegro assai",
+      "paragraphs": [
+        "The third movement is a sonata-rondo. It is shaded by moves into other keys as is the opening movement (to C major from E minor and back during the secondary theme in this case, for instance) and with a central section whose opening in Fsharp minor is interrupted by a clarinet tune in D major, an intrusion that, according to Girdlestone, reminds one that instrumental music at the time was informed by opera buffa and its sudden changes of point of view as well as of scene."
+      ]
+    }
+  ],
+  "reception": [
+    "Daniel Heartz called it \"the most beloved of all Mozart's piano works\", devoting an extended discussion to the \"infinitely sorrowful\" second movement.",
+    "Carl Reinecke did not mention arpeggiation or rubato in his 1891 book about the revival of Mozart's piano concertos. But Neal Peres Da Costa described Reinecke's performance practice of delaying melodic notes, especially ones marked portato, in his c. 1905 Hupfeld piano roll recording of his own solo piano arrangement of the K. 488 slow movement. Peres Da Costa further noted that Louis Adam advised portato be \"made with a little retard on the note\" and that Francesco Pollini described the same practice as \"contribut[ing] not a little to the expression\" (as Pietro Lichtenthal reproduced in his dictionary)."
+  ],
+  "source": {
+    "title": "Piano Concerto No. 23 (Mozart)",
+    "revision": 1369913258,
+    "date": "2026-08-18",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369913258",
+    "history": "https://en.wikipedia.org/wiki/Piano_Concerto_No._23_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano concertos — fortepiano edition",
+      "performers": "Ronald Brautigam, fortepiano; Kölner Akademie; additional soloists/ensemble in the multiple-keyboard concertos",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/mozart-complete-piano-concertos.html",
+      "conductor": "Michael Alexander Willens; see individual credits for multiple-keyboard works",
+      "catalogue": "BIS-2544 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A period-keyboard perspective on Mozart’s concerto writing. Compare the solo instrument’s lighter bass and quicker decay with a modern grand, and listen to the balance between keyboard figuration and independent wind lines. Consult the track credits for the multiple-keyboard concertos.",
+      "sound_note": "The named complete SACD set is a useful audition choice for natural instrumental scale. Listen for the keyboard’s changing colour rather than sheer weight; a revealing system should keep the orchestral bass and the fortepiano’s bass distinct."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano concertos — fortepiano edition",
+      "performers": "Ronald Brautigam, fortepiano; Kölner Akademie; additional soloists/ensemble in the multiple-keyboard concertos",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/mozart-complete-piano-concertos.html",
+      "conductor": "Michael Alexander Willens; see individual credits for multiple-keyboard works",
+      "catalogue": "BIS-2544 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A period-keyboard perspective on Mozart’s concerto writing. Compare the solo instrument’s lighter bass and quicker decay with a modern grand, and listen to the balance between keyboard figuration and independent wind lines. Consult the track credits for the multiple-keyboard concertos.",
+      "sound_note": "The named complete SACD set is a useful audition choice for natural instrumental scale. Listen for the keyboard’s changing colour rather than sheer weight; a revealing system should keep the orchestral bass and the fortepiano’s bass distinct."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Michael Alexander Willens; see individual credits for multiple-keyboard works. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 537
+}

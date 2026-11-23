@@ -1,0 +1,96 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Sonata No. 32 in C minor, Op. 111, is the last of Ludwig van Beethoven's piano sonatas. The work was written between 1821 and 1822, and was dedicated to Beethoven's friend, pupil, and patron, Archduke Rudolf of Austria.",
+        "The sonata consists of two contrasting movements. The first, in the home key of C minor, is relatively brief, stormy in expression, and notable for its passages in fugal texture. The second movement, in C major, is in slow tempo and consists of an arietta with variations, followed by an extensive coda.",
+        "The work entered the repertoire of leading pianists only in the second half of the 19th century."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "Beethoven conceived of the plan for his final three piano sonatas (Op. 109, 110 and 111) during the summer of 1820, while he worked on his Missa solemnis. Although the work was only seriously outlined by 1819, the famous first theme of the allegro ed appassionato was found in a draft book dating from 1801 to 1802, contemporary to his Second Symphony. Moreover, the study of these draft books implies that Beethoven initially had plans for a sonata in three movements, quite different from that which we know: it is only thereafter that the initial theme of the first movement became that of the String Quartet No. 13, and that what should have been used as the theme with the adagio—a slow melody in Aflat—was abandoned. Only the motif planned for the third movement, the famous theme mentioned above, was preserved to become that of the first movement. The Arietta, too, offers a considerable amount of research on its themes; the drafts found for this movement seem to indicate that as the second movement took form, Beethoven gave up the idea of a third movement, the sonata finally appearing to him as ideal.",
+        "Along with Beethoven's monumental Diabelli Variations (1823) and his two collections of bagatelles—Op. 119 (1822) and Op. 126 (1823)—the sonata was one of Beethoven's last compositions for piano. Nearly ignored by contemporaries, it was not until the second half of the 19th century that it found its way into the repertoire of most leading pianists."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "Typical performances take 7–10 minutes for the first movement, and 15–20 minutes for the second, though the range of timings is wide. There are a few recordings that take more than 20 minutes for the second movement, e.g. Barenboim (21 minutes), Afanassiev (22 minutes) and Ugorski (27 minutes)."
+      ]
+    },
+    {
+      "heading": "I. Maestoso – Allegro con brio ed appassionato",
+      "paragraphs": [
+        "The first movement, like many other works by Beethoven in C minor, is stormy and impassioned. The tempo markings may be translated, respectively, as \"majestic\" and \"fast tempo, with vigor and passion\".",
+        "Unlike Beethoven's other C minor sonata-form movements, the exposition of this movement moves to the submediant (Aflat major), not to the mediant, as its second key area. The quiet second theme bears a resemblance to the second theme in the final movement of the fourteenth piano sonata, made even more explicit in the recapitulation where this theme is restated ominously in the bass in minor mode, after initially appearing in C major. Overall, the first movement contains motivic similarities with Mozart's Adagio and Fugue in C minor, which Beethoven arranged for a string quartet (Hess 37).",
+        "The Aflat major closing theme of the exposition, based on the first motif of the first theme, initiates a chromatic descent to its dominant with the motif Aflat–C–G – and the same motif appears in the theme's restatement in the recapitulation, this time at the culmination of the chromatic descent instead of at the beginning. This moment is also prepared by the inclusion of the minor-mode inflected flattened sixth (Fflat) at the corresponding point in the exposition's closing theme.",
+        "In a move that mirrors the Piano Sonata, Op. 49 No. 1, and the Cello Sonata, Op. 5 No. 2, Beethoven ends this movement with a Picardy third that directly prepares the major-mode finale."
+      ]
+    },
+    {
+      "heading": "II. Arietta: Adagio molto semplice e cantabile",
+      "paragraphs": [
+        "The second movement as well as the finale, in C major, is a set of five variations on a 16-bar theme in time916, with a final coda. The tempo marking may be translated \"slowly, very simple and songlike.\"",
+        "Beethoven's markings indicate that he wished variations 2–4 to be played to the same basic (ternary) pulse as the theme, first variation and subsequent sections (that is, each of the three intra-bar groupings move at the same speed regardless of time signature; Beethoven uses the direction \"L'istesso tempo\" at each change of time signature). The simplified time signatures (time616 for time1832 and time1232 for time3664; both implying unmarked triplets) support this. However, in performance, the theme and first variation sound much slower, with wide spaces between the chords, and the second variation (and much more so, the third variation) faster, because of the shorter note values that create a doubling (and redoubling) of the effective compound time groupings."
+      ]
+    }
+  ],
+  "reception": [
+    "Prokofiev based the structure of his Symphony No. 2 on this sonata. Karol Szymanowski also formally modelled his Symphony No. 2 after Beethoven's sonata.",
+    "In 2009, the Italian composer Lorenzo Ferrero wrote a composition for piano solo entitled Op. 111 – Bagatella su Beethoven, which is a blend of themes from this sonata and Dmitri Shostakovich's musical monogram DSCH.",
+    "The work is referenced in chapter 8 of Thomas Mann's novel Doktor Faustus.",
+    "In his technical musical excurses, Mann borrowed extensively from Theodor Adorno's Philosophy of New Music (and Adorno indeed played this particular opus for Mann), to the extent that some critics consider Adorno as the novel's tacit co-author. The influence is particularly strong in the passages outlining Kretschmar's lectures."
+  ],
+  "source": {
+    "title": "Piano Sonata No. 32 (Beethoven)",
+    "revision": 1386509463,
+    "date": "2026-11-18",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386509463",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._32_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano sonatas — Tonhalle cycle",
+      "performers": "András Schiff, piano",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/product/ludwig-van-beethoven-the-piano-sonatas-volume-i-andras-schiff/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Recorded live in Zürich, 2004–06",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s live Zürich cycle treats the sonatas as an evolving musical language. Follow the conversation between the hands and the relation of a movement’s opening gesture to what follows. The complete cycle is distributed across eight volumes.",
+      "sound_note": ""
+    },
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano; Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 922
+}

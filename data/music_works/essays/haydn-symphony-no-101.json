@@ -1,0 +1,84 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Symphony No. 101 in D major, Hob. I:101 is the ninth of the twelve London symphonies written by Joseph Haydn. It is popularly known as the Clock Symphony because of the \"ticking\" rhythm throughout the second movement."
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "It is scored for two flutes, two oboes, two clarinets, two bassoons, two horns, two trumpets, timpani and strings."
+      ]
+    },
+    {
+      "heading": "I. Adagio – Presto",
+      "paragraphs": [
+        "The opening movement starts with a minor introduction consisting of 23 measures. A rising scale motif opens the Adagio, similar to the opening of the main theme of the Presto, and connects the Adagio to the main movement.",
+        "The main theme of the Presto is meant to catch attention — the rising scale motif begins and ends on the dominant, and two broken chords follow — the tonic and the second degree minor, and ends on the tonic. This phrase also consists of 10 bars, broken into two parts of an odd 1+4 bar distribution. After the main theme, this phrase returns and starts the modulation by the usage of the A diminished chord, leading to E minor, which finally leads to E major, the dominant of A major. The secondary theme has a similar rhythmic pattern, also beginning with scales in the violins but descending this time, but it has more subtlety. A triumphant codetta concludes the exposition.",
+        "The development starts with the secondary theme motif appearing in various instruments in counterpoint and shifts into the main theme's different motifs, also presented contrapuntally. The development turns toward conclusion with the secondary theme once more, and ends with a long falling scale. The recapitulation is straightforward, and the triumphant coda finishes this grand movement."
+      ]
+    },
+    {
+      "heading": "II. Andante",
+      "paragraphs": [
+        "The second movement, from which the symphony gets its name, begins with plucked strings and bassoons. Towards the middle of the movement, there is a dark, fierce passage in G minor, followed by Haydnesque humor and finally the clock theme once again. Michael Steinberg said, \"Haydn has a gratifying number of different clocks in his shop, offering 'tick-tock' in a happy variety of colors.\""
+      ]
+    },
+    {
+      "heading": "III. Menuetto. Allegretto",
+      "paragraphs": [
+        "In 1793, Haydn had given his employer Prince Esterházy an elaborate musical clock, for which he wrote 12 short pieces, one of them being the basis for the third movement. This movement, a minuet, is one of Haydn's longest. The trio evokes a bungling village band, with more Haydnesque humor, similar to that Beethoven would use in the trio of his Pastoral Symphony. Many scholars, publishers, and musicians, not knowing Haydn's humor, would often \"correct\" the trio."
+      ]
+    },
+    {
+      "heading": "IV. Finale. Vivace",
+      "paragraphs": [
+        "The finale of the work is a monothematic rondo-sonata. This means that the main theme and the secondary theme are similar, or in this case, almost identical, and the main theme is played every time a theme ends. Haydn vastly changes the main theme with each occurrence — something that is not done in rondo works. Even the bridges in between themes are similar to the main theme. Haydn also builds a fugue into the last movement."
+      ]
+    }
+  ],
+  "reception": [
+    "Haydn completed the symphony in 1793 or 1794. He wrote it for the second of his two visits to London. Having heard one of his symphonies played in London with an orchestra of 300-strong, his Clock Symphony has that large scale grandeur written in it. On 3 March 1794, the work was premiered with an orchestra of 60 personally gathered by Haydn's colleague and friend Johann Peter Salomon, who also acted as concertmaster, in the Hanover Square Rooms, as part of a concert series featuring Haydn's work organized by Salomon; a second performance took place a week later.",
+    "As was generally true for the London symphonies, the response of the audience was very enthusiastic. The Oracle reported that \"the connoisseurs admit [it] to be his best work.\"",
+    "The work has always been popular and continues to appear frequently on concert programs and in recordings. An average performance lasts about 27 minutes."
+  ],
+  "source": {
+    "title": "Symphony No. 101 (Haydn)",
+    "revision": 1360812049,
+    "date": "2026-06-23",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1360812049",
+    "history": "https://en.wikipedia.org/wiki/Symphony_No._101_(Haydn)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The symphonies — Esterházy recordings",
+      "performers": "Austro-Hungarian Haydn Orchestra",
+      "label": "Nimbus",
+      "source": "https://www.classical.net/music/recs/reviews/b/brl99925a.php",
+      "conductor": "Ádám Fischer",
+      "catalogue": "",
+      "date": "Original Nimbus releases 1987–2002",
+      "format": "Original CD / lossless reissues; avoid the MP3-disc compilation",
+      "interpretation_note": "Fischer’s complete survey is a consistent and characterful reference for Haydn’s orchestral world. Compare the rhetoric of a phrase, the weight of an accent and the timing of a surprise; the early symphonies reward attention to individual players as much as the familiar London works do.",
+      "sound_note": "Seek the original Nimbus CDs or a lossless reissue of these performances. Do not choose the inexpensive MP3-disc compilation as an audiophile source. The recordings span many years, so the balance varies: audition the room around the orchestra and the clarity of bass articulation on the specific volume containing the work."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The symphonies — Esterházy recordings",
+      "performers": "Austro-Hungarian Haydn Orchestra",
+      "label": "Nimbus",
+      "source": "https://www.classical.net/music/recs/reviews/b/brl99925a.php",
+      "conductor": "Ádám Fischer",
+      "catalogue": "",
+      "date": "Original Nimbus releases 1987–2002",
+      "format": "Original CD / lossless reissues; avoid the MP3-disc compilation",
+      "interpretation_note": "Fischer’s complete survey is a consistent and characterful reference for Haydn’s orchestral world. Compare the rhetoric of a phrase, the weight of an accent and the timing of a surprise; the early symphonies reward attention to individual players as much as the familiar London works do.",
+      "sound_note": "Seek the original Nimbus CDs or a lossless reissue of these performances. Do not choose the inexpensive MP3-disc compilation as an audiophile source. The recordings span many years, so the balance varies: audition the room around the orchestra and the clarity of bass articulation on the specific volume containing the work."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Ádám Fischer. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 640
+}

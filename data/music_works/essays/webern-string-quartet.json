@@ -1,0 +1,57 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The String Quartet, Op. 28, by Anton Webern is written for the standard string quartet group of two violins, viola and cello. It was the last piece of chamber music that Webern wrote (his other late works include two cantatas Op. 29/31 and the Variations for Orchestra, Op. 30).",
+        "The piece was first published in 1939 by Boosey & Hawkes, and was the last of Webern's works to be published in his lifetime. In 1955, another edition appeared from Universal Edition."
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "The first four notes of the row are the BACH motif itself, followed by its inversion, followed by same motif transposed up a minor sixth. A special property of this row is that its inversion (G, Aflat, F, Gflat, D, Csharp, E, Dsharp, B, C, A, Bflat) is equivalent to its retrograde."
+      ]
+    }
+  ],
+  "reception": [
+    "The work was initially planned in November 1936 and was premiered at the Coolidge Festival in Pittsfield, Massachusetts, on September 22, 1938, in response to a commission that year from Elizabeth Sprague Coolidge. When Webern sent the score of the piece to Coolidge, he accompanied it with a letter saying that the piece was \"purely lyrical\" and comparing it to the two and three movement piano sonatas of Ludwig van Beethoven."
+  ],
+  "source": {
+    "title": "String Quartet (Webern)",
+    "revision": 1354275865,
+    "date": "2026-05-15",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1354275865",
+    "history": "https://en.wikipedia.org/wiki/String_Quartet_(Webern)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Schoenberg / Berg / Webern / Zemlinsky: complete string quartets",
+      "performers": "LaSalle Quartet; additional artists where required by the score",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/schoenberg-berg-webern-zemlinsky-string-quartets-164",
+      "conductor": "",
+      "catalogue": "4791977",
+      "date": "Collection issued 2013",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "The LaSalle Quartet’s sustained advocacy of the Second Viennese School makes these recordings central historical documents. Follow the continuity between late-Romantic phrasing and the increasingly concentrated gestures of the later works.",
+      "sound_note": "Choose lossless stereo from the identified 2013 collection. These are earlier recordings gathered together, not new 2013 sessions. Audition the four instruments’ shared acoustic and the audibility of inner parts at quiet dynamics; avoid making every isolated attack unnaturally prominent."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Schoenberg / Berg / Webern / Zemlinsky: complete string quartets",
+      "performers": "LaSalle Quartet; additional artists where required by the score",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/schoenberg-berg-webern-zemlinsky-string-quartets-164",
+      "conductor": "",
+      "catalogue": "4791977",
+      "date": "Collection issued 2013",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "The LaSalle Quartet’s sustained advocacy of the Second Viennese School makes these recordings central historical documents. Follow the continuity between late-Romantic phrasing and the increasingly concentrated gestures of the later works.",
+      "sound_note": "Choose lossless stereo from the identified 2013 collection. These are earlier recordings gathered together, not new 2013 sessions. Audition the four instruments’ shared acoustic and the audibility of inner parts at quiet dynamics; avoid making every isolated attack unnaturally prominent."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include LaSalle Quartet; additional artists where required by the score. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 204
+}

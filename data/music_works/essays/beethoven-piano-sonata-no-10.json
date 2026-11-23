@@ -1,0 +1,78 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Sonata No. 10 in G major, Op. 14, No. 2, composed in 1798–1799, is an early-period work by Ludwig van Beethoven, dedicated to Baroness Josefa von Braun. A typical performance lasts 15 minutes. While it is not as well known as some of the more original sonatas of Beethoven's youth, such as the Pathétique or Moonlight sonatas, Donald Francis Tovey described it as an 'exquisite little work.'"
+      ]
+    },
+    {
+      "heading": "I. Allegro",
+      "paragraphs": [
+        "The first movement, marked legato in the urtext score, opens with a brief sixteenth-note phrase, accompanied by short, tied arpeggios in the bass. This phrase is used consistently throughout the movement and subject to a great deal of highly imaginative development through changing harmonies and shifting key-centres. Bars 70–80 are particularly notable, in that the main theme is subjected to highly chromatic treatment at this point. Thirty-second-note passages develop in the upper register of the piano, limiting the tempo at which it can reasonably be taken. The entire movement ends with a coda, where, according to Charles Rosen, Beethoven 'decides to normalize the rhythm of the main theme, and make it no longer witty but expressive.' The closing two bars consist of a quiet, quick turn in the treble."
+      ]
+    },
+    {
+      "heading": "II. Andante",
+      "paragraphs": [
+        "The second movement is a set of variations on a disjunct, chordal theme which is marked \"La prima parte senza replica\" (first part without repeats). The form of the music is Theme with Three Variations. It seems about to end quietly, like the first and last movements, but then concludes abruptly with a crashing fortissimo C major chord."
+      ]
+    },
+    {
+      "heading": "III. Scherzo: Allegro assai",
+      "paragraphs": [
+        "Like the first movement, the third movement opens with an ascending, hesitant, three-note motif that conveys considerable rhythmic ambiguity. In his book, The Music Instinct, the science writer Philip Ball singles out this theme as an example of the classic trick of disguising 'one rhythmic structure as another'. The movement, which is in time38 time, is a Scherzo in rondo form. The main theme undergoes many changes, until the end, where it ends quietly, on the very lowest notes of the piano of Beethoven's time. The movement plays with listener expectations through rhythmic ambiguity, unexpected harmonic shifts, and above all, the use of strategically placed silences. All of these characteristic examples of musical wit show the continuing influence of Haydn on Beethoven at this early stage in his composing career."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 10 (Beethoven)",
+    "revision": 1337857492,
+    "date": "2026-02-11",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1337857492",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._10_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano sonatas — Tonhalle cycle",
+      "performers": "András Schiff, piano",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/product/ludwig-van-beethoven-the-piano-sonatas-volume-i-andras-schiff/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Recorded live in Zürich, 2004–06",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s live Zürich cycle treats the sonatas as an evolving musical language. Follow the conversation between the hands and the relation of a movement’s opening gesture to what follows. The complete cycle is distributed across eight volumes.",
+      "sound_note": ""
+    },
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano; Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 386
+}

@@ -1,0 +1,76 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Concerto No. 24 in C minor, K. 491, is a concerto composed by Wolfgang Amadeus Mozart for keyboard (usually a piano or fortepiano) and orchestra. Mozart composed the concerto in the winter of 1785–1786, finishing it on 24 March 1786, three weeks after completing his Piano Concerto No. 23 in A major. As he intended to perform the work himself, Mozart did not write out the soloist's part in full. The premiere was in early April 1786 at the Burgtheater in Vienna. Chronologically, the work is the twentieth of Mozart's 23 original piano concertos.",
+        "The work is one of only two minor-key piano concertos that Mozart composed, the other being the No. 20 in D minor. None of Mozart's other piano concertos features a larger array of instruments: the work is scored for strings, woodwinds, horns, trumpets and timpani. The first of its three movements, Allegro, is in sonata form and is longer than any opening movement of Mozart's earlier concertos. The second movement, Larghetto, in Eflat major—the relative major of C minor—features a strikingly simple principal theme. The final movement, Allegretto, is a theme and eight variations in C minor.",
+        "The work is one of Mozart's most advanced compositions in the concerto genre. Its early admirers included Ludwig van Beethoven and Johannes Brahms. Musicologist Arthur Hutchings declared it to be, taken as a whole, Mozart's greatest piano concerto."
+      ]
+    },
+    {
+      "heading": "Background",
+      "paragraphs": [
+        "Mozart composed the concerto in the winter of 1785–86, during his fourth season in Vienna. It was the third in a set of three concertos composed in quick succession, the others being No. 22 in Eflat major and No. 23 in A major. Mozart finished composing the No. 24 shortly before the premiere of his comic opera The Marriage of Figaro; the two works are assigned adjacent numbers of 491 and 492 in the Köchel catalogue. Although composed at the same time, the two works contrast greatly: the opera is almost entirely in major keys while the concerto is one of Mozart's few minor-key works. The pianist and musicologist Robert D. Levin suggests that the concerto, along with the two concertos that precede it, may have served as an outlet for a darker aspect of Mozart's creativity at the time he was composing the comic opera.",
+        "The premiere of the concerto was on either 3 or 7 April 1786 at the Burgtheater in Vienna; Mozart featured as the soloist and conducted the orchestra from the keyboard.",
+        "In 1800, Mozart's widow, Constanze, sold the original score of the work to the publisher Johann Anton André of Offenbach am Main. It passed through several private hands during the nineteenth century before Sir George Donaldson, a Scottish philanthropist, donated it to the Royal College of Music in 1894. The College still houses the manuscript today. The original score contains no tempo markings; the tempo for each movement is known only from the entries Mozart made into his catalogue. The orchestral parts in the original score are written in a clear manner. The solo part, on the other hand, is often incomplete: on many occasions in the score Mozart notated only the outer parts of passages of scales or broken chords. This suggests that Mozart improvised much of the solo part when performing the work. The score also contains late additions, including that of the second subject of the first movement's orchestral exposition. There is the occasional notation error in the score, which musicologist Friedrich Blume attributed to Mozart having \"obviously written in great haste and under internal strain\"."
+      ]
+    },
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "The concerto is scored for one flute, two oboes, two clarinets, two bassoons, two horns, two trumpets, timpani and strings. This is the largest array of instruments for which Mozart composed any of his concertos.",
+        "It is one of only two of Mozart's piano concertos that are scored for both oboes and clarinets (the other, his concerto for two pianos, has clarinets only in the revised version). The clarinet was not at the time a conventional orchestral instrument. Robert D.",
+        "The solo instrument for the concerto is scored as a \"cembalo\". This term often denotes a harpsichord, but in this concerto, Mozart used it as a generic term that encompassed the fortepiano, an eighteenth-century predecessor of the modern piano that among other things was more dynamically capable than the harpsichord."
+      ]
+    },
+    {
+      "heading": "I. Allegro",
+      "paragraphs": [
+        "The first movement is longer and more complex than any that Mozart had previously composed in the concerto genre. It is in time34; among Mozart's 27 piano concertos, No. 4 in G Major, No. 11 in F major and No. 14 in Eflat major are the only others to commence in triple metre.",
+        "The first movement follows the standard outline of a sonata form concerto movement of the Classical period. It begins with an orchestral exposition, which is followed by a solo exposition, a development section, a recapitulation, a cadenza, and a coda. Within this conventional outline, Mozart engages in extensive structural innovation."
+      ]
+    }
+  ],
+  "reception": [
+    "Ludwig van Beethoven admired the concerto and it may have influenced his Piano Concerto No. 3, also in C minor. After hearing the work in a rehearsal, Beethoven reportedly remarked to a colleague that \"[w]e shall never be able to do anything like that.\" Johannes Brahms also admired the concerto, encouraging Clara Schumann to play it, and wrote his own cadenza for the first movement. Brahms referred to the work as a \"masterpiece of art and full of inspired ideas.\"",
+    "In a 1968 televised essay, pianist Glenn Gould based his thesis, presented without an orchestra, \"On How Mozart Became a Bad Composer\", on this concerto. Gould argued that the later Mozart lost the exuberance and brilliance of his teenage years, as demonstrated in his piano sonatas. He closed the program with Piano Sonata No. 13, K. 333. Gould's criticisms were refuted in detail in 2024 by composer and pianist Matthew King on his YouTube channel 'The Music Professor'."
+  ],
+  "source": {
+    "title": "Piano Concerto No. 24 (Mozart)",
+    "revision": 1374491985,
+    "date": "2026-09-12",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374491985",
+    "history": "https://en.wikipedia.org/wiki/Piano_Concerto_No._24_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano concertos — fortepiano edition",
+      "performers": "Ronald Brautigam, fortepiano; Kölner Akademie; additional soloists/ensemble in the multiple-keyboard concertos",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/mozart-complete-piano-concertos.html",
+      "conductor": "Michael Alexander Willens; see individual credits for multiple-keyboard works",
+      "catalogue": "BIS-2544 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A period-keyboard perspective on Mozart’s concerto writing. Compare the solo instrument’s lighter bass and quicker decay with a modern grand, and listen to the balance between keyboard figuration and independent wind lines. Consult the track credits for the multiple-keyboard concertos.",
+      "sound_note": "The named complete SACD set is a useful audition choice for natural instrumental scale. Listen for the keyboard’s changing colour rather than sheer weight; a revealing system should keep the orchestral bass and the fortepiano’s bass distinct."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano concertos — fortepiano edition",
+      "performers": "Ronald Brautigam, fortepiano; Kölner Akademie; additional soloists/ensemble in the multiple-keyboard concertos",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/mozart-complete-piano-concertos.html",
+      "conductor": "Michael Alexander Willens; see individual credits for multiple-keyboard works",
+      "catalogue": "BIS-2544 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A period-keyboard perspective on Mozart’s concerto writing. Compare the solo instrument’s lighter bass and quicker decay with a modern grand, and listen to the balance between keyboard figuration and independent wind lines. Consult the track credits for the multiple-keyboard concertos.",
+      "sound_note": "The named complete SACD set is a useful audition choice for natural instrumental scale. Listen for the keyboard’s changing colour rather than sheer weight; a revealing system should keep the orchestral bass and the fortepiano’s bass distinct."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Michael Alexander Willens; see individual credits for multiple-keyboard works. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 977
+}

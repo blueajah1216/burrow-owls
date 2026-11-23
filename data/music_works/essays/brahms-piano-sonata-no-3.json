@@ -1,0 +1,87 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Sonata No. 3 in F minor, Op. 5 of Johannes Brahms was composed in Düsseldorf in 1853, when the composer was just over 20 years old. It was published the following year. The work is dedicated to Countess Ida von Hohenthal of Leipzig.",
+        "This sonata is unusually ambitious in scope, consisting of five movements, as opposed to the traditional three or four. When Brahms composed this sonata, the sonata genre was seen by many to have passed its heyday. Brahms, who deeply admired Beethoven and the classical style, composed the sonata with a masterful combination of free Romantic spirit and strict classical architecture. The work is the last of his three piano sonatas, and was presented to Robert Schumann in November of 1853; it was the last work that Brahms submitted for commentary to Schumann, whose final disastrous mental health crisis was about to begin."
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "A performance generally lasts between 30 and 40 minutes, depending on tempo and whether repeats are observed."
+      ]
+    },
+    {
+      "heading": "I. Allegro maestoso",
+      "paragraphs": [
+        "The first movement begins with fortissimo chords that span almost the entire range of the piano register. A movement in sonata form, it is essentially composed of two musical subjects. The first of these is in F minor, which is followed by a brief episode that features the \"fate motif\" from Ludwig van Beethoven's Symphony No. 5 in the same key as the symphony, C minor. After a return of the initial F minor subject, the second subject area begins in the key of the relative major (Ab major) but ends in Db major. Brahms uses these keys in the same way in the second movement of this sonata as well. The exposition is repeated and leads to a complex development section in which the \"fate motif\" is incorporated. After the beginning of the recapitulation, the piece moves directly to the second subject, by-passing the C minor episode, in the parallel key of F major, and finishes with an extended coda."
+      ]
+    },
+    {
+      "heading": "II. Andante. Andante espressivo – Andante molto",
+      "paragraphs": [
+        "Above the first bars Brahms placed a verbal quotation of a poem by Otto Inkermann, writing under the pseudonym C.O.",
+        "Perhaps symbolizing the two beating hearts in this Andante are its two principal themes, one in Ab major and the other in Db major, which alternate throughout the movement. The two themes are quoted below.",
+        "Toward the end, the music subsides as if to conclude, but there follows a passage of new music, in slow triple time, starting ppp with soft pedal but ultimately building to a very powerful, ecstatic culmination. The theme employed is as follows."
+      ]
+    },
+    {
+      "heading": "III. Scherzo. Allegro energico avec trio",
+      "paragraphs": [
+        "The third movement, a scherzo and trio, begins in F minor with a musical quotation of the beginning of the finale of Felix Mendelssohn's Piano Trio No. 2, Op. 66. In contrast to the tumult of the scherzo, the trio in Db major is calm and lyrical, and the accompanying bass too refers to Beethoven's \"fate motif\". Once the trio brings back the movement's opening material at its close, the scherzo is repeated in whole."
+      ]
+    },
+    {
+      "heading": "IV. Intermezzo (Rückblick). Andante molto",
+      "paragraphs": [
+        "The fourth movement is marked as an intermezzo and is given the title \"Rückblick\", literally \"Remembrance\". It begins with the initial theme of the second movement, but in the key of Bb minor. Like the opening and third movements, the \"fate motif\" figures prominently throughout the intermezzo."
+      ]
+    },
+    {
+      "heading": "V. Finale. Allegro moderato ma rubato",
+      "paragraphs": [
+        "The fifth and final movement is a rondo in the home key of F minor. It explores several ideas that become intertwined in the virtuosic and triumphant close. Notably, the first diversion from the rondo theme begins with a musical cryptogram that was a personal musical motto of his lifelong friend Joseph Joachim, the F–A–E theme, which stands for Frei aber einsam (free but lonely). The second episode, in Db major, uses four pitches, F, Eb, Db, Ab, as the basis for a great deal of the musical material that follows. Like Brahms's Piano Sonata No. 2, this sonata's finale also ends in the parallel major."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 3 (Brahms)",
+    "revision": 1341522421,
+    "date": "2026-03-03",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1341522421",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._3_(Brahms)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Complete solo piano music — five-volume cycle",
+      "performers": "Jonathan Plowright, piano",
+      "label": "BIS",
+      "source": "https://www.jonathanplowright.com/Discography.html",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "Original BIS CD/SACD volumes; lossless editions vary by volume",
+      "interpretation_note": "Plowright’s complete Brahms survey is a useful modern alternative to the classic Katchen tradition. Follow the balance between a broad melodic line and the restless rhythmic activity in the middle voices.",
+      "sound_note": "The BIS volumes offer a clearly identified modern piano recording lineage. Audition the distinction between bass weight and bass resonance and the way the inner parts retain rhythmic independence. Consult the particular volume and available mix instead of assuming all digital packages have identical specifications."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Complete solo piano music — five-volume cycle",
+      "performers": "Jonathan Plowright, piano",
+      "label": "BIS",
+      "source": "https://www.jonathanplowright.com/Discography.html",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "Original BIS CD/SACD volumes; lossless editions vary by volume",
+      "interpretation_note": "Plowright’s complete Brahms survey is a useful modern alternative to the classic Katchen tradition. Follow the balance between a broad melodic line and the restless rhythmic activity in the middle voices.",
+      "sound_note": "The BIS volumes offer a clearly identified modern piano recording lineage. Audition the distinction between bass weight and bass resonance and the way the inner parts retain rhythmic independence. Consult the particular volume and available mix instead of assuming all digital packages have identical specifications."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Jonathan Plowright, piano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 650
+}

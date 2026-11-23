@@ -1,0 +1,75 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Harold en Italie, symphonie avec un alto principal (Harold in Italy, symphony with viola obbligato), as the manuscript describes it, is a four-movement orchestral work by Hector Berlioz, his Opus 16, H. 68, written in 1834. Throughout, the unusual viola part represents the titular protagonist, without casting the form as a concerto."
+      ]
+    },
+    {
+      "heading": "Creation",
+      "paragraphs": [
+        "Lord Byron's poem \"Childe Harold's Pilgrimage\" inspired the mood of Harold, Berlioz wrote.",
+        "That he had recycled some of the material from his discarded concert overture Rob Roy went unmentioned."
+      ]
+    },
+    {
+      "heading": "Form",
+      "paragraphs": [
+        "From a formal point of view, the work can be regarded as a symphony. For example, it has four movements, the third of which is a Beethovenesque scherzo. The solo parts never have a virtuoso style comparable to other solo concertos. The viola has its most important role in the first movement, where it introduces the Harold theme as well as the two secondary themes.",
+        "In addition to the solo viola, the work calls for 2 flutes (2nd doubling piccolo), 2 oboes (1st doubling cor anglais in movement III), 2 clarinets in C (movements I, III, and IV) and A (movement II), 4 bassoons, 4 horns, 2 cornets, 2 trumpets, 3 trombones, tuba, timpani, cymbals, triangle, 2 tambourines, harp and strings."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "Paganini did not hear the work he had commissioned until 16 December 1838; then he was so overwhelmed by it that, following the performance, he dragged Berlioz onto the stage and there knelt and kissed his hand before a wildly cheering audience and applauding musicians. A few days later he sent Berlioz a letter of congratulations, enclosing a bank draft for 20,000 francs.",
+        "Franz Liszt prepared a piano transcription (with viola accompaniment) of the work in 1836 (S.472).",
+        "The piece was used in Terrence Malick's 2013 film To The Wonder, starring Ben Affleck and Olga Kurylenko. The film has several visual references to the composition's content and history."
+      ]
+    }
+  ],
+  "reception": [
+    "The Italian composer Niccolò Paganini encouraged Hector Berlioz to write Harold en Italie. The two first met after a concert of Berlioz's works conducted by Narcisse Girard on 22 December 1833, three years after the premiere of Berlioz's Symphonie fantastique.",
+    "Throughout the work the viola represents Harold. The first movement, Harold aux montagnes, traces scenes his melancholic character encounters in the mountains. The manner in which the viola theme hesitantly repeats its opening phrase — gaining confidence, like an idea forming, before the long melody spills out in its entirety — was satirized in a musical paper after the premiere: \"Ha! ha! ha! – haro! haro! Harold!\" it began, a cheeky touch Berlioz recalled years later in his Mémoires. In the second movement, Marche des pèlerins, Harold accompanies a group of pilgrims; in the third, Sérénade, his mistress is enchanted by music.",
+    "Harold in Italy was premiered on 23 November 1834 with the Orchestre de la Société des Concerts du Conservatoire, Chrétien Urhan playing the viola part, Narcisse Girard conducting. Even though the second movement \"March of the Pilgrims\" received an encore, this performance contributed to Berlioz's decision to conduct his own music in the future.",
+    "The first studio recording was made by RCA in 1944 with William Primrose and the Boston Symphony Orchestra conducted by Serge Koussevitzky."
+  ],
+  "source": {
+    "title": "Harold en Italie",
+    "revision": 1371500738,
+    "date": "2026-08-26",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371500738",
+    "history": "https://en.wikipedia.org/wiki/Harold_en_Italie?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Berlioz Odyssey",
+      "performers": "London Symphony Orchestra; soloists and choruses (see individual work credits)",
+      "label": "LSO Live",
+      "source": "https://lsolive.lso.co.uk/products/lso0827-d-berlioz-odyssey",
+      "conductor": "Sir Colin Davis",
+      "catalogue": "LSO0827",
+      "date": "",
+      "format": "Collection: 16-bit 44.1 kHz lossless; individual releases vary",
+      "interpretation_note": "Colin Davis was one of the major advocates of Berlioz in the recording era. This collection preserves his later LSO performances, making it a particularly valuable point of comparison for the shaping of long scenes and the relationship of orchestral colour to drama.",
+      "sound_note": "The live collection documents several venues and sessions, including the Barbican and the Requiem recording in St Paul’s Cathedral. Compare the acoustic appropriate to each work; the collection’s CD-quality lossless download should not be mistaken for a uniform high-resolution or surround edition."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Berlioz Odyssey",
+      "performers": "London Symphony Orchestra; soloists and choruses (see individual work credits)",
+      "label": "LSO Live",
+      "source": "https://lsolive.lso.co.uk/products/lso0827-d-berlioz-odyssey",
+      "conductor": "Sir Colin Davis",
+      "catalogue": "LSO0827",
+      "date": "",
+      "format": "Collection: 16-bit 44.1 kHz lossless; individual releases vary",
+      "interpretation_note": "Colin Davis was one of the major advocates of Berlioz in the recording era. This collection preserves his later LSO performances, making it a particularly valuable point of comparison for the shaping of long scenes and the relationship of orchestral colour to drama.",
+      "sound_note": "The live collection documents several venues and sessions, including the Barbican and the Requiem recording in St Paul’s Cathedral. Compare the acoustic appropriate to each work; the collection’s CD-quality lossless download should not be mistaken for a uniform high-resolution or surround edition."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Sir Colin Davis. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 529
+}

@@ -1,0 +1,64 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Concerto No. 2 in F major, Op. 102, by Dmitri Shostakovich was composed in 1957 for the 19th birthday of his son Maxim, who premiered the piece on 10 May 1957 during his graduation concert at the Moscow Conservatory. It contains many similar elements to Shostakovich's Concertino for Two Pianos: both works were written to be accessible for developing young pianists. It is an uncharacteristically cheerful piece for Shostakovich."
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "The work is scored for solo piano, two flutes, piccolo, two oboes, two clarinets, two bassoons, four horns, timpani, snare drum, and strings.",
+        "The concerto lasts around 20 minutes and has three movements, with the last played attacca: \"attached\" to the second (i.e. to be played without any gap or pause between the end of the second movement and the start of the third).",
+        "The first movement is in sonata form. The main theme of the first movement is played first by the bassoon, then soon accompanied by the clarinets and oboes. The piano answers with its own theme, played as single notes in both hands an octave apart. This develops into a march-like theme. A new theme in D minor is then introduced, with unisons two octaves apart on the piano, winding down to nothing. Then, an abrupt blast from the orchestra leads into tumultuous and low jumping octaves on the lower piano, while the orchestra plays a variation on the original piano melody fortissimo. The piano builds in a triplet pattern to introduce the D-minor theme (now in Bflat major) in an augmentation in a triumphant tutti. At the climax, the piano comes in with a contrapuntal solo. After a minute of the fugato, the orchestra returns, playing the melody in the high winds. The orchestra builds on the main melody while the piano plays scales and tremolos, which lead into a few lines of chords and octaves by the piano, with the main theme finally resurfacing and bringing the movement to a close.",
+        "The second movement presents two different themes that are in variation form. Strings start gently in C minor, with a short introduction before the piano comes in with a triplet theme in C major. Although it remains slow throughout, and works within a comparatively small range, it is marked by the recurrence of two- or four-on-three rhythms.",
+        "The finale is a dance in duple time, making much use of pentatonic scales and modes. Soon, the second theme is introduced, in time78 time, with the piano accompanied by balalaika-like pizzicato strings. This carries on for a short time before a new motif arrives in \"Hanon\" exercise mode, with scales in sixths and semiquaver runs, this being the joke for Maxim's graduation. These three themes are then developed and interwoven before a final statement of the time78 theme and finally a virtuoso coda in F major."
+      ]
+    }
+  ],
+  "reception": [
+    "In a letter to Edison Denisov in mid-February 1957, barely a week after he had finished work on it, the composer himself wrote that the work had \"no redeeming artistic merits\". It has been suggested that Shostakovich wanted to pre-empt criticism by deprecating the work himself (having been the victim of official censure numerous times), and that the comment was actually meant to be tongue-in-cheek. In April 1957, he and his son performed a two piano arrangement of the work for the Ministry of Culture, and then it was later premiered for the public at the Moscow Conservatory.",
+    "Despite the apparently simple nature of this concerto, the public has always regarded it warmly, and it stands as one of Shostakovich's most popular pieces. In 2017, the concerto was voted 19th in the Classic FM Hall of Fame. In 2024, it was 9th.",
+    "Despite his dismissal of the concerto, the composer performed it himself on a number of occasions, and recorded it along with his first concerto. Both are played with fast tempi. His playing in his third and last recording evinces the onset of the progressive neuro-muscular disorder that ended his pianistic career. In his recordings of the second movement, Shostakovich presents slight variations in some passages that are not written in the score. Some examples include a repeated chord Shostakovich plays from bar 33 that is from the first beat of bar 34 is written as a tie in the score.",
+    "Maxim's own son, Dmitri Maximovich Shostakovich, also recorded the piece, with his father conducting I Musici de Montreal. Dmitri the younger approaches his grandfather's tempi and phrasing.",
+    "Other recordings include those by Leonard Bernstein as soloist and conductor for Columbia Records, Marc-André Hamelin for Hyperion Records, and Dmitri Alexeev with Jerzy Maksymiuk conducting the English Chamber Orchestra. There has been a recording of this concerto by the Mariinsky Orchestra with soloist, Denis Matsuev and Valery Gergiev as conductor."
+  ],
+  "source": {
+    "title": "Piano Concerto No. 2 (Shostakovich)",
+    "revision": 1352986054,
+    "date": "2026-05-07",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1352986054",
+    "history": "https://en.wikipedia.org/wiki/Piano_Concerto_No._2_(Shostakovich)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Shostakovich & Shchedrin: piano concertos",
+      "performers": "Marc-André Hamelin, piano; BBC Scottish Symphony Orchestra",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA30023",
+      "conductor": "Andrew Litton",
+      "catalogue": "CDA67425; anniversary reissue CDA30023",
+      "date": "Recorded 2003",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Hamelin and Litton connect the concertos’ virtuoso wit with their more inward passages. Compare the deliberately theatrical exchanges in the First with the Second’s apparently simpler, but carefully inflected, musical surface.",
+      "sound_note": "Simon Eadon engineered Andrew Keener’s Caird Hall sessions in April 2003. The lossless edition is a strong modern piano-orchestra reference: audition keyboard attack, percussion placement and the orchestra’s presence behind the soloist."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Shostakovich & Shchedrin: piano concertos",
+      "performers": "Marc-André Hamelin, piano; BBC Scottish Symphony Orchestra",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA30023",
+      "conductor": "Andrew Litton",
+      "catalogue": "CDA67425; anniversary reissue CDA30023",
+      "date": "Recorded 2003",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Hamelin and Litton connect the concertos’ virtuoso wit with their more inward passages. Compare the deliberately theatrical exchanges in the First with the Second’s apparently simpler, but carefully inflected, musical surface.",
+      "sound_note": "Simon Eadon engineered Andrew Keener’s Caird Hall sessions in April 2003. The lossless edition is a strong modern piano-orchestra reference: audition keyboard attack, percussion placement and the orchestra’s presence behind the soloist."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Andrew Litton. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 791
+}

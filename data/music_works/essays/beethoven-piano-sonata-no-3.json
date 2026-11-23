@@ -1,0 +1,87 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Ludwig van Beethoven's Piano Sonata No. 3 in C major, Op. 2, No. 3, was written in 1795 and dedicated to Joseph Haydn. It was published simultaneously with his first and second sonatas in 1796.",
+        "The sonata is often referred to as one of Beethoven's earliest \"grand and virtuosic\" piano sonatas. All three of Beethoven's Op. 2 piano sonatas contain four movements, an unusual length at the time, which seems to show that Beethoven was aspiring towards composing a symphony. It is both the weightiest and longest of the three Op. 2 sonatas, and it presents many difficulties for the performer, including difficult trills, awkward hand movements, and forearm rotation. It is also one of Beethoven's longest piano sonatas in his early period. With an average performance lasting just about 24–26 minutes, it is second only to the Grand Sonata in Eflat Major, Op. 7, also published in 1796."
+      ]
+    },
+    {
+      "heading": "I. Allegro con brio",
+      "paragraphs": [
+        "The second theme of the exposition begins in the key of G minor, and is repeated in D minor at measure 33. It is not until measure 47 that the traditional dominant key is finally reached, where a subsidiary theme in the second thematic group appears, marked \"dolce.\" A forte shows later, leading to a very rich melody with left and right hand. Then a similar outburst of a broken-chord and broken-octave sections appears in fortissimo. Then it ends with some difficult trills and an octave scale.",
+        "Beethoven opens the development by improvising on trill patterns introduced in the end of the exposition, which are much more difficult to play. Following a broken-chords section filled with harmony changes, the main theme is restated in D major (pianissimo), the supertonic key of C major. Then a fortissimo and Beethoven's very common syncopations appear in the music giving a rhythm, this continues on to the resolution. Near the end of the movement is a rather remarkable cadenza, much in the style of a cadenza of a Classical piano concerto, which leads to a final statement of the opening motif.",
+        "The first movement is about 10 minutes long and is one of Beethoven's longest movements from his early period."
+      ]
+    },
+    {
+      "heading": "II. Adagio",
+      "paragraphs": [
+        "The second movement is marked Adagio and written in the key of E major. It is in rondo form, A–B–A–C–A–coda, written in the style of a string quartet, as there are four clear voices. The middle section, in E minor, contains numerous examples of Romanticism, and is considered a prelude to the master's later sonatas. Later in the movement, the E minor passage is repeated in E major."
+      ]
+    },
+    {
+      "heading": "III. Scherzo: Allegro",
+      "paragraphs": [
+        "The third movement, a scherzo, is written in minuet and trio form. It opens with a joke-like statement, and the composer uses some polyphony. The trio is in the relative minor key of C major (A minor) and contains running arpeggios in the right hand with the left hand playing a melodic line in octave form. The coda of this short movement ends the Scherzo softly with a tritone substitute authentic cadence."
+      ]
+    },
+    {
+      "heading": "IV. Allegro assai",
+      "paragraphs": [
+        "In 1968, pianist Johnny Costa adapted Beethoven's opening run as the iconic introduction to the long-running television show Mister Rogers' Neighborhood."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 3 (Beethoven)",
+    "revision": 1340428379,
+    "date": "2026-02-25",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1340428379",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._3_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano sonatas — Tonhalle cycle",
+      "performers": "András Schiff, piano",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/product/ludwig-van-beethoven-the-piano-sonatas-volume-i-andras-schiff/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Recorded live in Zürich, 2004–06",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s live Zürich cycle treats the sonatas as an evolving musical language. Follow the conversation between the hands and the relation of a movement’s opening gesture to what follows. The complete cycle is distributed across eight volumes.",
+      "sound_note": ""
+    },
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano; Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 516
+}

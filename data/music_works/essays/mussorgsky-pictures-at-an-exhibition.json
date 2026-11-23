@@ -1,0 +1,80 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Pictures at an Exhibition is a piano suite in ten movements, plus a recurring and varied Promenade theme, written in 1874, by Russian composer Modest Mussorgsky. It is a musical depiction of a tour of an exhibition of works by architect and painter Viktor Hartmann put on at the Imperial Academy of Arts in Saint Petersburg, following his sudden death in the previous year. Each movement of the suite is based on an individual work, some of which are lost.",
+        "The composition has become a showpiece for virtuoso pianists, and became widely known from orchestrations and arrangements produced by other composers and contemporary musicians, with Maurice Ravel's 1922 adaptation for orchestra being the most widely recorded and performed. The suite, particularly the final movement, \"The Great Gate of Kiev\", is widely considered one of Mussorgsky's greatest works."
+      ]
+    },
+    {
+      "heading": "Composition history",
+      "paragraphs": [
+        "The composition is based on pictures by the artist, architect, and designer Viktor Hartmann. It was probably in 1868 that Mussorgsky first met Hartmann, not long after the latter's return to Russia from abroad. Both men were devoted to the cause of an intrinsically Russian art and quickly became friends. They likely met in the home of the influential critic Vladimir Stasov, who followed both of their careers with interest. According to Stasov's testimony, in 1868, Hartmann gave Mussorgsky two of the pictures that later formed the basis of Pictures at an Exhibition. In 1870, Mussorgsky dedicated the second song (\"In the Corner\") of the cycle The Nursery to Hartmann. Stasov remarked that Hartmann loved Mussorgsky's compositions, and particularly liked the \"Scene by the Fountain\" in his opera Boris Godunov. Mussorgsky had abandoned the scene in his original 1869 version, but at the requests of Stasov and Hartmann, he reworked it for Act 3 in his revision of 1872.",
+        "The years 1873–74 are associated with the staging of Boris Godunov, the zenith of Mussorgsky's career as a composer—at least from the standpoint of public acclaim. Mussorgsky's distant relative, friend, and roommate during this period, Arseniy Golenishchev-Kutuzov, describing the January 1874 premiere of the opera, remarked: \"During the winter, there were, I think, nine performances, and each time the theatre was sold out, each time the public tumultuously called for Mussorgsky.\" The composer's victory, however, was overshadowed by the hostile press he received from critics. Other circumstances conspired to dampen Mussorgsky's spirits. The disintegration of The Mighty Handful and their failure to understand his artistic goals contributed to the isolation he experienced as an outsider in Saint Petersburg's musical establishment. Golenishchev-Kutuzov wrote: \"[The Mighty Handful's] banner was held by Mussorgsky alone; all the other members had left it and pursued his own path ...\"",
+        "Hartmann's sudden death on 4 August 1873 from an aneurysm shook Mussorgsky along with others in Russia's art world. The loss of the artist, aged only 39, plunged the composer into deep despair. Stasov helped to organize a memorial exhibition of over 400 Hartmann works in the Imperial Academy of Arts in Saint Petersburg in February and March 1874. Mussorgsky lent to the exhibition the two pictures Hartmann had given him, and viewed the show in person. Later in June, two-thirds of the way through composing his song cycle Sunless, Mussorgsky was inspired to compose Pictures at an Exhibition, quickly completing the score in three weeks (2–22 June 1874). In a letter to Stasov (see photo), probably written on 12 June 1874, he describes his progress: The music depicts his tour of the exhibition, with each of the ten numbers of the suite serving as a musical illustration of an individual work by Hartmann.",
+        "Five days after finishing the composition, he wrote on the title page of the manuscript a tribute to Vladimir Stasov, to whom the work is dedicated. One month later, he added an indication that he intended to have it published."
+      ]
+    },
+    {
+      "heading": "Publication history",
+      "paragraphs": [
+        "Pictures at an Exhibition was first published by Mussorgsky's friend and colleague Nikolai Rimsky-Korsakov in 1886, five years after Mussorgsky's death."
+      ]
+    },
+    {
+      "heading": "Hartmann's pictures",
+      "paragraphs": [
+        "Mussorgsky based his musical material on drawings and watercolours by Hartmann produced mostly during the artist's travels abroad. Locales include Italy, France, Poland, Russia, and Ukraine. Today, most of the pictures from the Hartmann exhibition are lost, making it impossible to be sure in many cases which Hartmann works Mussorgsky had in mind.",
+        "Arts critic Alfred Frankenstein gave an account of Hartmann, with reproductions of his pictures, in the article \"Victor Hartmann and Modeste Mussorgsky\" in The Musical Quarterly (July 1939)."
+      ]
+    },
+    {
+      "heading": "Movements",
+      "paragraphs": [
+        "Vladimir Stasov's program, identified below, and the six known extant pictures suggest the ten pieces that make up the suite correspond to eleven pictures by Hartmann, with \"Samuel Goldenberg und Schmuÿle\" accounting for two. The five Promenades are not numbered with the ten pictures and consist in the composer's manuscript of two titled movements and three untitled interludes appended to the first, second, and fourth pictures."
+      ]
+    }
+  ],
+  "reception": [
+    "In 2009, the German pianist Lars David Kellner published the original version of Gnomus on his Mussorgsky album (Enharmonic) as a premiere. In 2014, the Russian pianist Andrej Hoteev presented (in a CD recording) a performance of \"Pictures at an Exhibition\" based on original manuscripts he consulted in the Russian National Library at Saint Petersburg. Hoteev found numerous discrepancies with conventional sheet music editions. He believes his recorded version expresses the composer's original intent. The most important deviations are documented with illustrations from the manuscripts in the accompanying CD booklet.",
+    "Further notable recordings exist from Theodore Kuchar, Valery Gergiev, Rafael Kubelík, Fritz Reiner and Riccardo Muti."
+  ],
+  "source": {
+    "title": "Pictures at an Exhibition",
+    "revision": 1384052978,
+    "date": "2026-11-06",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384052978",
+    "history": "https://en.wikipedia.org/wiki/Pictures_at_an_Exhibition?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The Erato recordings — original piano version",
+      "performers": "Mikhail Pletnev, piano",
+      "label": "Virgin / Erato / Warner Classics",
+      "source": "https://www.warnerclassics.com/sites/default/files/2025-06/Mikhail%20Pletnev.pdf",
+      "conductor": "",
+      "catalogue": "",
+      "date": "2025 collection of earlier recordings",
+      "format": "CD / lossless stereo; original piano version",
+      "interpretation_note": "Pletnev’s solo-piano performance restores Mussorgsky’s original medium, before Ravel’s familiar orchestration. Compare the varying weight of the Promenade and the changing physical character of the individual pictures.",
+      "sound_note": "Choose the original-piano performance on disc 10 of the 2025 collection, or the corresponding individual release. Audition low-register pitch, sharply profiled attacks and the scale of one piano; orchestral bass and percussion are not part of this version."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The Erato recordings — original piano version",
+      "performers": "Mikhail Pletnev, piano",
+      "label": "Virgin / Erato / Warner Classics",
+      "source": "https://www.warnerclassics.com/sites/default/files/2025-06/Mikhail%20Pletnev.pdf",
+      "conductor": "",
+      "catalogue": "",
+      "date": "2025 collection of earlier recordings",
+      "format": "CD / lossless stereo; original piano version",
+      "interpretation_note": "Pletnev’s solo-piano performance restores Mussorgsky’s original medium, before Ravel’s familiar orchestration. Compare the varying weight of the Promenade and the changing physical character of the individual pictures.",
+      "sound_note": "Choose the original-piano performance on disc 10 of the 2025 collection, or the corresponding individual release. Audition low-register pitch, sharply profiled attacks and the scale of one piano; orchestral bass and percussion are not part of this version."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Mikhail Pletnev, piano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 908
+}

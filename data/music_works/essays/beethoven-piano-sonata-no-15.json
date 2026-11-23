@@ -1,0 +1,97 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Piano Sonata No. 15 in D major, Op. 28, is a piano sonata by Ludwig van Beethoven. The name Pastoral or Pastorale became known through A. Cranz publishing of Beethoven's work, but was coined by a London publisher, Broderip & Wilkinson. While not as famous as its immediate predecessor, Piano Sonata No. 14, it is generally admired for its intricate technicality as well as for its beauty. The sonata takes roughly twenty-five minutes to play with its intended repeats.",
+        "Published in 1801, the work is dedicated to the Count Joseph von Sonnenfels."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "The sonata is in D major, and follows the typical four-movement form of the classical sonata."
+      ]
+    },
+    {
+      "heading": "I. Allegro",
+      "paragraphs": [
+        "The first movement, Allegro, begins in the tonic major with a repetitive and monotone bass line sometimes described as \"timpanic.\" This droning theme continues in various forms throughout the sonata. On top is the simple primary theme of the movement. Eventually, the work introduces a second, more tense melody in F minor, which builds up into a passage of constant quavers (eighth notes). The development of the movement runs through various minor keys, ever becoming more dramatic and angst-filled as it compresses the main theme into a repeated one-bar rhythm, which gradually fades away. It then recapitulates back into the themes of the beginning."
+      ]
+    },
+    {
+      "heading": "II. Andante",
+      "paragraphs": [
+        "The Andante movement is in D minor. The primary feature is the staccato semiquaver bass. There is a slight diversion in the tonic major involving dialogue between a dotted, staccato rhythm and a set of semiquaver triplets. It then returns to the primary melody."
+      ]
+    },
+    {
+      "heading": "III. Scherzo: Allegro vivace",
+      "paragraphs": [
+        "The Scherzo is in D major. Its most important feature is the contrast between four long notes, each an octave apart, and a fast quaver melody. The trio, in B minor, repeats a simple four-bar melody eight times over, with a relentless broken octave–chord bass figuration adding harmonic, rhythmic, and dynamic intensity as the repeats progress. It provides a diversion to the blithe scherzo, contrasting sharply in tone and adding gravity to the prevailing humor."
+      ]
+    },
+    {
+      "heading": "IV. Rondo: Allegro ma non troppo",
+      "paragraphs": [
+        "The finale is a rondo. Out of not only his piano sonatas but all of his published works up to this point, this is the first time that Beethoven decides to write ma non troppo. Some critics attribute the repeating bass line to a bagpipe, others to a dancing gigue. Beethoven employs various amusing, interesting and very adventurous episodes, all with different moods, rhythms, and harmonic texture. The coda, played a little faster than the allegro (Più allegro), can be termed as the only 'virtuoso' passage in the whole sonata."
+      ]
+    },
+    {
+      "heading": "\"Pastoral\"",
+      "paragraphs": [
+        "It has been debated whether the title \"pastoral\" refers to the sense of countryside and nature (the 6th symphony pastoral sense), or to its sense of calm, simplicity and lightness. Beethoven's publishers had a tendency to name his sonatas without consulting Beethoven himself."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 15 (Beethoven)",
+    "revision": 1353629227,
+    "date": "2026-05-11",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1353629227",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._15_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano sonatas — Tonhalle cycle",
+      "performers": "András Schiff, piano",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/product/ludwig-van-beethoven-the-piano-sonatas-volume-i-andras-schiff/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Recorded live in Zürich, 2004–06",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s live Zürich cycle treats the sonatas as an evolving musical language. Follow the conversation between the hands and the relation of a movement’s opening gesture to what follows. The complete cycle is distributed across eight volumes.",
+      "sound_note": ""
+    },
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano; Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 464
+}

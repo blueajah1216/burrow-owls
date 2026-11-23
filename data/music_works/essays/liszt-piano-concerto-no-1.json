@@ -1,0 +1,108 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Franz Liszt composed his Piano Concerto No. 1 in Eflat major, S.124 over a 26-year period; the main themes date from 1830, while the final version is dated 1849. The concerto consists of four movements and lasts approximately 20 minutes. It premiered in Weimar on February 17, 1855, with Liszt at the piano and Hector Berlioz conducting."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "Liszt made yet more changes before publication in 1856. Béla Bartók described it as \"the first perfect realisation of cyclic sonata form, with common themes being treated on the variation principle\"."
+      ]
+    },
+    {
+      "heading": "I. Allegro maestoso",
+      "paragraphs": [
+        "The piano then comes in with an octave passage, spanning four octaves. A duet ensues between the piano and the clarinet in a quiet and peaceful passage, which is soon taken over again by the main theme. Following this, the piano plays fast, downward chromatic octaves, before recapitulating a section from earlier in the movement, this time in G major.",
+        "The movement finishes with the main theme played by the strings while the piano imitates a harp with fast, quiet arpeggios, culminating with an upwards chromatic scale in sixths, diminishing to volume."
+      ]
+    },
+    {
+      "heading": "II. Quasi adagio",
+      "paragraphs": [
+        "The cellos and double basses introduce the Adagio section in a serene, unison cantabile, before the rest of the string section joins. Again, however, the cellos and double basses descend before the piano joins, in una corda. The piano uses the string theme and develops it further, playing in a nocturne-like style with soft, flowing left hand arpeggios and a cantabile melody in the right hand. The section reaches a climax where a strong fortissimo is played followed by a descending diminuendo scale.",
+        "After a brief general pause, the whole orchestra resumes, again playing the same theme. Then a cello plays the theme while the piano answers hurriedly with a developmental recitative section. This leads into a passage where solos in the woodwind section play a new theme while the piano plays long trills in the right hand and spread chords in the left. The passage is ended by the piano and clarinet in duet."
+      ]
+    },
+    {
+      "heading": "III. Allegretto vivace – Allegro animato",
+      "paragraphs": [
+        "The triangle starts the movement with the string section following it. (The frequent and prominent use of the triangle led the conservative critic Eduard Hanslick to mock the work as a \"Triangle Concerto\".) The piano develops the theme further. This occurs throughout the whole movement; however, previous themes from the last two movements are reintroduced and combined to give this concerto its unique rhapsody-like form. This movement is decidedly jocular in character, with the performance direction at the start of the piano line of \"capriccioso scherzando\", and delicate, playful duets between the woodwind and piano occurring throughout.",
+        "The second half of the movement, however, takes a darker turn, when the piano, after concluding the scherzo section, plays an eerie, tremolando passage in the lower registers, with a development of the first theme played above, at dynamic. After this, the downward chromatic octaves reappear, but this time at level, before the orchestra plays an ascending chromatic section, leading into a tonal recapitulation of the first theme. The movement ends with very similar music to the beginning of the first movement, with a blistering piano passage ending in an F diminished seventh chord (r.h.: F–Aflat–D–F)."
+      ]
+    },
+    {
+      "heading": "IV. Allegro marziale animato",
+      "paragraphs": [
+        "A descending Eflat major scale is played before the orchestra plays the theme of the Adagio in thematic transformation. The piano follows this with a blistering solo octaves passage before joining in duet with various solo woodwind instruments in a dainty, lively section. The movement continues bringing in all the themes from throughout the concerto and combining them sequentially. In the final few passages, a new chromatic theme is introduced in which the piano is playing semiquavers and triplet quavers at the same time, an exercise in polyrhythm, while in unison with the strings.",
+        "The piece ends in Liszt's bravura style, with the now-familiar downward chromatic octaves theme, played in this recapitulation at breakneck presto speed, before changing to contrary chromatic octaves, reaching the tonic key of Eflat major and dynamic. The orchestra alone has the last two notes, which Liszt carefully utilised to highlight the importance of the orchestra in the piece, not just as an accompanying device for the piano."
+      ]
+    }
+  ],
+  "reception": [
+    "The main themes of Liszt's first piano concerto are written in a sketchbook dated 1830, when Liszt was nineteen years old. He seems to have completed the work in 1849, yet made further adjustments in 1853. It was first performed at Weimar in 1855, with the composer at the piano and Hector Berlioz conducting."
+  ],
+  "source": {
+    "title": "Piano Concerto No. 1 (Liszt)",
+    "revision": 1379679812,
+    "date": "2026-10-11",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379679812",
+    "history": "https://en.wikipedia.org/wiki/Piano_Concerto_No._1_(Liszt)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano music",
+      "performers": "Leslie Howard, piano; collaborating orchestras in works for piano and orchestra",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDS44501%2F98",
+      "conductor": "",
+      "catalogue": "CDS44501/98",
+      "date": "",
+      "format": "CD / lossless stereo; versions and sessions vary",
+      "interpretation_note": "Howard’s enormous Liszt project is a repertoire reference as well as an interpretation. It includes different versions and the works for piano and orchestra. Choose the track matching the original work and version, rather than assuming a familiar title always identifies the same score.",
+      "sound_note": "The survey spans many recording sessions and engineers. For this work, audition the original lossless track and distinguish the piano’s low-register pitch from its resonance. This recommendation concerns the piano or piano-and-orchestra version; it does not substitute a piano transcription for an orchestral work."
+    },
+    {
+      "title": "Liszt & Grieg: Piano concertos",
+      "performers": "Stephen Hough, piano; Bergen Philharmonic Orchestra",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67824",
+      "conductor": "Andrew Litton",
+      "catalogue": "CDA67824",
+      "date": "Released 2011",
+      "format": "CD / studio-master lossless editions",
+      "interpretation_note": "Hough and Litton bring a sustained partnership to these standard concertos. Compare how the soloist handles the transition from a broad, singing line to rapid figuration, and how the orchestra answers rather than simply supports the piano.",
+      "sound_note": "A named studio-master edition for auditioning piano timbre, orchestral bass and depth behind the soloist. Follow the quiet wind-and-piano exchanges as closely as the tuttis; an impressive climax is less useful if the intimate passages lose scale and texture."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano music",
+      "performers": "Leslie Howard, piano; collaborating orchestras in works for piano and orchestra",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDS44501%2F98",
+      "conductor": "",
+      "catalogue": "CDS44501/98",
+      "date": "",
+      "format": "CD / lossless stereo; versions and sessions vary",
+      "interpretation_note": "Howard’s enormous Liszt project is a repertoire reference as well as an interpretation. It includes different versions and the works for piano and orchestra. Choose the track matching the original work and version, rather than assuming a familiar title always identifies the same score.",
+      "sound_note": "The survey spans many recording sessions and engineers. For this work, audition the original lossless track and distinguish the piano’s low-register pitch from its resonance. This recommendation concerns the piano or piano-and-orchestra version; it does not substitute a piano transcription for an orchestral work."
+    },
+    {
+      "title": "Liszt & Grieg: Piano concertos",
+      "performers": "Stephen Hough, piano; Bergen Philharmonic Orchestra",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67824",
+      "conductor": "Andrew Litton",
+      "catalogue": "CDA67824",
+      "date": "Released 2011",
+      "format": "CD / studio-master lossless editions",
+      "interpretation_note": "Hough and Litton bring a sustained partnership to these standard concertos. Compare how the soloist handles the transition from a broad, singing line to rapid figuration, and how the orchestra answers rather than simply supports the piano.",
+      "sound_note": "A named studio-master edition for auditioning piano timbre, orchestral bass and depth behind the soloist. Follow the quiet wind-and-piano exchanges as closely as the tuttis; an impressive climax is less useful if the intimate passages lose scale and texture."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Leslie Howard, piano; collaborating orchestras in works for piano and orchestra; Andrew Litton. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 744
+}

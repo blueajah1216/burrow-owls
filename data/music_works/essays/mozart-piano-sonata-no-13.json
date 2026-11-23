@@ -1,0 +1,74 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Sonata No. 13 in B-flat major, K. 333 (315c), also known as the \"Linz Sonata\", was composed by Wolfgang Amadeus Mozart in Linz at the end of 1783.",
+        "The autograph manuscript of the sonata is preserved in the Berlin State Library."
+      ]
+    },
+    {
+      "heading": "Dating",
+      "paragraphs": [
+        "There is no doubt the sonata was first published on 21 April 1784 in Vienna by Christoph Torricella (along with K. 284 and K. 454, as op. 7). The actual date of composition, however, has proven more difficult to determine. Because the manuscript is not written on the type of music paper Mozart is known to have used in Vienna, scholars believed the piece was composed before Mozart moved there. Thus Köchel, in the first edition of his Mozart catalog (1862), gave the hypothetical date 1779, later clarified by Georges de Saint-Foix (1936) to \"Salzburg, beginning of January–March 1779.\" However, Alfred Einstein, in the third edition of the Köchel catalog (1937), said it was composed in \"late summer 1778 in Paris.\" This date was maintained even until the sixth edition of the Köchel catalog (1964).",
+        "More recently, this date has been invalidated by the findings of Wolfgang Plath and Alan Tyson. On the basis of Mozart's script, Plath assigns the piece to the time around 1783/84, \"likely not long before the appearance of the first print.\" Furthermore, Tyson convincingly demonstrates through paper tests that the work was composed at the end of 1783, likely in November, around the same time as the \"Linz Symphony\", K. 425, when the Mozart couple made a stopover in Linz on their way back to Vienna from Salzburg. This new dating also fits stylistic criteria."
+      ]
+    },
+    {
+      "heading": "I. Allegro",
+      "paragraphs": [
+        "The first movement is in sonata form and is generally lively in character. It begins in the key of Bflat major and eventually cadences on the dominant, F major. The development section starts in F major and modulates through several keys before recapitulating on the tonic."
+      ]
+    },
+    {
+      "heading": "II. Andante cantabile",
+      "paragraphs": [
+        "The second movement is marked Andante cantabile and is also in sonata form, but in the subdominant key of Eflat major. The movement opens with thirds in the right hand progressing to the more lyrical theme of the movement accompanied by flowing broken triads in the left hand. It soon modulates to Bflat major for a minuet-like section. After this, the movement begins to modulate back to Eflat major for a repeat of the exposition. However, after the first repeat, just as it seems to settle again in Eflat major, the development part begins in F minor. Then, it modulates to C minor, to Aflat major, to F minor, then Dflat minor, then Aflat minor, and finally back to the tonic, Eflat major at which point the recapitulation occurs. There are some striking dissonances in this movement, especially at the beginning of the development section.."
+      ]
+    },
+    {
+      "heading": "III. Allegretto grazioso",
+      "paragraphs": [
+        "The third movement is a sonata-rondo which unusually climaxes in a substantial composed Cadenza between bars 171 and 198. Some aspects of the melody are suggestive of the melody from the first movement, especially in the final phrases of the coda. The often virtuosic passagework and inclusion of a cadenza preceded by a forte tonic 6/4 are generic indicators of Mozart's concerto writing and are suggestive of a playful blending of sonata and concerto styles."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 13 (Mozart)",
+    "revision": 1350527254,
+    "date": "2026-04-22",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1350527254",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._13_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Complete solo keyboard music",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "Original CD / lossless stereo",
+      "interpretation_note": "Brautigam’s complete Mozart keyboard survey supplies a period-instrument alternative to modern-piano cycles. Listen for the way quick decay, register changes and the character of the bass influence articulation and phrase length.",
+      "sound_note": "Audition the fortepiano’s scale and colour on the specific sonata volume. The source identifies a complete Mozart project, but these are CD-era recordings and should not be confused with Brautigam’s later SACD concerto cycle. The comparison is about instrument and presentation, not simply higher file resolution."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Complete solo keyboard music",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "Original CD / lossless stereo",
+      "interpretation_note": "Brautigam’s complete Mozart keyboard survey supplies a period-instrument alternative to modern-piano cycles. Listen for the way quick decay, register changes and the character of the bass influence articulation and phrase length.",
+      "sound_note": "Audition the fortepiano’s scale and colour on the specific sonata volume. The source identifies a complete Mozart project, but these are CD-era recordings and should not be confused with Brautigam’s later SACD concerto cycle. The comparison is about instrument and presentation, not simply higher file resolution."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 539
+}

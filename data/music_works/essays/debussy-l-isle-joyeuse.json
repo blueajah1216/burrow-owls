@@ -1,0 +1,66 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "L'isle joyeuse, L. 106 (The Joyful Island) is a piece for solo piano by Claude Debussy composed in 1904. It is assumed that the painting The Embarkation for Cythera by Jean-Antoine Watteau served as inspiration for the piece, with Debussy reimagining a group's journey to Cythera, the island considered Aphrodite's birthplace, and their subsequent ecstatic unions of love upon arrival."
+      ]
+    },
+    {
+      "heading": "Exposition, bars 1–98",
+      "paragraphs": [
+        "The introduction creates a whole tone context. This changes to an A Lydian context which, in bars 15–21, transitions, through the addition of G natural, to the whole tone context of a new motive at bar 21. This A Lydian context serves to transition from the whole tone mode on A to the A major context, inflected by occasional Lydian Dsharps, of the second theme at bar 67."
+      ]
+    },
+    {
+      "heading": "Middle, bars 99–159",
+      "paragraphs": [
+        "The other transposition of the whole tone scale, avoided in the outer sections, is used and provides further harmonic contrast."
+      ]
+    },
+    {
+      "heading": "Recapitulation, bars 160–255",
+      "paragraphs": [
+        "The second subject appears in pure A major, the \"ultimate tonal goal of the piece\". The opening codas \"louder and more animatedly until the very end\". It ends with a loud tremolo, a group of grace notes ascending to two octaves of A notes in the highest registers of the piano, and a quick, final arpeggio, the same arpeggio used to accompany the first use of the second subject, played downwards, hitting the lowest note on the keyboard (A0) markedly."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "L'isle joyeuse",
+    "revision": 1346361335,
+    "date": "2026-03-31",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1346361335",
+    "history": "https://en.wikipedia.org/wiki/L%27isle_joyeuse?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Complete works for piano — five-volume cycle",
+      "performers": "Jean-Efflam Bavouzet, piano",
+      "label": "Chandos",
+      "source": "https://www.chandos.net/products/catalogue/CHAN%2010421",
+      "conductor": "",
+      "catalogue": "Cycle: CHAN 10421, 10443, 10467, 10497, 10545",
+      "date": "",
+      "format": "CD / studio-master lossless editions",
+      "interpretation_note": "Bavouzet’s complete cycle is a useful reference for Debussy’s combination of precision and freedom. Listen for how a change of articulation or register creates a new colour, and how the accompaniment continues moving under an apparently suspended melody. Find the individual work in the five-volume sequence.",
+      "sound_note": "A studio recording to audition for gradations of piano colour and the decay of quiet chords. The source links the opening volume, containing both books of Préludes; other works belong to later volumes of the same cycle. Compare the stereo image and pedal resonance at moderate volume, not only the brightest passages."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Complete works for piano — five-volume cycle",
+      "performers": "Jean-Efflam Bavouzet, piano",
+      "label": "Chandos",
+      "source": "https://www.chandos.net/products/catalogue/CHAN%2010421",
+      "conductor": "",
+      "catalogue": "Cycle: CHAN 10421, 10443, 10467, 10497, 10545",
+      "date": "",
+      "format": "CD / studio-master lossless editions",
+      "interpretation_note": "Bavouzet’s complete cycle is a useful reference for Debussy’s combination of precision and freedom. Listen for how a change of articulation or register creates a new colour, and how the accompaniment continues moving under an apparently suspended melody. Find the individual work in the five-volume sequence.",
+      "sound_note": "A studio recording to audition for gradations of piano colour and the decay of quiet chords. The source links the opening volume, containing both books of Préludes; other works belong to later volumes of the same cycle. Compare the stereo image and pedal resonance at moderate volume, not only the brightest passages."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Jean-Efflam Bavouzet, piano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 228
+}

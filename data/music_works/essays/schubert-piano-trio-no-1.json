@@ -1,0 +1,57 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Trio No. 1 in Bflat major for piano, violin, and cello, D. 898, was written by Franz Schubert in 1827. The composer finished the work in 1828, in the last year of his life. It was published in 1836 as Opus 99, eight years after the composer's death. Like the Eflat major piano trio, it is an unusually large scale work for piano trio, taking around 40 minutes in total to perform."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "The first movement (time44, Bflat major) is in sonata form with two main themes in the exposition. The first theme is characterized by dotted rhythms and irregular phrase lengths, while the second theme by contrast has lyrical melodies and regular phrases. As is typical in a classical piece, the development section expands on both themes, going into remote keys and often becoming turbulent. In the last section of the development, fragmented versions of the main theme are presented in a succession of keys, each closer to the central key than the one before.",
+        "The second movement (time68, Eflat major) is in the style of a gondola song with a lilting melody and swaying rhythm. Like some of Schubert's other late slow movements, there is a contrasting section which is more turbulent. Soon after, however, calm is restored.",
+        "The third movement (time34, Bflat major) is in the classical minuet form. The scherzo proper features heavy counterpoint, with the three instruments constantly imitating each other. The trio section is a relaxed waltz.",
+        "The principal theme of the last movement (rondo, time24, Bflat major) resembles that of one of Schubert's songs, \"Skolie\", although this resemblance might be accidental. A two-bar rhythm is prevalent, giving the marked impression of alla breve time rather than time24, almost as if Schubert notated it time24 to avoid the frequent syncopations (in the equivalent alla breve, the music starts from the weak beat) which, though sounding smooth in actual performance, look clunky and cumbersome on the score. The sections in time24 are interrupted three times by passages in time32 time, in the style of a polonaise. These give further credence to the theory that the minim is in fact the basic time unit in this movement. The music ends with a coda marked Presto."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Trio No. 1 (Schubert)",
+    "revision": 1375861599,
+    "date": "2026-09-20",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375861599",
+    "history": "https://en.wikipedia.org/wiki/Piano_Trio_No._1_(Schubert)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Piano trio D898 / Notturno D897",
+      "performers": "Florestan Trio",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67273",
+      "conductor": "",
+      "catalogue": "CDA67273",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "A modern reference for the trio’s balance of lyricism, rhythmic energy and long-range continuity. Listen to the musical handovers between players, particularly when a familiar theme returns in a different instrumental colour.",
+      "sound_note": "Audition the piano’s resonance against the strings and the cello’s position within the ensemble. The sense of an intimate conversation should survive both the quiet passages and the more expansive climaxes."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Piano trio D898 / Notturno D897",
+      "performers": "Florestan Trio",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA67273",
+      "conductor": "",
+      "catalogue": "CDA67273",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "A modern reference for the trio’s balance of lyricism, rhythmic energy and long-range continuity. Listen to the musical handovers between players, particularly when a familiar theme returns in a different instrumental colour.",
+      "sound_note": "Audition the piano’s resonance against the strings and the cello’s position within the ensemble. The sense of an intimate conversation should survive both the quiet passages and the more expansive climaxes."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Florestan Trio. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 370
+}

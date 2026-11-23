@@ -1,0 +1,69 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Concerto No. 14 in Eflat major, K. 449, is a composition for solo piano and orchestra by Wolfgang Amadeus Mozart, written in Vienna in 1784."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "The Piano Concerto in E-flat is the first work that Mozart entered into his personal catalog, a notebook of his music which he kept for the rest of his life, indicating the main themes and dates of completion of each work. From this primary source, it is known that he finished the concerto on 9 February 1784. Mozart had begun the concerto while writing the three previous ones for his subscription concerts of 1782–1783. However, he did not resume work on it until 1784, when he completed it alongside the 15th and 16th concertos (K. 450 and 451). In a letter to his father, having mentioned the technical difficulty of these concertos, Mozart then adds \"The one in E-flat does not belong at all to the same category. It is a concerto of an entirely special manner.\"",
+        "While critics such as Charles Rosen, Cuthbert Girdlestone and Arthur Hutchings have hailed K. 450 and K. 451 as heralding a new epoch in Mozart's concerto writing, opinions on K. 449 are more qualified. Girdlestone regarded it as \"something exceptional\", describing the first movement as \"born of an unstable, restless mood, sometimes petulant and irascible\". Alfred Einstein noted its singular character, commenting that \"Mozart never wrote another concerto like it, either before or afterwards.\"",
+        "Like his earlier concertos, Nos. 11, K. 413, 12, K. 414, and 13, K. 415, Mozart wrote the E-flat Piano Concerto for his subscription concerts, \"either with a large orchestra with wind instruments or merely a quattro\". Neal Zaslaw has pointed out that this most likely meant performance with a string section of four parts, rather than one instrument to each part."
+      ]
+    },
+    {
+      "heading": "I. Allegro vivace",
+      "paragraphs": [
+        "The first movement begins in a time signature, an unusual feature among Mozart's 23 original piano concertos. Among them, only this concerto, and Nos. 11 and 24 open with a movement in this time signature.",
+        "The first phrase of this concerto begins ambiguously. A unison Eflat followed by a C, then a G, is followed by the dominant chord's leading tone (Anatural) trilled up to the dominant, Bflat. This progression seems to suggest a dominant cadence in the dominant key of Bflat. In other words, C minor to F to Bflat (ii – V – I in Bflat). There is an immediate modulation, through a fiery C-minor passage, into Bflat major. Here a possible second theme is heard, played by strings, winds not coming in until its later strain (near the modulation back into Eflat)."
+      ]
+    },
+    {
+      "heading": "II. Andantino",
+      "paragraphs": [
+        "The second movement, in Bflat major, combines a three-part variation and sonata rondo form. Its second theme is in F major, and the middle part modulates briefly to B minor."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Concerto No. 14 (Mozart)",
+    "revision": 1379233264,
+    "date": "2026-10-08",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379233264",
+    "history": "https://en.wikipedia.org/wiki/Piano_Concerto_No._14_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano concertos — fortepiano edition",
+      "performers": "Ronald Brautigam, fortepiano; Kölner Akademie; additional soloists/ensemble in the multiple-keyboard concertos",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/mozart-complete-piano-concertos.html",
+      "conductor": "Michael Alexander Willens; see individual credits for multiple-keyboard works",
+      "catalogue": "BIS-2544 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A period-keyboard perspective on Mozart’s concerto writing. Compare the solo instrument’s lighter bass and quicker decay with a modern grand, and listen to the balance between keyboard figuration and independent wind lines. Consult the track credits for the multiple-keyboard concertos.",
+      "sound_note": "The named complete SACD set is a useful audition choice for natural instrumental scale. Listen for the keyboard’s changing colour rather than sheer weight; a revealing system should keep the orchestral bass and the fortepiano’s bass distinct."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano concertos — fortepiano edition",
+      "performers": "Ronald Brautigam, fortepiano; Kölner Akademie; additional soloists/ensemble in the multiple-keyboard concertos",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/mozart-complete-piano-concertos.html",
+      "conductor": "Michael Alexander Willens; see individual credits for multiple-keyboard works",
+      "catalogue": "BIS-2544 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A period-keyboard perspective on Mozart’s concerto writing. Compare the solo instrument’s lighter bass and quicker decay with a modern grand, and listen to the balance between keyboard figuration and independent wind lines. Consult the track credits for the multiple-keyboard concertos.",
+      "sound_note": "The named complete SACD set is a useful audition choice for natural instrumental scale. Listen for the keyboard’s changing colour rather than sheer weight; a revealing system should keep the orchestral bass and the fortepiano’s bass distinct."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Michael Alexander Willens; see individual credits for multiple-keyboard works. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 465
+}

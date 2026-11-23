@@ -1,0 +1,66 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Ballade No. 2 in F major, Op. 38 is a ballade for solo piano by Frédéric Chopin, completed in 1839. A typical performance lasts seven to eight minutes."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "Chopin started composing the ballade in 1836. It was one of various unfinished works he took with him to Mallorca for a winter stay with George Sand. Chopin announced completion of the ballade in a letter dated 14 December 1838, and by January 1840, he had sold the work to Breitkopf & Härtel for publication, along with the Piano Sonata No. 2, Scherzo No. 3, Polonaises Op. 40, Mazurkas Op. 41, Nocturnes Op. 37, and Impromptu No. 2.",
+        "Robert Schumann, who had dedicated his Kreisleriana, Op. 16, to Chopin, received the dedication of this ballade in return.",
+        "The piece has been criticized by some prominent pianists and musicologists, including its dedicatee Schumann, as a less ingenious work than the first. There is some degree of disagreement as to its inspiration, with the claim, often made that it was inspired by Adam Mickiewicz's poem Świtezianka, the lake of Willis, but this claim is unsubstantiated, and the Ballade No. 3 is sometimes attributed to this poem as well."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "As with Ballades Nos. 3 and 4, the Ballade No. 2 is written in compound duple (time68) time.",
+        "It opens quietly on the dominant of the F major key, with repeated Cs in both the left and right hands. This quickly progresses to a melody and development with the performance instruction sotto voce (quietly). This section fades out with several repeated As in the right hand.",
+        "The next section of the ballade, in stark contrast to the first, opens with the performance instruction Presto con fuoco (very fast with fire). It is in an unusual key for a secondary melody; instead of being in the parallel minor of F minor, it is instead in A minor. Chopin scholar and biographer Frederick Niecks writes of it, \"The entrance of the presto ... seems out of keeping with what precedes, but what we hear after... justifies the presence of the presto.\" The contrast of these two sections is likely an embodiment of the dedicatee Schumann's famous dual alter egos – Eusebius, which embodies a gentle, introspective, and dreamy nature, and Florestan, which embodies a volatile, passionate, and wrathful nature.",
+        "The piece shortly returns to its original tempo and style, and the first melody is further elaborated. Here, Chopin incorporates variations on the melody not present in the initial expository stage of the piece. This development progresses until the Presto con fuoco theme is reintroduced and recapitulated. This time, it is elaborated on as well before ending abruptly. The original F major theme is then echoed once more, but now in A minor (the key of the Presto), and the piece fades out. It is thus that the piece ends, without returning to its tonic key.",
+        "Like the other three ballades, this ballade is generally considered one of Chopin's most technically and musically demanding works."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Ballade No. 2 (Chopin)",
+    "revision": 1385130163,
+    "date": "2026-11-12",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385130163",
+    "history": "https://en.wikipedia.org/wiki/Ballade_No._2_(Chopin)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete works",
+      "performers": "Garrick Ohlsson, piano; collaborating artists in concertos, chamber music and songs",
+      "label": "Hyperion / originally Arabesque",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDS44351%2F66",
+      "conductor": "",
+      "catalogue": "CDS44351/66",
+      "date": "Hyperion reissue 2008",
+      "format": "Lossless stereo; recording venues vary",
+      "interpretation_note": "Ohlsson’s comprehensive survey offers a consistent point of reference across Chopin’s forms. Compare the rhythmic freedom of a singing line with the steadiness of its accompaniment, and distinguish a structural climax from a merely loud passage.",
+      "sound_note": "This is a lossless stereo reference spanning several sessions, venues and engineers, so the presentation varies across the set. Audition the precise disc containing the work: listen for bass pitch, the space around the piano and the length of a note after its attack. A complete set is not a guarantee of identical sound."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete works",
+      "performers": "Garrick Ohlsson, piano; collaborating artists in concertos, chamber music and songs",
+      "label": "Hyperion / originally Arabesque",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDS44351%2F66",
+      "conductor": "",
+      "catalogue": "CDS44351/66",
+      "date": "Hyperion reissue 2008",
+      "format": "Lossless stereo; recording venues vary",
+      "interpretation_note": "Ohlsson’s comprehensive survey offers a consistent point of reference across Chopin’s forms. Compare the rhythmic freedom of a singing line with the steadiness of its accompaniment, and distinguish a structural climax from a merely loud passage.",
+      "sound_note": "This is a lossless stereo reference spanning several sessions, venues and engineers, so the presentation varies across the set. Audition the precise disc containing the work: listen for bass pitch, the space around the piano and the length of a note after its attack. A complete set is not a guarantee of identical sound."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Garrick Ohlsson, piano; collaborating artists in concertos, chamber music and songs. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 497
+}

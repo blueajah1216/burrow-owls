@@ -1,0 +1,81 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Benjamin Britten's Violin Concerto, Op. 15, was written from 1938 to 1939 and dedicated to Henry Boys, his fellow pupil and close friend at the Royal College of Music. Britten worked on it while staying with Aaron Copland and completed it in Quebec."
+      ]
+    },
+    {
+      "heading": "Revisions",
+      "paragraphs": [
+        "Britten revised the concerto in 1950, 1954, and 1965. The first revision, including alterations of the solo violin part prepared with the assistance of Manoug Parikian, was performed by Bronislav Gimpel and the Royal Philharmonic Orchestra under Thomas Beecham in 1951."
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "The concerto is scored for solo violin and an orchestra of 3 flutes (2nd and 3rd doubling piccolo), 2 oboes (2nd doubling cor anglais), 2 clarinets, 2 bassoons, 4 horns, 3 trumpets, 3 trombones, tuba, percussion (timpani, glockenspiel, cymbals, triangle, bass drum, side drum, and tenor drum), harp, and strings.",
+        "This form, although in three movements, is highly unlike that of concertos from the Classical and Romantic eras. First used in the First Violin Concerto of Sergei Prokofiev, this design is also evident in the concertos of William Walton and later in Shostakovich's first violin concerto, that has a structure that clearly recalls Britten's concerto."
+      ]
+    },
+    {
+      "heading": "I. Moderato con moto – Agitato – Tempo primo",
+      "paragraphs": [
+        "The work opens with a series of timpani strokes, a reminder perhaps of Beethoven's 1806 Violin Concerto. The rhythm is taken up by the bassoon and other instruments, persisting as an ostinato throughout the entire work. The violin enters with a song-like lament, soaring above the orchestra. The music is soon interrupted by a more militaristic and percussive secondary theme."
+      ]
+    },
+    {
+      "heading": "II. Vivace – Animando – Largamente – Cadenza",
+      "paragraphs": [
+        "The ensuing second movement, cast as a wild, moto perpetuo scherzo, unmistakably recalls Prokofiev. The movement culminates in an impressive cadenza which, while recalling musical material from both the first and second movements, acts as an organic link straight into the finale."
+      ]
+    },
+    {
+      "heading": "III. Passacaglia: Andante lento (Un poco meno mosso)",
+      "paragraphs": [
+        "As the finale, Britten uses a passacaglia: a set of variations on a ground bass, in the tradition of the Baroque chaconnes by Purcell and Bach. The ground bass, tonally unstable, is initially introduced by the trombone, as the violin recalls its lyrical theme from the first movement. Individual variations unfold, taking up characters of song, dance, capriccio and march. By the end, the ground bass is reduced to chant-like reminiscences; the orchestra leaves hints of an unmistakable D major chord, while the soloist is left undecided in a trill between the notes F-natural and G-flat."
+      ]
+    }
+  ],
+  "reception": [
+    "It was premiered in New York on 29 March 1940 by the Spanish violinist Antonio Brosa with the New York Philharmonic conducted by John Barbirolli. A year after its first performance in New York, the concerto was performed for the first time in England at Queen's Hall on 6 April 1941. It was conducted by Basil Cameron, and the soloist was Thomas Matthews, leader of the London Philharmonic Orchestra. It received its first broadcast performance with the BBC Orchestra, conducted by Clarence Raybould and Thomas Matthews as soloist, on 28 April 1941."
+  ],
+  "source": {
+    "title": "Violin Concerto (Britten)",
+    "revision": 1343796773,
+    "date": "2026-03-16",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1343796773",
+    "history": "https://en.wikipedia.org/wiki/Violin_Concerto_(Britten)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Britten: piano & violin concertos",
+      "performers": "Mark Lubotsky, violin; English Chamber Orchestra",
+      "label": "Decca",
+      "source": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1213.pdf",
+      "conductor": "Benjamin Britten",
+      "catalogue": "Decca 4737152 reissue",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Britten’s own account with Lubotsky provides a direct link with the concerto’s performing history; BBC Radio 3 selected it in Building a Library. Compare the long passacaglia’s sense of direction with the soloist’s more volatile earlier exchanges.",
+      "sound_note": "The Decca lossless stereo edition is a useful analogue reference. Judge the relationship of violin, timpani and orchestral bass, and whether the solo instrument remains integrated with the ensemble when its line becomes intensely exposed."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Britten: piano & violin concertos",
+      "performers": "Mark Lubotsky, violin; English Chamber Orchestra",
+      "label": "Decca",
+      "source": "https://downloads.bbc.co.uk/radio3/classical/cdreview/bal1213.pdf",
+      "conductor": "Benjamin Britten",
+      "catalogue": "Decca 4737152 reissue",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Britten’s own account with Lubotsky provides a direct link with the concerto’s performing history; BBC Radio 3 selected it in Building a Library. Compare the long passacaglia’s sense of direction with the soloist’s more volatile earlier exchanges.",
+      "sound_note": "The Decca lossless stereo edition is a useful analogue reference. Judge the relationship of violin, timpani and orchestral bass, and whether the solo instrument remains integrated with the ensemble when its line becomes intensely exposed."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Benjamin Britten. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 479
+}

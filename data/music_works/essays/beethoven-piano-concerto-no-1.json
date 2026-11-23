@@ -1,0 +1,76 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Ludwig van Beethoven's Piano Concerto No. 1 in C major, Op. 15, was written in 1795, then revised in 1800. It was possibly first performed by Beethoven at his first public concert in Vienna on 29 March 1795. It was first published in 1801 in Vienna with dedication to his pupil Princess Anna Louise Barbara Odescalchi (née Countess von Keglević), known to her friends as \"Babette\".",
+        "Although this was Beethoven's first piano concerto to be published, it was actually his third attempt at the genre, following an unpublished piano concerto in Eflat major of 1784 and the Piano Concerto No. 2. The latter was published in 1801 in Leipzig after the Piano Concerto No. 1, but was composed over a period of years, perhaps beginning ca. 1788."
+      ]
+    },
+    {
+      "heading": "Movements",
+      "paragraphs": [
+        "As with the Piano Concerto No. 2, this C major concerto reflects Beethoven's assimilation of the styles of Mozart and Haydn, while its abrupt harmonic shifts demonstrate Beethoven's musical personality. It adheres to the concerto variant of sonata form and is scored for solo piano and an orchestra consisting of flute, 2 oboes, 2 clarinets, 2 bassoons, 2 horns, 2 trumpets, timpani, and strings. The flute, oboes, trumpets, and timpani are tacet during the second movement."
+      ]
+    },
+    {
+      "heading": "I. Allegro con brio",
+      "paragraphs": [
+        "The first movement is in sonata form, but with an added orchestral exposition, a cadenza, and a coda. It has a main theme with its motifs repeated many times, and a more lyrical second theme. In the orchestral exposition, the second theme changes its keys many times, but mainly in G major for the second exposition. The development starts in Eflat major, then modulates to C minor for the retransition, which ends with an octave glissando. The recapitulation is entirely in C major.",
+        "There are three options for the cadenza to this movement, which vary in length and difficulty. The coda is played by the orchestra alone. Performances vary in length from fourteen to eighteen minutes."
+      ]
+    },
+    {
+      "heading": "II. Largo",
+      "paragraphs": [
+        "The second movement is in the key of Aflat major, in this context a key relatively remote from the concerto's opening key of C major. If the movement adhered to traditional form, its key would be F major, the subdominant key, or in G major, the dominant key. The clarinets are given an unusually prominent role in this movement, having the melody as often as violins.",
+        "Like many slow movements, this movement is in ternary (ABA) form. Its opening A section presents several themes that are then developed in the middle B section."
+      ]
+    },
+    {
+      "heading": "III. Rondo. Allegro scherzando",
+      "paragraphs": [
+        "The third movement is a seven-part sonata rondo (ABACABA), a traditional third-movement form in classical concerti. The piano states the main theme, which is then repeated by the orchestra. The two B sections (subordinate themes) are in G major and C major respectively. The middle section is in A minor.",
+        "Two short cadenzas are indicated by Beethoven in this movement, one just before the final return to the main theme, and another one immediately before the end of the movement, which finishes with a striking dynamic contrast; the piano plays a melody quietly, but the orchestra then ends the movement forcefully."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Concerto No. 1 (Beethoven)",
+    "revision": 1373436279,
+    "date": "2026-09-06",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1373436279",
+    "history": "https://en.wikipedia.org/wiki/Piano_Concerto_No._1_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The five piano concertos",
+      "performers": "Stephen Hough, piano; Finnish Radio Symphony Orchestra",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA68291%2F3",
+      "conductor": "Hannu Lintu",
+      "catalogue": "CDA68291/3",
+      "date": "Released 2020",
+      "format": "CD / studio-master lossless editions",
+      "interpretation_note": "Hough and Lintu provide a unified modern survey across all five concertos. Compare the soloist’s evolving relationship with the orchestra, from conversational exchange to a much more expansive symphonic partnership.",
+      "sound_note": "A recent studio-master edition to audition for the piano’s changing scale within an orchestral texture. Listen to the pitch of low piano notes when the orchestral bass is active and to the space surrounding quiet wind entries."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The five piano concertos",
+      "performers": "Stephen Hough, piano; Finnish Radio Symphony Orchestra",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDA68291%2F3",
+      "conductor": "Hannu Lintu",
+      "catalogue": "CDA68291/3",
+      "date": "Released 2020",
+      "format": "CD / studio-master lossless editions",
+      "interpretation_note": "Hough and Lintu provide a unified modern survey across all five concertos. Compare the soloist’s evolving relationship with the orchestra, from conversational exchange to a much more expansive symphonic partnership.",
+      "sound_note": "A recent studio-master edition to audition for the piano’s changing scale within an orchestral texture. Listen to the pitch of low piano notes when the orchestral bass is active and to the space surrounding quiet wind entries."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Hannu Lintu. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 513
+}

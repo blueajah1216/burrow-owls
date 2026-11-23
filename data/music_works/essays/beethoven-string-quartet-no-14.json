@@ -1,0 +1,96 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The String Quartet No. 14 in Csharp minor, Op. 131, was completed by Ludwig van Beethoven in 1826. It is the last-composed of a trio of string quartets, written in the order Opp. 132, 130 (with the Große Fuge ending), 131.",
+        "It was Beethoven's favourite of the late quartets: he is quoted as remarking to a friend that he would find \"a new manner of part-writing and, thank God, less lack of imagination than before\". It is said that upon listening to a performance of this quartet Schubert remarked, \"After this, what is left for us to write?\""
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "Op. 131 is often grouped with 132 and 130. There is motivic sharing among the three works. In particular, the \"motto\" fugue of the leading note rising to the tonic before moving to the minor sixth and then dropping down to the dominant is an important figure these works share.",
+        "This quartet is one of Beethoven's most elusive works musically. The topic has been written about extensively since very early after its creation, from Karl Holz, the second violinist of the Schuppanzigh Quartet, to Richard Wagner, to contemporary musicologists. One popular topic is a possible religious/spiritual genesis for this work, supported by similarities to the Missa Solemnis. In the first movement of Op. 131, the continually flowing texture resembles the earlier work's Benedictus and Dona Nobis Pacem. In addition, purposely or not, Beethoven quotes a motivic figure from Missa Solemnis in the quartet's second movement.",
+        "A week before Schubert's death, Holz and his string quartet visited to play for him. The last musical work Schubert wished to hear was the String Quartet No. 14; Holz later recalled that \"Schubert was sent into such transports of delight and enthusiasm and was so overcome that we all feared for him.\"",
+        "The piece was featured in the plot of the 2012 film A Late Quartet. It also featured in the Band of Brothers episode \"Why We Fight\"."
+      ]
+    },
+    {
+      "heading": "III. Allegro moderato – Adagio",
+      "paragraphs": [
+        "In the spirit of recitativo obbligato following the key of B minor; the modulation from B minor to E major functions as a short introduction to the next movement."
+      ]
+    },
+    {
+      "heading": "IV. Variations",
+      "paragraphs": [
+        "This movement is the apotheosis of the 'Grand Variation' form from Beethoven's late period."
+      ]
+    },
+    {
+      "heading": "VI. Adagio quasi un poco andante",
+      "paragraphs": [
+        "In Gsharp minor, this movement is in bar form with a coda, which serves as a slow, sombre introduction to the next movement. Emil Breslaur suggested a relation between its melody and that of Kol Nidre."
+      ]
+    },
+    {
+      "heading": "VII. Allegro",
+      "paragraphs": [
+        "The finale is in sonata form and returns to the home key of Csharp minor."
+      ]
+    }
+  ],
+  "reception": [
+    "This work is dedicated to Baron Joseph von Stutterheim as a gesture of gratitude for taking Beethoven's nephew Karl into the army after a suicide attempt. Beethoven died before the work's publication by Schott Music and before its first performance, the date of which is uncertain."
+  ],
+  "source": {
+    "title": "String Quartet No. 14 (Beethoven)",
+    "revision": 1386296203,
+    "date": "2026-11-17",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386296203",
+    "history": "https://en.wikipedia.org/wiki/String_Quartet_No._14_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete string quartets",
+      "performers": "Takács Quartet",
+      "label": "Decca",
+      "source": "https://www.deccaclassics.com/en/catalogue/products/beethoven-string-quartets-takacs-quartet-612",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "An expressive modern-instrument reference across Beethoven’s early, middle and late quartet writing. Listen to the changing role of the first violin: leadership repeatedly gives way to argument, accompaniment and a more equal conversation.",
+      "sound_note": ""
+    },
+    {
+      "title": "Beethoven Around the World — complete audio cycle",
+      "performers": "Quatuor Ébène",
+      "label": "Erato",
+      "source": "https://www.warnerclassics.com/release/quatuor-ebene-beethoven",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Audio performances recorded 2019–20",
+      "format": "Complete audio cycle: CD / lossless; venues vary",
+      "interpretation_note": "A twenty-first-century account recorded in performances across several cities. Compare the ensemble’s immediate response to changes of character with the more settled studio approach of an older complete cycle.",
+      "sound_note": "Choose the 2019–20 audio cycle, rather than the separate 2020 Paris video cycle discussed on the label page. Because the audio performances come from several halls, this is also an invitation to hear how venue and microphone perspective change the apparent size of a quartet."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Beethoven Around the World — complete audio cycle",
+      "performers": "Quatuor Ébène",
+      "label": "Erato",
+      "source": "https://www.warnerclassics.com/release/quatuor-ebene-beethoven",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Audio performances recorded 2019–20",
+      "format": "Complete audio cycle: CD / lossless; venues vary",
+      "interpretation_note": "A twenty-first-century account recorded in performances across several cities. Compare the ensemble’s immediate response to changes of character with the more settled studio approach of an older complete cycle.",
+      "sound_note": "Choose the 2019–20 audio cycle, rather than the separate 2020 Paris video cycle discussed on the label page. Because the audio performances come from several halls, this is also an invitation to hear how venue and microphone perspective change the apparent size of a quartet."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Takács Quartet; Quatuor Ébène. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 462
+}

@@ -1,0 +1,68 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Musical Offering (German: Musikalisches Opfer or Das Musikalische Opfer), BWV 1079, is a collection of keyboard canons, fugues, and other pieces of music by Johann Sebastian Bach, all based on a single musical theme given to him by Frederick the Great (King Frederick II of Prussia), to whom they are dedicated. They were published in September 1747. The Ricercar a 6, a six-voice fugue that is regarded as the high point of the entire work, was put forward by the musicologist Charles Rosen as the most significant piano composition in history, partly because it is one of the first. This ricercar is also occasionally called the Prussian Fugue, a name used by Bach himself."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "The collection has its roots in a meeting between Bach and Frederick II on May 7, 1747. The meeting, taking place at the king's residence in Potsdam, came about because Bach's son Carl Philipp Emanuel was employed there as court musician. Frederick wanted to show the elder Bach a novelty, the fortepiano, which had been invented 47 years earlier but had not yet gained wide acceptance (Bach did not encounter them until around 1736). The king, however, owned several of the experimental instruments being developed by Gottfried Silbermann. During his anticipated visit to Frederick's palace in Potsdam, Bach, who was well known for his skill at improvising, received from Frederick a long and complex musical theme on which to improvise a three-voice fugue. He did so, but Frederick then challenged him to improvise a six-voice fugue on the same theme. Bach answered that he would need to work the score and send it to the king afterwards. Bach instead chose a different theme and, again, completely extempore, executed a six-voice fugue on it with the same virtuosity as he had done the three-voice fugue, greatly impressing all in attendance.",
+        "Four months after the meeting, Bach published a set of pieces based on this theme that are now known as The Musical Offering. Bach inscribed the piece \"Regis Iussu Cantio Et Reliqua Canonica Arte Resoluta\" (the theme given by the king, with additions, resolved in the canonic style), the first letters of which spell out the word ricercar, a well-known genre at the time."
+      ]
+    },
+    {
+      "heading": "Possible origin of the King's Theme",
+      "paragraphs": [
+        "Humphrey F. Sassoon has compared the theme issued by Frederick II to the theme of an A minor fugue (HWV 609) by George Frideric Handel, published in Six fugues or voluntarys for organ or harpsichord. Sassoon notes that \"Handel's theme is much shorter than the King's, but its musical 'architecture' is uncannily similar: jumps followed by a descending chromatic scale.\" He also elaborates on their additional similarities, which led Sassoon to suggest that Bach used Handel's A minor fugue as a structural model or guide for the Musical Offering's Ricercar a 6 and that its musical concepts may also have influenced Bach's development of the Ricercar a 3. Nevertheless, the Ricercar a 6 is longer and incomparably more complex than Handel's fugue.",
+        "Arnold Schoenberg, in his 1950 essay on Bach, suggested that the Thema Regium was created by Bach's son Carl Phillip Emanuel on the orders of the king as a well-prepared trap to embarrass J. S. Bach.",
+        "Apart from the trio sonata, which is written for flute, violin and basso continuo, the pieces have no indications of which instruments are meant to play them.",
+        "The ricercars and canons have been realized in various ways. The ricercars are more frequently performed on keyboard than the canons, which are often played by an ensemble of chamber musicians, with instrumentation comparable to that of the trio sonata.",
+        "As the printed version gives the impression of being organized for convenient page turning when sight-playing the score, the order of the pieces intended by Bach (if there was an intended order) remains uncertain, although it is customary to open the collection with the Ricercar a 3, and play the trio sonata toward the end. The Canones super Thema Regium are also usually played together.",
+        "One of these riddle canons, \"in augmentationem\" (i.e. augmentation, the length of the notes gets longer), is inscribed \"Notulis crescentibus crescat Fortuna Regis\" (may the fortunes of the king increase like the length of the notes), while a modulating canon which ends a tone higher than it starts is inscribed \"Ascendenteque Modulatione ascendat Gloria Regis\" (as the modulation rises, so may the king's glory).",
+        "The canon per tonos (endlessly rising canon) pits a variant of the king's theme against a two-voice canon at the fifth. However, it modulates and finishes one whole tone higher than it started out at. Thus, it has no final cadence.",
+        "In a recent study Zoltán Göncz had pointed out, the authorial injunction to seek (Quaerendo invenietis) does not only relate to the riddle canons but to the six-part ricercar as well, whose archaic title also means to seek. There are several Biblical citations hidden in this movement, and their discovery is made especially difficult by various compositional maneuvers. The unique formal structure of the fugue provides a clue: certain anomalies and apparent inconsistencies point to external, non-musical influences."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "The Musical Offering",
+    "revision": 1376334483,
+    "date": "2026-09-23",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1376334483",
+    "history": "https://en.wikipedia.org/wiki/The_Musical_Offering?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Musikalisches Opfer",
+      "performers": "Bach Collegium Japan",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/suzuki-masaaki/bach-musikalisches-opfer.html",
+      "conductor": "Masaaki Suzuki",
+      "catalogue": "BIS-2151 SACD",
+      "date": "",
+      "format": "Hybrid SACD / studio-quality download",
+      "interpretation_note": "Suzuki’s chamber-scale account lets the royal theme migrate between keyboard and ensemble. Compare the intellectual clarity of the canons with the trio sonata’s more immediately conversational character; instrumentation is part of the interpretive choice.",
+      "sound_note": "The BIS SACD offers a revealing combination of keyboard decay and sustained wind and string tones. Audition the distinct attack of each instrument and the way the common room binds them together without merging the contrapuntal lines."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Musikalisches Opfer",
+      "performers": "Bach Collegium Japan",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/suzuki-masaaki/bach-musikalisches-opfer.html",
+      "conductor": "Masaaki Suzuki",
+      "catalogue": "BIS-2151 SACD",
+      "date": "",
+      "format": "Hybrid SACD / studio-quality download",
+      "interpretation_note": "Suzuki’s chamber-scale account lets the royal theme migrate between keyboard and ensemble. Compare the intellectual clarity of the canons with the trio sonata’s more immediately conversational character; instrumentation is part of the interpretive choice.",
+      "sound_note": "The BIS SACD offers a revealing combination of keyboard decay and sustained wind and string tones. Audition the distinct attack of each instrument and the way the common room binds them together without merging the contrapuntal lines."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Masaaki Suzuki. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 841
+}

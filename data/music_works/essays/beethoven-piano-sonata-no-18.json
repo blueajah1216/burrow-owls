@@ -1,0 +1,85 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Sonata No. 18 in Eflat major, Op. 31, No. 3, is an 1802 sonata for solo piano by Ludwig van Beethoven. A third party gave the piece the nickname \"The Hunt\" due to one of its themes' resemblance to a horn call. Beethoven maintains a playful jocularity throughout much of the piece, but as in many of his early works, the jocular style can be heard as a facade, concealing profound ideas and depths of emotion.",
+        "Roger Kamien has performed a Schenkerian analysis of facets of chords of the sonata."
+      ]
+    },
+    {
+      "heading": "I. Allegro",
+      "paragraphs": [
+        "Beethoven's progressive harmonic language is apparent from the very first chord of the piece (third inversion of the eleventh on dominant Bflat); the stability of a tonic chord in root position is delayed until bar 8. The expressive harmonic colour coupled with the changes of tempi in the introduction (mm. 1–18) create an evocative opening, reminiscent of the improvisatory style of C. P. E. Bach's piano sonatas. This opening cell is repeated extensively throughout the movement – at the start of the development (m. 89), in the recapitulation (m. 137), and during the coda (transposed into the subdominant Aflat (m. 220), and then at its original pitch (m. 237)). The modulatory passage between the first and second subjects (mm. 33–45) explores the opening chord, but in a minor variation (with a Cflat, implying ii7 of Eflat minor), even appearing in bar 36 in the exact spacing (albeit with different spelling) of the Tristan chord written by Richard Wagner some 55 years later."
+      ]
+    },
+    {
+      "heading": "II. Scherzo",
+      "paragraphs": [
+        "This scherzo differs from normal scherzos by being in time24 time rather than time34, and because it is in sonata form rather than ternary form. This wasn't the first time Beethoven wrote a scherzo not in ternary form; Op. 14, No. 2 has a scherzo in rondo form as its finale. But this movement still contains many characteristics of a scherzo, including unexpected pauses and a playful nature. The theme is in the right hand while the left hand contains staccato accompaniment."
+      ]
+    },
+    {
+      "heading": "III. Menuetto",
+      "paragraphs": [
+        "The third movement is the most serious of the movements, with a sweet and tender nature. The minuet and the trio are in Eflat major."
+      ]
+    },
+    {
+      "heading": "IV. Presto con fuoco",
+      "paragraphs": [
+        "The finale is vigorous and rollicking, with continuous eighth notes in the bass and tarantella rhythms."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 18 (Beethoven)",
+    "revision": 1371511126,
+    "date": "2026-08-26",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371511126",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._18_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano sonatas — Tonhalle cycle",
+      "performers": "András Schiff, piano",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/product/ludwig-van-beethoven-the-piano-sonatas-volume-i-andras-schiff/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Recorded live in Zürich, 2004–06",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s live Zürich cycle treats the sonatas as an evolving musical language. Follow the conversation between the hands and the relation of a movement’s opening gesture to what follows. The complete cycle is distributed across eight volumes.",
+      "sound_note": ""
+    },
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano; Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 377
+}

@@ -1,0 +1,893 @@
+[
+  [
+    "Hildegard of Bingen",
+    "Hildegard",
+    1098,
+    1179,
+    "Medieval",
+    "Ordo Virtutum",
+    "Vocal"
+  ],
+  [
+    "Pérotin",
+    "Pérotin",
+    1160,
+    1230,
+    "Medieval",
+    "Viderunt omnes",
+    "Vocal"
+  ],
+  [
+    "Pérotin",
+    "Pérotin",
+    1160,
+    1230,
+    "Medieval",
+    "Sederunt principes",
+    "Vocal"
+  ],
+  [
+    "Guillaume de Machaut",
+    "Machaut",
+    1300,
+    1377,
+    "Medieval",
+    "Messe de Nostre Dame",
+    "Vocal"
+  ],
+  [
+    "Guillaume Dufay",
+    "Dufay",
+    1397,
+    1474,
+    "Renaissance",
+    "Nuper rosarum flores",
+    "Vocal"
+  ],
+  [
+    "Josquin des Prez",
+    "Des Prez",
+    1450,
+    1521,
+    "Renaissance",
+    "Ave Maria ... Virgo serena",
+    "Vocal"
+  ],
+  [
+    "Josquin des Prez",
+    "Des Prez",
+    1450,
+    1521,
+    "Renaissance",
+    "Miserere (Josquin)",
+    "Vocal"
+  ],
+  [
+    "William Byrd",
+    "Byrd",
+    1540,
+    1623,
+    "Renaissance",
+    "Mass for Four Voices",
+    "Vocal"
+  ],
+  [
+    "William Byrd",
+    "Byrd",
+    1540,
+    1623,
+    "Renaissance",
+    "Mass for Five Voices",
+    "Vocal"
+  ],
+  [
+    "William Byrd",
+    "Byrd",
+    1540,
+    1623,
+    "Renaissance",
+    "Mass for Three Voices",
+    "Vocal"
+  ],
+  [
+    "Thomas Tallis",
+    "Tallis",
+    1505,
+    1585,
+    "Renaissance",
+    "Lamentations of Jeremiah",
+    "Vocal"
+  ],
+  [
+    "Tomás Luis de Victoria",
+    "Victoria",
+    1548,
+    1611,
+    "Renaissance",
+    "Officium Defunctorum",
+    "Vocal"
+  ],
+  [
+    "Giovanni Gabrieli",
+    "Gabrieli",
+    1554,
+    1612,
+    "Renaissance",
+    "Sonata pian e forte",
+    "Chamber"
+  ],
+  [
+    "Gregorio Allegri",
+    "Allegri",
+    1582,
+    1652,
+    "Baroque",
+    "Miserere (Allegri)",
+    "Vocal"
+  ],
+  [
+    "Heinrich Schütz",
+    "Schütz",
+    1585,
+    1672,
+    "Baroque",
+    "Musikalische Exequien",
+    "Vocal"
+  ],
+  [
+    "Dieterich Buxtehude",
+    "Buxtehude",
+    1637,
+    1707,
+    "Baroque",
+    "Membra Jesu Nostri",
+    "Vocal"
+  ],
+  [
+    "Clara Schumann",
+    "Clara Schumann",
+    1819,
+    1896,
+    "Romantic",
+    "Piano Concerto (Clara Schumann)",
+    "Orchestral"
+  ],
+  [
+    "Clara Schumann",
+    "Clara Schumann",
+    1819,
+    1896,
+    "Romantic",
+    "Piano Trio (Clara Schumann)",
+    "Chamber"
+  ],
+  [
+    "Fanny Mendelssohn",
+    "Hensel",
+    1805,
+    1847,
+    "Romantic",
+    "Das Jahr",
+    "Keyboard"
+  ],
+  [
+    "Louise Farrenc",
+    "Farrenc",
+    1804,
+    1875,
+    "Romantic",
+    "Symphony No. 3 (Farrenc)",
+    "Orchestral"
+  ],
+  [
+    "Louise Farrenc",
+    "Farrenc",
+    1804,
+    1875,
+    "Romantic",
+    "Nonet (Farrenc)",
+    "Chamber"
+  ],
+  [
+    "Amy Beach",
+    "Beach",
+    1867,
+    1944,
+    "Late Romantic",
+    "Gaelic Symphony",
+    "Orchestral"
+  ],
+  [
+    "Amy Beach",
+    "Beach",
+    1867,
+    1944,
+    "Late Romantic",
+    "Piano Concerto (Beach)",
+    "Orchestral"
+  ],
+  [
+    "Florence Price",
+    "Price",
+    1887,
+    1953,
+    "20th Century",
+    "Symphony No. 1 (Price)",
+    "Orchestral"
+  ],
+  [
+    "Florence Price",
+    "Price",
+    1887,
+    1953,
+    "20th Century",
+    "Symphony No. 3 (Price)",
+    "Orchestral"
+  ],
+  [
+    "Lili Boulanger",
+    "Boulanger",
+    1893,
+    1918,
+    "20th Century",
+    "Du fond de l'abîme",
+    "Vocal"
+  ],
+  [
+    "Lili Boulanger",
+    "Boulanger",
+    1893,
+    1918,
+    "20th Century",
+    "D'un matin de printemps",
+    "Orchestral"
+  ],
+  [
+    "Rebecca Clarke",
+    "Clarke",
+    1886,
+    1979,
+    "20th Century",
+    "Viola Sonata (Clarke)",
+    "Chamber"
+  ],
+  [
+    "Ruth Crawford Seeger",
+    "Crawford Seeger",
+    1901,
+    1953,
+    "20th Century",
+    "String Quartet (Crawford Seeger)",
+    "Chamber"
+  ],
+  [
+    "Kaija Saariaho",
+    "Saariaho",
+    1952,
+    2023,
+    "21st Century",
+    "L'Amour de loin",
+    "Stage"
+  ],
+  [
+    "Kaija Saariaho",
+    "Saariaho",
+    1952,
+    2023,
+    "21st Century",
+    "Graal théâtre",
+    "Orchestral"
+  ],
+  [
+    "Kaija Saariaho",
+    "Saariaho",
+    1952,
+    2023,
+    "21st Century",
+    "Orion (Saariaho)",
+    "Orchestral"
+  ],
+  [
+    "Kaija Saariaho",
+    "Saariaho",
+    1952,
+    2023,
+    "21st Century",
+    "Laterna Magica",
+    "Orchestral"
+  ],
+  [
+    "Kaija Saariaho",
+    "Saariaho",
+    1952,
+    2023,
+    "21st Century",
+    "Notes on Light",
+    "Orchestral"
+  ],
+  [
+    "Caroline Shaw",
+    "Shaw",
+    1982,
+    null,
+    "21st Century",
+    "Partita for 8 Voices",
+    "Vocal"
+  ],
+  [
+    "Jennifer Higdon",
+    "Higdon",
+    1962,
+    null,
+    "21st Century",
+    "blue cathedral",
+    "Orchestral"
+  ],
+  [
+    "Jennifer Higdon",
+    "Higdon",
+    1962,
+    null,
+    "21st Century",
+    "Violin Concerto (Higdon)",
+    "Orchestral"
+  ],
+  [
+    "Jennifer Higdon",
+    "Higdon",
+    1962,
+    null,
+    "21st Century",
+    "Concerto for Orchestra (Higdon)",
+    "Orchestral"
+  ],
+  [
+    "Jennifer Higdon",
+    "Higdon",
+    1962,
+    null,
+    "21st Century",
+    "Percussion Concerto (Higdon)",
+    "Orchestral"
+  ],
+  [
+    "Unsuk Chin",
+    "Chin",
+    1961,
+    null,
+    "21st Century",
+    "Violin Concerto (Chin)",
+    "Orchestral"
+  ],
+  [
+    "Jessie Montgomery",
+    "Montgomery",
+    1981,
+    null,
+    "21st Century",
+    "Strum (Montgomery)",
+    "Chamber"
+  ],
+  [
+    "Anna Clyne",
+    "Clyne",
+    1980,
+    null,
+    "21st Century",
+    "This Midnight Hour",
+    "Orchestral"
+  ],
+  [
+    "Anna Clyne",
+    "Clyne",
+    1980,
+    null,
+    "21st Century",
+    "Night Ferry",
+    "Orchestral"
+  ],
+  [
+    "Anna Clyne",
+    "Clyne",
+    1980,
+    null,
+    "21st Century",
+    "Masquerade (Clyne)",
+    "Orchestral"
+  ],
+  [
+    "John Luther Adams",
+    "John Luther Adams",
+    1953,
+    null,
+    "21st Century",
+    "Become Ocean",
+    "Orchestral"
+  ],
+  [
+    "John Luther Adams",
+    "John Luther Adams",
+    1953,
+    null,
+    "21st Century",
+    "Become Desert",
+    "Orchestral"
+  ],
+  [
+    "Thomas Adès",
+    "Adès",
+    1971,
+    null,
+    "21st Century",
+    "Piano Concerto (Adès)",
+    "Orchestral"
+  ],
+  [
+    "Thomas Adès",
+    "Adès",
+    1971,
+    null,
+    "21st Century",
+    "Polaris (Adès)",
+    "Orchestral"
+  ],
+  [
+    "Thomas Adès",
+    "Adès",
+    1971,
+    null,
+    "21st Century",
+    "Asyla",
+    "Orchestral"
+  ],
+  [
+    "Thomas Adès",
+    "Adès",
+    1971,
+    null,
+    "21st Century",
+    "Tevot",
+    "Orchestral"
+  ],
+  [
+    "John Adams",
+    "Adams",
+    1947,
+    null,
+    "21st Century",
+    "Must the Devil Have All the Good Tunes?",
+    "Orchestral"
+  ],
+  [
+    "John Adams",
+    "Adams",
+    1947,
+    null,
+    "21st Century",
+    "Scheherazade.2",
+    "Orchestral"
+  ],
+  [
+    "John Adams",
+    "Adams",
+    1947,
+    null,
+    "21st Century",
+    "City Noir",
+    "Orchestral"
+  ],
+  [
+    "John Adams",
+    "Adams",
+    1947,
+    null,
+    "21st Century",
+    "Harmonielehre",
+    "Orchestral"
+  ],
+  [
+    "John Adams",
+    "Adams",
+    1947,
+    null,
+    "21st Century",
+    "Short Ride in a Fast Machine",
+    "Orchestral"
+  ],
+  [
+    "Olivier Messiaen",
+    "Messiaen",
+    1908,
+    1992,
+    "Post-War",
+    "Éclairs sur l'Au-Delà...",
+    "Orchestral"
+  ],
+  [
+    "Arvo Pärt",
+    "Pärt",
+    1935,
+    null,
+    "Post-War",
+    "Fratres",
+    "Chamber"
+  ],
+  [
+    "Arvo Pärt",
+    "Pärt",
+    1935,
+    null,
+    "Post-War",
+    "Tabula Rasa (Pärt)",
+    "Orchestral"
+  ],
+  [
+    "Arvo Pärt",
+    "Pärt",
+    1935,
+    null,
+    "Post-War",
+    "Te Deum (Pärt)",
+    "Vocal"
+  ],
+  [
+    "Steve Reich",
+    "Reich",
+    1936,
+    null,
+    "Post-War",
+    "Double Sextet",
+    "Chamber"
+  ],
+  [
+    "Philip Glass",
+    "Glass",
+    1937,
+    null,
+    "Post-War",
+    "Violin Concerto No. 2 (Glass)",
+    "Orchestral"
+  ],
+  [
+    "Valentyn Sylvestrov",
+    "Sylvestrov",
+    1937,
+    null,
+    "Post-War",
+    "Silent Songs (Sylvestrov)",
+    "Vocal"
+  ],
+  [
+    "Johann Sebastian Bach",
+    "Bach",
+    1685,
+    1750,
+    "Baroque",
+    "Brandenburg Concertos",
+    "Orchestral"
+  ],
+  [
+    "Johann Sebastian Bach",
+    "Bach",
+    1685,
+    1750,
+    "Baroque",
+    "Cello Suites (Bach)",
+    "Chamber"
+  ],
+  [
+    "Johann Sebastian Bach",
+    "Bach",
+    1685,
+    1750,
+    "Baroque",
+    "Sonatas and Partitas for Solo Violin (Bach)",
+    "Chamber"
+  ],
+  [
+    "Johann Sebastian Bach",
+    "Bach",
+    1685,
+    1750,
+    "Baroque",
+    "French Suites (Bach)",
+    "Keyboard"
+  ],
+  [
+    "Johann Sebastian Bach",
+    "Bach",
+    1685,
+    1750,
+    "Baroque",
+    "English Suites (Bach)",
+    "Keyboard"
+  ],
+  [
+    "Johann Sebastian Bach",
+    "Bach",
+    1685,
+    1750,
+    "Baroque",
+    "Orchestral suites (Bach)",
+    "Orchestral"
+  ],
+  [
+    "Johann Sebastian Bach",
+    "Bach",
+    1685,
+    1750,
+    "Baroque",
+    "St John Passion",
+    "Vocal"
+  ],
+  [
+    "Johann Sebastian Bach",
+    "Bach",
+    1685,
+    1750,
+    "Baroque",
+    "Italian Concerto (Bach)",
+    "Keyboard"
+  ],
+  [
+    "Thomas Tallis",
+    "Tallis",
+    1505,
+    1585,
+    "Renaissance",
+    "Spem in alium",
+    "Vocal"
+  ],
+  [
+    "Guillaume de Machaut",
+    "Machaut",
+    1300,
+    1377,
+    "Medieval",
+    "Le Voir Dit",
+    "Vocal"
+  ],
+  [
+    "Anonymous",
+    "Anonymous",
+    1200,
+    1400,
+    "Medieval",
+    "Messe de Tournai",
+    "Vocal"
+  ],
+  [
+    "Anonymous",
+    "Anonymous",
+    1300,
+    1400,
+    "Medieval",
+    "Llibre Vermell de Montserrat",
+    "Vocal"
+  ],
+  [
+    "Fanny Mendelssohn",
+    "Hensel",
+    1805,
+    1847,
+    "Romantic",
+    "Das Jahr (Hensel)",
+    "Keyboard"
+  ],
+  [
+    "Lili Boulanger",
+    "Boulanger",
+    1893,
+    1918,
+    "20th Century",
+    "Psalm 130 (Boulanger)",
+    "Vocal"
+  ],
+  [
+    "Florence Price",
+    "Price",
+    1887,
+    1953,
+    "20th Century",
+    "Piano Concerto (Price)",
+    "Orchestral"
+  ],
+  [
+    "Jennifer Higdon",
+    "Higdon",
+    1962,
+    null,
+    "21st Century",
+    "Blue cathedral",
+    "Orchestral"
+  ],
+  [
+    "Kaija Saariaho",
+    "Saariaho",
+    1952,
+    2023,
+    "21st Century",
+    "Orion (composition)",
+    "Orchestral"
+  ],
+  [
+    "Terry Riley",
+    "Riley",
+    1935,
+    null,
+    "Post-War",
+    "In C",
+    "Chamber"
+  ],
+  [
+    "Wolfgang Amadeus Mozart",
+    "Mozart",
+    1756,
+    1791,
+    "Classical",
+    "Requiem (Mozart)",
+    "Vocal"
+  ],
+  [
+    "Wolfgang Amadeus Mozart",
+    "Mozart",
+    1756,
+    1791,
+    "Classical",
+    "The Marriage of Figaro",
+    "Stage"
+  ],
+  [
+    "Johannes Brahms",
+    "Brahms",
+    1833,
+    1897,
+    "Romantic",
+    "A German Requiem (Brahms)",
+    "Vocal"
+  ],
+  [
+    "George Frideric Handel",
+    "Handel",
+    1685,
+    1759,
+    "Baroque",
+    "Water Music",
+    "Orchestral"
+  ],
+  [
+    "Franz Joseph Haydn",
+    "Haydn",
+    1732,
+    1809,
+    "Classical",
+    "The Creation (Haydn)",
+    "Vocal"
+  ],
+  [
+    "Franz Joseph Haydn",
+    "Haydn",
+    1732,
+    1809,
+    "Classical",
+    "String Quartets, Op. 33 (Haydn)",
+    "Chamber"
+  ],
+  [
+    "Antonio Vivaldi",
+    "Vivaldi",
+    1678,
+    1741,
+    "Baroque",
+    "Gloria (Vivaldi)",
+    "Vocal"
+  ],
+  [
+    "Pyotr Ilyich Tchaikovsky",
+    "Tchaikovsky",
+    1840,
+    1893,
+    "Romantic",
+    "Swan Lake",
+    "Stage"
+  ],
+  [
+    "Pyotr Ilyich Tchaikovsky",
+    "Tchaikovsky",
+    1840,
+    1893,
+    "Romantic",
+    "The Sleeping Beauty (ballet)",
+    "Stage"
+  ],
+  [
+    "Sergei Prokofiev",
+    "Prokofiev",
+    1891,
+    1953,
+    "20th Century",
+    "Romeo and Juliet (Prokofiev)",
+    "Stage"
+  ],
+  [
+    "Béla Bartók",
+    "Bartók",
+    1881,
+    1945,
+    "20th Century",
+    "Music for Strings, Percussion and Celesta",
+    "Orchestral"
+  ],
+  [
+    "Modest Mussorgsky",
+    "Mussorgsky",
+    1839,
+    1881,
+    "Romantic",
+    "Boris Godunov (opera)",
+    "Stage"
+  ],
+  [
+    "Sergei Rachmaninoff",
+    "Rachmaninoff",
+    1873,
+    1943,
+    "Late Romantic",
+    "All-Night Vigil (Rachmaninoff)",
+    "Vocal"
+  ],
+  [
+    "Arnold Schoenberg",
+    "Schoenberg",
+    1874,
+    1951,
+    "20th Century",
+    "Suite for Piano (Schoenberg)",
+    "Keyboard"
+  ],
+  [
+    "Arvo Pärt",
+    "Pärt",
+    1935,
+    null,
+    "Post-War",
+    "Spiegel im Spiegel",
+    "Chamber"
+  ],
+  [
+    "Arvo Pärt",
+    "Pärt",
+    1935,
+    null,
+    "Post-War",
+    "Für Alina",
+    "Keyboard"
+  ],
+  [
+    "Lili Boulanger",
+    "Boulanger",
+    1893,
+    1918,
+    "20th Century",
+    "Faust et Hélène",
+    "Vocal"
+  ],
+  [
+    "John Adams",
+    "Adams",
+    1947,
+    null,
+    "21st Century",
+    "On the Transmigration of Souls",
+    "Vocal"
+  ],
+  [
+    "Nikolai Rimsky-Korsakov",
+    "Rimsky-Korsakov",
+    1844,
+    1908,
+    "Romantic",
+    "Scheherazade (Rimsky-Korsakov)",
+    "Orchestral"
+  ]
+]

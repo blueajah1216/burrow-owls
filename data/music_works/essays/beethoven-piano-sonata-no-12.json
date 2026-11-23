@@ -1,0 +1,92 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Ludwig van Beethoven composed his Piano Sonata No. 12 in Aflat major, Op. 26, in 1800–01, around the same time as he completed his First Symphony. He dedicated the sonata to Prince Karl von Lichnowsky, who had been his patron since 1792.",
+        "Consisting of four movements, the sonata takes around 20–22 minutes to perform.",
+        "The autograph manuscript of the sonata is preserved in the Jagiellonian Library."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "The structure of the sonata is unconventional in that the piece opens with a relatively slow movement in the format of theme and variations (Mozart did the same in his Piano Sonata No. 11). The third movement incorporates a funeral march, clearly anticipating the watershed of the Eroica Symphony that Beethoven wrote in 1803–1804. This is the only movement from his sonatas that Beethoven arranged for orchestra, and was played during Beethoven's own funeral procession in 1827.",
+        "This sonata is also unusual in that none of its four movements is in sonata-allegro form.",
+        "In most of Beethoven's four-movement sonatas, the third movement is in time34 and in ternary form, while the second movement is slow and in a different key from the other movements. In this sonata, the second and third movements have switched roles, where the second movement is the ternary scherzo and trio, while the third movement is the slow movement in the tonic minor."
+      ]
+    },
+    {
+      "heading": "I. Andante con variazioni",
+      "paragraphs": [
+        "The movement consists of a theme by Beethoven and five variations. The third variation has been called a \"pre-echo\" of the funeral march movement by Andras Schiff during his lecture on the sonata. This movement is also unusual in the sense that it is not in sonata form but rather a set of variations on a theme."
+      ]
+    },
+    {
+      "heading": "III. Maestoso andante, marcia funebre sulla morte d'un eroe",
+      "paragraphs": [
+        "In some editions there are no tempo markings, just \"Marcia Funebre, sulla morte d'un Eroe\" (\"Funeral March, relating to the death of a hero\").",
+        "14 years after finishing Op. 26, in 1815, Beethoven transcribed this movement for orchestra as part of a suite of incidental music to Johann Duncker's play Leonore Prohaska, bearing the catalogue number WoO 96."
+      ]
+    },
+    {
+      "heading": "IV. Allegro",
+      "paragraphs": [
+        "The final rondo is rather short – a performance typically takes around 3 minutes. The rondo returns to the Aflat major of the first two movements, and like them is full of innovative rhythms. This brief rondo has three short episodes, the second in C minor, and in a usual move, the third episode reprises the first: whereas the first episode was in the dominant (Eflat), the third presents the same material in the tonic."
+      ]
+    }
+  ],
+  "reception": [
+    "The main theme of Schubert's Impromptu in Aflat major, Op. 142 No. 2 is strikingly similar to the theme in the first movement of Beethoven's sonata. The four-bar phrases that open these pieces are almost identical in most musical aspects: key, harmony, voicing, register, and basic as well as harmonic rhythm. Another less immediate connection exists with the main theme, also in Aflat major, of the Adagio movement in Schubert's piano sonata in C minor, D. 958. Indeed, Schubert may have borrowed these themes from Beethoven, as he often did in his compositions.",
+    "This sonata was greatly admired by Chopin, who repeated its basic sequence of scherzo, funeral march with trio, and perpetuum mobile finale in his own Piano Sonata in Bflat minor. His first movement, however, is also animated and in sonata form, unlike Beethoven's Andante con variazioni. This is the only Beethoven sonata that Chopin performed regularly."
+  ],
+  "source": {
+    "title": "Piano Sonata No. 12 (Beethoven)",
+    "revision": 1384932429,
+    "date": "2026-11-10",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384932429",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._12_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano sonatas — Tonhalle cycle",
+      "performers": "András Schiff, piano",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/product/ludwig-van-beethoven-the-piano-sonatas-volume-i-andras-schiff/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Recorded live in Zürich, 2004–06",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s live Zürich cycle treats the sonatas as an evolving musical language. Follow the conversation between the hands and the relation of a movement’s opening gesture to what follows. The complete cycle is distributed across eight volumes.",
+      "sound_note": ""
+    },
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano; Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 562
+}

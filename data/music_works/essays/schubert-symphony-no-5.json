@@ -1,0 +1,75 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Franz Schubert's Symphony No. 5 in Bflat major, D. 485, was written mainly in September 1816 and completed on 3 October 1816. It was finished six months after the completion of his previous symphony.",
+        "Like all of Schubert's symphonies, it was not published until after the composer's death. Johannes Brahms edited the symphony for its publication in 1885 as part of the first collected edition of Franz Schubert's Works."
+      ]
+    },
+    {
+      "heading": "Scoring",
+      "paragraphs": [
+        "The symphony is scored for one flute, two oboes, two bassoons, two horns in Bflat and Eflat, and stringsof all his symphonies, this has the smallest orchestration. It is Schubert's only symphony which does not include clarinets, trumpets or timpani."
+      ]
+    },
+    {
+      "heading": "I. Allegro",
+      "paragraphs": [
+        "This is Schubert's first symphony to not start with a slow introduction. What starts the movement is a four-bar structural upbeat similar to the one that begins the finale of his Fourth Symphony before the main theme starts on bar 5. The main theme is a simple rising arpeggio with a dotted rhythm that dominates all of the themes of the exposition. The first movement is a slightly unusual sonata form since the recapitulation begins, as in the first movement of Mozart's sonata facile (and Schubert's Trout Quintet), in the subdominant, not in the main key of the piece as is more usual. Schubert had previously used this device in his Second Symphony."
+      ]
+    },
+    {
+      "heading": "II. Andante con moto",
+      "paragraphs": [
+        "The slow movement opens with a theme in two repeated stanzas. Following that, there is a modulation to Cflat that is very characteristic of Schubert, even at age 19. The return to the main theme is straightforward, passing through G minor on the way. There is a repetition of the distant modulation afterwards, though to Gflat this time and with a more immediate return."
+      ]
+    },
+    {
+      "heading": "III. Menuetto & Trio. Allegro molto",
+      "paragraphs": [
+        "The menuetto has the chromaticism, though not the polyphony, of the menuetto of Wolfgang Amadeus Mozart's Symphony No. 40. The progression used mid-way through the movement to modulate is borrowed almost directly from Mozart – using the same approach (a gradual layering of instruments) to a dominant seventh chord. The trio is quiet throughout, and only gradually accumulates instruments, beginning with only bassoon and strings, and with a subtle suggestion of a pastoral mood over held lower string notes."
+      ]
+    }
+  ],
+  "reception": [
+    "In character, the writing is often said to resemble Mozart; Schubert was infatuated with the composer at the time he composed it, writing in his diary on June 13 of the year of composition, \"O Mozart! Immortal Mozart! What countless impressions of a brighter, better life hast thou stamped upon our souls!\" This is reflected particularly in the lighter instrumentation, as noted above. Indeed, the instrumentation matches that of the first version (without clarinets) of Mozart's 40th symphony. For another example, there is a strong similarity between the opening themes of the second movement of the symphony and the last movement of Mozart's Violin Sonata in F major, K. 377."
+  ],
+  "source": {
+    "title": "Symphony No. 5 (Schubert)",
+    "revision": 1383984159,
+    "date": "2026-11-06",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383984159",
+    "history": "https://en.wikipedia.org/wiki/Symphony_No._5_(Schubert)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The symphonies",
+      "performers": "Swedish Chamber Orchestra",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/conductors/dausgaard-thomas/schubert-the-symphonies.html",
+      "conductor": "Thomas Dausgaard",
+      "catalogue": "BIS-2514 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "Dausgaard’s chamber-orchestra scale offers an alternative to the large symphonic approach. Listen for the relationship of dance rhythm, string articulation and the independent character of the woodwinds.",
+      "sound_note": "A named complete SACD cycle for testing orchestral scale without confusing a larger soundstage with a larger ensemble. Audition the spacing of winds behind the strings and the way climaxes grow without swallowing the pulse."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The symphonies",
+      "performers": "Swedish Chamber Orchestra",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/conductors/dausgaard-thomas/schubert-the-symphonies.html",
+      "conductor": "Thomas Dausgaard",
+      "catalogue": "BIS-2514 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "Dausgaard’s chamber-orchestra scale offers an alternative to the large symphonic approach. Listen for the relationship of dance rhythm, string articulation and the independent character of the woodwinds.",
+      "sound_note": "A named complete SACD cycle for testing orchestral scale without confusing a larger soundstage with a larger ensemble. Audition the spacing of winds behind the strings and the way climaxes grow without swallowing the pulse."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Thomas Dausgaard. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 475
+}

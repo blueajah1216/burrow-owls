@@ -1,0 +1,88 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Johannes Brahms's Clarinet Quintet in B minor, Op. 115, was written in 1891 for the clarinettist Richard Mühlfeld. It is scored for a clarinet in A with a string quartet. It has a duration of approximately thirty-five minutes."
+      ]
+    },
+    {
+      "heading": "Clarinet quintets",
+      "paragraphs": [
+        "At the time Brahms started composing his Clarinet Quintet, only a few works had been composed for this type of ensemble. Examples of clarinet quintets include those by Wolfgang Amadeus Mozart, Anton Reicha, Giacomo Meyerbeer, Sigismund von Neukomm, Carl Maria von Weber, Franz Krommer, Alexander Glazunov, Heinrich Baermann, and Thomas Täglichsbeck. The Brahms quintet shows parallels to the Mozart Quintet, especially in form."
+      ]
+    },
+    {
+      "heading": "Brahms and Mühlfeld",
+      "paragraphs": [
+        "Brahms had retired from composing prior to listening to Richard Mühlfeld play. Brahms may have met Mühlfeld when Hans von Bülow was directing the Meiningen Court Orchestra. Bülow's successor Fritz Steinbach brought Mühlfeld's playing to Brahms's attention in March 1891. Brahms was very enthusiastic about Mühlfeld. That summer at Bad Ischl, he composed the Clarinet Quintet and his Clarinet Trio Op. 114, both of them for Mühlfeld. He later also composed his two Clarinet Sonatas Op. 120."
+      ]
+    },
+    {
+      "heading": "I. Allegro",
+      "paragraphs": [
+        "Like the quintet by Mozart, the strings begin the piece. Only several bars after the clarinet's entry is it finally made clear that the key of the music is B minor rather than D major (the latter being the key in which the exposition ends, leading smoothly into the repeat of the clarinet's opening). This movement sets an autumnal mood for the rest of the composition.",
+        "One phrase, towards the middle played by the clarinet, sounds closely related to one in the first movement of Carl Maria von Weber's Clarinet Concerto No. 1 in F minor. This was possibly inserted because when Brahms listened to Richard Mühlfeld at his recital, he was playing this concerto."
+      ]
+    },
+    {
+      "heading": "II. Adagio",
+      "paragraphs": [
+        "The bowed strings are played with mutes (con sordino) throughout the movement. Mainly in B major, the reflective melody is first introduced by the clarinet, and is sometimes chromatic with some shifts to B minor. The middle section is in B minor, its mood recalling the gloomy atmosphere of the first movement. Here, the clarinet performs technical runs playing from all ranges. Via an agitated transition with even more modulations, the music calms down and returns to the beginning theme, and then subsides."
+      ]
+    },
+    {
+      "heading": "III. Andantino",
+      "paragraphs": [
+        "This movement, the shortest of the four, begins in D major. In measure 23, the clarinet and violin play as if they were talking in a conversation. It modulates back from D major into the darker B minor. This section is highly influenced by the first part and even ends the same except being in a time24 meter."
+      ]
+    },
+    {
+      "heading": "IV. Con moto",
+      "paragraphs": [
+        "This movement is marked Con moto (with motion) and contains a theme and five variations as do the final movements of Mozart's Clarinet Quintet and Brahms's Clarinet Sonata No. 2. Tempo varies according to the musician. The fourth variation, in B major, has a sweet melody mostly performed by the clarinet, which recalls the mood of the second movement. The fifth (final) variation, beginning with the viola playing the melody over the pizzicato cello, is back in B minor but bears a different metrical sign (6/8) till the end of the movement. The coda brings multiple themes from the first movement, and finally ends with a sudden loud B minor chord which eventually fades away (as opposed to the quiet ending in the first movement)."
+      ]
+    }
+  ],
+  "reception": [
+    "The quintet received its first private performance on 24 November 1891 in Meiningen, with Richard Mühlfeld and the Joachim Quartet, led by Joseph Joachim who often collaborated with Brahms. The public premiere was on 12 December 1891 in Berlin.",
+    "It soon received performances across Europe, including London and Vienna both with the original and other ensembles. Though many clarinetists opt not to use vibrato, Richard Mühlfeld famously had a vibrato so large and rich that it was comparable to string players. When speaking about early performances of the quintet, Eric Hoeprich described that \"...both the clarinetist and strings [would] make liberal use of vibrato as well as frequent rubato, which may seem excessive to us today.\""
+  ],
+  "source": {
+    "title": "Clarinet Quintet (Brahms)",
+    "revision": 1374740814,
+    "date": "2026-09-13",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374740814",
+    "history": "https://en.wikipedia.org/wiki/Clarinet_Quintet_(Brahms)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete chamber music",
+      "performers": "Various Hyperion ensembles and soloists; see the work’s disc credits",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDS44331%2F42",
+      "conductor": "",
+      "catalogue": "CDS44331/42",
+      "date": "Collection released 2008",
+      "format": "Lossless stereo; sessions and ensembles vary",
+      "interpretation_note": "A broad chamber-music reference assembled from Hyperion’s catalogue. These are several different partnerships, not one ensemble playing every work. Follow the source’s track credits to identify the musicians on the particular piece.",
+      "sound_note": "The collection draws on multiple venues, producers and engineers. Use the individual work’s recording credits when comparing editions; audition whether the dense middle-register writing remains intelligible without sacrificing the musicians’ shared acoustic space."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete chamber music",
+      "performers": "Various Hyperion ensembles and soloists; see the work’s disc credits",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDS44331%2F42",
+      "conductor": "",
+      "catalogue": "CDS44331/42",
+      "date": "Collection released 2008",
+      "format": "Lossless stereo; sessions and ensembles vary",
+      "interpretation_note": "A broad chamber-music reference assembled from Hyperion’s catalogue. These are several different partnerships, not one ensemble playing every work. Follow the source’s track credits to identify the musicians on the particular piece.",
+      "sound_note": "The collection draws on multiple venues, producers and engineers. Use the individual work’s recording credits when comparing editions; audition whether the dense middle-register writing remains intelligible without sacrificing the musicians’ shared acoustic space."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Various Hyperion ensembles and soloists; see the work’s disc credits. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 675
+}

@@ -1,0 +1,88 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Sonata No. 9 in E major, Op. 14, No. 1, is an early-period work by Ludwig van Beethoven, dedicated to Baroness Josefa von Braun, one of his patrons at that time. It was composed in 1798 and arranged for string quartet by the composer in 1801 (Hess 34), the result containing more quartet-like passagework and in the more comfortable key of F major."
+      ]
+    },
+    {
+      "heading": "I. Allegro",
+      "paragraphs": [
+        "The first movement opens with a series of ascending fourths in the right hand, followed by a quartet-like echoing of a phrase in different octaves. The second theme, in B major, is based on a descending run followed by an ascending chromatic run. The development is full of sixteenth-note arpeggios in the left hand, and sixteenth-note left-hand scales accompany the start of the recapitulation, but the movement ends quietly.",
+        "This movement also features a high Fsharp6 in measure 41, which was out of the typical range of the piano at the time, which went from F1 to F6. It's possible Beethoven had intentionally wrote it like this anticipating that although the note wasn't playable at the time, it would become playable in the (near) future."
+      ]
+    },
+    {
+      "heading": "II. Allegretto",
+      "paragraphs": [
+        "The second movement is minuet-like; the main section ends on the tonic major chord. The first time, this leads without intermediate modulation to the trio, headed Maggiore, in C; after its return, the coda briefly quotes the C major tune before returning to E minor. Anton Schindler recalled that Beethoven would play the E-minor section furiously, before pausing at length on the E-major chord and giving a calmer account of the Maggiore."
+      ]
+    },
+    {
+      "heading": "III. Rondo – Allegro comodo",
+      "paragraphs": [
+        "The third movement is in a lively sonata rondo form. On its final return, the main theme is syncopated against triplets.",
+        "Not withstanding its seeming simplicity, this sonata introduces the \"Sturm und Drang\" character that became so commonly identified with Beethoven. He adds drama both in the contrast between the lyrical passages that follow very active, textured thematic sections. Furthermore, the contrasting dynamics and variation between major and minor, between using the parallel minor and the subdominant of its relative major (E minor to C major). These were new techniques that offer a hint of the innovations that Beethoven brought to end the Classical era and begin the Romantic era."
+      ]
+    },
+    {
+      "heading": "String Quartet in F major",
+      "paragraphs": [
+        "String Quartet in F major is an arrangement for string quartet of the Piano Sonata No. 9. The original key of E major was changed to F major in the process, which was done by the composer."
+      ]
+    }
+  ],
+  "reception": [
+    "The pianist and musicologist Charles Rosen considers both of the Opus 14 sonatas to be \"considerably more modest than their predecessors\", \"destined for use in the home\" and with \"few technical difficulties\". However, in contrast, pianist András Schiff disagrees with the notion that \"the Opus 14 sonatas are lighter or easier\" and in his lecture on Opus 14 No. 1 (see below), he states that they are frightfully difficult to play and to interpret."
+  ],
+  "source": {
+    "title": "Piano Sonata No. 9 (Beethoven)",
+    "revision": 1353630101,
+    "date": "2026-05-11",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1353630101",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._9_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano sonatas — Tonhalle cycle",
+      "performers": "András Schiff, piano",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/product/ludwig-van-beethoven-the-piano-sonatas-volume-i-andras-schiff/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Recorded live in Zürich, 2004–06",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s live Zürich cycle treats the sonatas as an evolving musical language. Follow the conversation between the hands and the relation of a movement’s opening gesture to what follows. The complete cycle is distributed across eight volumes.",
+      "sound_note": ""
+    },
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano; Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 483
+}

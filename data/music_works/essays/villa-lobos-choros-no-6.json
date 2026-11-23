@@ -1,0 +1,69 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Chôros No. 6 is an orchestral work written between 1925 and 1942 by the Brazilian composer Heitor Villa-Lobos. It is part of a series of fourteen numbered compositions collectively titled Chôros, ranging from solos for guitar and for piano up to works scored for soloist or chorus with orchestra or multiple orchestras, and in duration up to over an hour. Chôros No. 6 is one of the longer compositions in the series, lasting about 25 minutes in performance."
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "In a 1929 article, Suzanne Demarquez reported that Villa-Lobos had described Chôros No. 6 to her as a chamber-music composition, scored for \"un curieux ensemble de petite clarinette, trompette, bombardine et guitar\" (a strange ensemble of E-flat clarinet, trumpet, euphonium, and guitar), which is completely at odds with the large-scale orchestral composition finally unveiled in 1942."
+      ]
+    },
+    {
+      "heading": "Instrumentation",
+      "paragraphs": [
+        "Chôros No. 6 is scored for an orchestra consisting of 2 piccolos, 2 flutes, 2 oboes, cor anglais, 2 clarinets, bass clarinet, soprano saxophone, 2 bassoons, contrabassoon, 4 horns, 4 trumpets, 4 trombones, tuba, timpani, percussion (bass drum, tam-tam, surdo, camisão (small and large), snare drum, coco, roncador, tamborim de samba, tambu-tambi, suspended cymbal with metal beater, cuíca, reco-reco, xylophone, glockenspiel) celesta, 2 harps, and strings."
+      ]
+    },
+    {
+      "heading": "Analysis",
+      "paragraphs": [
+        "The composer describes the general harmonic atmosphere of the work as having The opening melody, played by a flute (one of the most typical instruments of the improvising choro ensembles) is a seresteiro theme, sharply contrasting with the polytonal harmonic environment, which \"leads us to hazy stopping points of simultaneous sounds among the forests of the Amazon valley\". This melody, which enters over the soft sounds of Brazilian percussion instruments and strings, is a slightly altered quotation of Lundu característico by the flautist and band-leader Joaquim Antônio da Silva Calado, who was one of the founders of the popular choro genre in the late nineteenth century. The alterations, however, make it also similar to a popular melody called O Nó (The Knot), by the trombonist Cândido Pereira da Silva, nicknamed \"\". The flute is shortly joined by a saxophone, and the conclusion of their duet marks the end of the first section.",
+        "The form of Chôros No. 6 unfolds as a series of episodic sections, which are \"clear and contrasting in tempo\". However, there is some disagreement about their number and interrelationship. Adhemar Nóbrega describes six sections, while Eero Tarasti finds there are no fewer than sixteen sections. More recently, Guilherme Seixas proposes nine sections, some of which are subdivided."
+      ]
+    }
+  ],
+  "reception": [
+    "According to the score and the official catalog of the Museu Villa-Lobos, Chôros No. 6 was composed in Rio de Janeiro in 1926, and the score was dedicated to Arminda Neves d'Almeida, in 1936. It was premiered in Rio de Janeiro on 18 July 1942 by the Orquestra Sinfônica do Theatro Municipal, conducted by the composer. However, Lisa Peppercorn casts doubt on the date of composition, based on the fact that it was Villa-Lobos's habit to secure premieres of his works as soon as they were completed. In her opinion, the delay between the nominal date of composition and that of the world premiere suggests that, although the score may have been begun or at least conceived in 1926, it was probably not completed until shortly before the premiere in 1942. Based on his detailed analysis of the score, Guilherme Seixas concludes that stylistic considerations do not support a date of completion as early as the mid-1920s, and agrees with Peppercorn's hypothesis."
+  ],
+  "source": {
+    "title": "Chôros No. 6",
+    "revision": 1375277488,
+    "date": "2026-09-16",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375277488",
+    "history": "https://en.wikipedia.org/wiki/Ch%C3%B4ros_No._6?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete Chôros — orchestral volumes",
+      "performers": "São Paulo Symphony Orchestra; chorus; Cristina Ortiz, piano in No. 11",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/edition-villa-lobos-complete-choros-and-bachianas-brasilieiras.html",
+      "conductor": "John Neschling",
+      "catalogue": "Complete collection: BIS-CD-1830/32",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Neschling’s São Paulo project is an important modern reference for Villa-Lobos’s large-scale Chôros. Compare the interaction of rhythmic layers, sharply characterised instrumental groups and the music’s changing sense of collective energy.",
+      "sound_note": "A studio stereo reference for a large and colourful ensemble. Audition the separation of percussion and bass instruments and the audibility of quieter lines within dense textures. No. 10 includes chorus and No. 11 features piano; the performing forces differ by work."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete Chôros — orchestral volumes",
+      "performers": "São Paulo Symphony Orchestra; chorus; Cristina Ortiz, piano in No. 11",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/edition-villa-lobos-complete-choros-and-bachianas-brasilieiras.html",
+      "conductor": "John Neschling",
+      "catalogue": "Complete collection: BIS-CD-1830/32",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Neschling’s São Paulo project is an important modern reference for Villa-Lobos’s large-scale Chôros. Compare the interaction of rhythmic layers, sharply characterised instrumental groups and the music’s changing sense of collective energy.",
+      "sound_note": "A studio stereo reference for a large and colourful ensemble. Audition the separation of percussion and bass instruments and the audibility of quieter lines within dense textures. No. 10 includes chorus and No. 11 features piano; the performing forces differ by work."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include John Neschling. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 572
+}

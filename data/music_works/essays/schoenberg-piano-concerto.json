@@ -1,0 +1,70 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Arnold Schoenberg's Piano Concerto, Op. 42 (1942) is one of his later works, written during his exile in the United States. It consists of four interconnected movements: Andante (bars 1–175), Molto allegro (bars 176–263), Adagio (bars 264–329), and Giocoso (bars 330–492)."
+      ]
+    },
+    {
+      "heading": "Twelve-tone technique",
+      "paragraphs": [
+        "The piece features consistent use of the twelve-tone technique and only one tone row (\"the language is very systematic, it's the true dodecaphonic Schoenberg\",) though not as strictly as Schoenberg once required (for example, the ninth, tenth and eleventh tones of the series are repeated before the twelfth tone is first heard).",
+        "The opening melody is 39 bars long and presents all four modes of the tone row in the following order: basic set, inversion of retrograde, retrograde, and inversion. Both of the inversions are transposed. Four different types of row partitioning are evident: linear, by dyads or tetrachords, free, and by trichords. Linear presentations are ordered, strict presentations of either complete rows or component hexachords, and dominate the Andante and Giocoso movements.",
+        "The second type symmetrically divides the twelve-tone aggregate into either six dyads or three tetrachords, and is found in the Molto allegro. The third type consists of irregular presentations of segments or fragments of the row, and is used mainly in the Adagio section. The last type, trichordal partitioning, is found throughout the concerto, and is a two-dimensional design created from the discrete trichords of complexes made from pairs of inversionally combinatorial rows."
+      ]
+    },
+    {
+      "heading": "Programmatic aspects",
+      "paragraphs": [
+        "Although this program was not included in the published score, Schoenberg told his student Marion Bauer that \"for sometime I have not been against program music\"."
+      ]
+    },
+    {
+      "heading": "Neoclassicism and form",
+      "paragraphs": [
+        "Stravinsky has criticized the piano writing in the concerto. Mitsuko Uchida, describing the work as very difficult for the pianist, points out that Schoenberg did not play the piano very well and that he \"had no intention of writing effectively, or comfortably\" for the instrument."
+      ]
+    }
+  ],
+  "reception": [
+    "The concerto was initially the result of a commission from Oscar Levant. Around 20 minutes long, its first performance was given on February 6, 1944, at NBC Orchestra's Radio City Habitat in New York City by Leopold Stokowski and the NBC Symphony Orchestra with Eduard Steuermann at the piano. The first UK performance was on 7 September 1945 at the BBC Proms with Kyla Greenbaum (piano) conducted by Basil Cameron. The first German performance took place at the Darmstadt Summer School on 17 July 1948 with Peter Stadlen as the soloist."
+  ],
+  "source": {
+    "title": "Piano Concerto (Schoenberg)",
+    "revision": 1354493833,
+    "date": "2026-05-16",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1354493833",
+    "history": "https://en.wikipedia.org/wiki/Piano_Concerto_(Schoenberg)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Solo piano music / Piano concerto",
+      "performers": "Maurizio Pollini, piano; Berliner Philharmoniker in the concerto",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/schoenberg-solo-piano-musicpiano-concertopollini-3552",
+      "conductor": "Claudio Abbado in the piano concerto",
+      "catalogue": "",
+      "date": "Collection issued 2001",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Pollini’s clarity makes a central reference for Schoenberg’s piano writing. The Suite is unaccompanied; Abbado conducts only the concerto. Follow the phrase structure and dance character as carefully as the twelve-note organisation.",
+      "sound_note": "Choose the lossless stereo edition and distinguish the solo-piano sessions from the concerto. Audition the separation of registers and the decay after sharp attacks; in the concerto, preserve the piano’s body within the orchestral texture."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Solo piano music / Piano concerto",
+      "performers": "Maurizio Pollini, piano; Berliner Philharmoniker in the concerto",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/schoenberg-solo-piano-musicpiano-concertopollini-3552",
+      "conductor": "Claudio Abbado in the piano concerto",
+      "catalogue": "",
+      "date": "Collection issued 2001",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Pollini’s clarity makes a central reference for Schoenberg’s piano writing. The Suite is unaccompanied; Abbado conducts only the concerto. Follow the phrase structure and dance character as carefully as the twelve-note organisation.",
+      "sound_note": "Choose the lossless stereo edition and distinguish the solo-piano sessions from the concerto. Audition the separation of registers and the decay after sharp attacks; in the concerto, preserve the piano’s body within the orchestral texture."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Claudio Abbado in the piano concerto. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 399
+}

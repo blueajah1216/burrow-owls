@@ -1,0 +1,70 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Wolfgang Amadeus Mozart's Piano Sonata No. 10 in C major, K. 330 / 300h, is one of the three works in the cycle of piano sonatas K.330–331–332. The sonata was composed in 1783, when Mozart was 27 years old. It was published, with the other two sonatas by Artaria in 1784. A typical performance of this sonata lasts around twenty minutes.",
+        "Mozart's autograph of the sonata is held in the Jagiellonian Library, Kraków."
+      ]
+    },
+    {
+      "heading": "I. Allegro moderato",
+      "paragraphs": [
+        "The first movement typically takes about five to nine minutes to perform. The length of the movement depends largely on whether both repeats (the repeat of the exposition and the repeat of the development and recapitulation) are observed. The movement shows two clear major themes, which have been decorated by the use of ornamentation, as was typical of the time.",
+        "The movement is in typical sonata form (composed of exposition, development, and recapitulation).",
+        "The first subject is in tonic key of C major and modulates to the dominant, G major, for the exposition of the second subject. The development is more intense and contains wider modulations. In the recapitulation, the first subject is heard, again in C major. The music then modulates to G major, and then returns to C major for the recapitulation of the second subject in the tonic key."
+      ]
+    },
+    {
+      "heading": "II. Andante cantabile",
+      "paragraphs": [
+        "The second movement takes between five and seven minutes to perform. The very end of the movement which Mozart wrote, an F major coda, was misplaced in the autograph but appears in the 1784 publication.",
+        "This key is F major, the subdominant of C major. After the A section is heard, the music then modulates to the B section in the parallel key of F minor, and its relative key (A-flat major). The movement then modulates to its home key back to the A section, followed by a short coda."
+      ]
+    },
+    {
+      "heading": "III. Allegretto",
+      "paragraphs": [
+        "The third movement is the most energetic among the movements of the sonata. Performance times range from three to five minutes. Use of arpeggios is prevalent throughout the piece. Like the second movement, the last few bars were lost in the autograph as well."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 10 (Mozart)",
+    "revision": 1384484091,
+    "date": "2026-11-08",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384484091",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._10_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Complete solo keyboard music",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "Original CD / lossless stereo",
+      "interpretation_note": "Brautigam’s complete Mozart keyboard survey supplies a period-instrument alternative to modern-piano cycles. Listen for the way quick decay, register changes and the character of the bass influence articulation and phrase length.",
+      "sound_note": "Audition the fortepiano’s scale and colour on the specific sonata volume. The source identifies a complete Mozart project, but these are CD-era recordings and should not be confused with Brautigam’s later SACD concerto cycle. The comparison is about instrument and presentation, not simply higher file resolution."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Complete solo keyboard music",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "Original CD / lossless stereo",
+      "interpretation_note": "Brautigam’s complete Mozart keyboard survey supplies a period-instrument alternative to modern-piano cycles. Listen for the way quick decay, register changes and the character of the bass influence articulation and phrase length.",
+      "sound_note": "Audition the fortepiano’s scale and colour on the specific sonata volume. The source identifies a complete Mozart project, but these are CD-era recordings and should not be confused with Brautigam’s later SACD concerto cycle. The comparison is about instrument and presentation, not simply higher file resolution."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 349
+}

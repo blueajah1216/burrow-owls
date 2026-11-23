@@ -1,0 +1,58 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "String Quintet No. 2 in G major, Op. 111, is a string quintet by Johannes Brahms composed in Bad Ischl in 1890 and published in 1891. It is known as the Prater Quintet. Brahms intended it to be his last piece of music, though he later produced a number of piano pieces and the two sonatas for clarinet or viola and piano. The first performance of the Quintet in Vienna on 11 November 1890 was a sensation.",
+        "Like Brahms' earlier string quintet, Opus 88, it is a viola quintet, scored for two violins, two violas and cello. The work has four movements."
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "The first movement is marked Allegro non troppo, ma con brio, and is in time98. Its opening is dominated by a cello solo in G major. The middle section is in G minor, though it passes through numerous keys before returning to G major by the end.",
+        "The second movement is marked Adagio, and is in time24. It starts with a viola solo accompanied by cello pizzicato. Then a ghostly triplet motif is presented by the viola. Both of these thematic materials are played by different instruments and developed, with one section combining the triplet and pizzicato motifs with the opening theme. There is a stormy middle section reminiscent of Schubert's Cello Quintet. The entire movement has a key signature of D minor, but it ends on a D major chord.",
+        "The third movement, marked Un poco allegretto, is in time34 time and is loosely based on a minuet and trio form, finishing with a short coda that uses the material of the trio instead of that of the minuet. The \"minuet\" section, which is in G minor, is followed by a \"trio\" section in G major, followed by another \"minuet\" section (written out) and finally the coda section in the key of the trio.",
+        "The fourth movement, marked Vivace, ma non troppo presto, is in time24 and has a key signature of one sharp (G major and E minor) throughout. It displays influences of Hungarian music. The opening theme in the first viola is in B minor and is copied by the first violin nine bars later. However, a new, upbeat, dance-like theme in G major is presented shortly after in the 1st violin. Many different thematic materials are presented in this movement's exposition, many of which are developed in the intensely fugal development section. After a recap of the original thematic material, there is a large unison scale played forte by all of the instruments right before the stringendo coda. The movement (and the piece) end in G major."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "String Quintet No. 2 (Brahms)",
+    "revision": 1369268053,
+    "date": "2026-08-13",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369268053",
+    "history": "https://en.wikipedia.org/wiki/String_Quintet_No._2_(Brahms)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete chamber music",
+      "performers": "Various Hyperion ensembles and soloists; see the work’s disc credits",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDS44331%2F42",
+      "conductor": "",
+      "catalogue": "CDS44331/42",
+      "date": "Collection released 2008",
+      "format": "Lossless stereo; sessions and ensembles vary",
+      "interpretation_note": "A broad chamber-music reference assembled from Hyperion’s catalogue. These are several different partnerships, not one ensemble playing every work. Follow the source’s track credits to identify the musicians on the particular piece.",
+      "sound_note": "The collection draws on multiple venues, producers and engineers. Use the individual work’s recording credits when comparing editions; audition whether the dense middle-register writing remains intelligible without sacrificing the musicians’ shared acoustic space."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete chamber music",
+      "performers": "Various Hyperion ensembles and soloists; see the work’s disc credits",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dc.asp?dc=D_CDS44331%2F42",
+      "conductor": "",
+      "catalogue": "CDS44331/42",
+      "date": "Collection released 2008",
+      "format": "Lossless stereo; sessions and ensembles vary",
+      "interpretation_note": "A broad chamber-music reference assembled from Hyperion’s catalogue. These are several different partnerships, not one ensemble playing every work. Follow the source’s track credits to identify the musicians on the particular piece.",
+      "sound_note": "The collection draws on multiple venues, producers and engineers. Use the individual work’s recording credits when comparing editions; audition whether the dense middle-register writing remains intelligible without sacrificing the musicians’ shared acoustic space."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Various Hyperion ensembles and soloists; see the work’s disc credits. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 433
+}

@@ -1,0 +1,66 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Sergei Prokofiev's Piano Sonata No. 8 in Bflat major, Op. 84 is a sonata for solo piano, the third and longest of the three \"war sonatas\", with performances typically lasting around 30 minutes. He completed it in 1944 and dedicated it to his partner Mira Mendelson, who later became his second wife. The sonata was first performed on 30 December 1944, in Moscow, by Emil Gilels."
+      ]
+    },
+    {
+      "heading": "I. Andante dolce – Allegro moderato",
+      "paragraphs": [
+        "The movement begins with a lyrical theme. The key is Bflat major, but the sense of tonality is weak due to Prokofiev's frequent modulations to remote keys. Next is a theme in G minor that goes through a series of modulations which prepares the development section. The development section is tonally unstable and propelled by motoric rhythms. Another theme emerges, leading into a reprise of the first theme, followed by a truncated reprise of the development section, this time in Bflat minor. The movement ends in Bflat major."
+      ]
+    },
+    {
+      "heading": "II. Andante sognando",
+      "paragraphs": [
+        "In this brief movement, Prokofiev uses a theme from his then unperformed melodramatic adaptation of Eugene Onegin."
+      ]
+    },
+    {
+      "heading": "III. Vivace",
+      "paragraphs": [
+        "The movement begins with a driving theme in several arpeggios, introducing one of the main themes, in Bflat major. Tonality is weak, as the very next theme is in A minor. After a brief return to Bflat major, it then introduces another theme in the key of B major. Then another theme enters, this one in C major. After the initial section, the piece enters into a waltz-like portion that is in Dflat major. The movement segues into a much quieter section, alternating in Dflat major and Csharp minor. Throughout this section, the left hand includes references to the waltz-like section. Then after this section, the A minor theme returns, building into the return of the opening theme. The final section combines nearly all of the elements that have come before. Tonality is still weak. The C major theme enters, transposed to Bflat major. Then the A minor theme returns, also transposed to Bflat major. There is a new theme, building up to a coda in Bflat major."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 8 (Prokofiev)",
+    "revision": 1359699681,
+    "date": "2026-06-16",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1359699681",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._8_(Prokofiev)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Complete piano sonatas",
+      "performers": "Boris Berman, piano",
+      "label": "Chandos",
+      "source": "https://www.chandos.net/products/catalogue/CHAN%209637",
+      "conductor": "",
+      "catalogue": "CHAN 9637",
+      "date": "Complete sonata collection released 1998",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Berman’s complete sonata sequence is a consistent reference for the way Prokofiev combines hard-edged attack with lyrical continuity. Listen to the relationship between the apparent violence of a gesture and its place within a carefully organised movement.",
+      "sound_note": "The collection draws on sessions at St Silas, Kentish Town, and Snape Maltings. Audition the piano’s lower-register pitch, the body behind a forceful attack and the acoustic space after quiet phrases. A complete cycle can preserve changes of recording perspective between sessions."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Complete piano sonatas",
+      "performers": "Boris Berman, piano",
+      "label": "Chandos",
+      "source": "https://www.chandos.net/products/catalogue/CHAN%209637",
+      "conductor": "",
+      "catalogue": "CHAN 9637",
+      "date": "Complete sonata collection released 1998",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Berman’s complete sonata sequence is a consistent reference for the way Prokofiev combines hard-edged attack with lyrical continuity. Listen to the relationship between the apparent violence of a gesture and its place within a carefully organised movement.",
+      "sound_note": "The collection draws on sessions at St Silas, Kentish Town, and Snape Maltings. Audition the piano’s lower-register pitch, the body behind a forceful attack and the acoustic space after quiet phrases. A complete cycle can preserve changes of recording perspective between sessions."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Boris Berman, piano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 339
+}

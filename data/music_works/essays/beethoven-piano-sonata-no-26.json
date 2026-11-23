@@ -1,0 +1,83 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Ludwig van Beethoven's Piano Sonata No. 26 in Eflat major, Op. 81a, also known as Les Adieux or Das Lebewohl (\"The Farewell\"), was written during the years 1809 and 1810. This sonata was influenced by Jan Ladislav Dussek's sonata with the same nickname.",
+        "The title Les Adieux implies a programmatic nature. The French attack on Vienna, led by Napoléon Bonaparte in 1809, forced Beethoven's patron, Archduke Rudolph, to leave the city. Yet, there is some uncertainty about this nature of the piece — or at least, about the degree to which Beethoven wished this programmatic nature to be known. He titled the three movements \"Lebewohl\", \"Abwesenheit\", and \"Wiedersehen\" ('farewell', 'absence', and 'reunion'), and reportedly regarded the French \"Adieux\" (said to whole assemblies or cities) as a poor translation of the feeling of the German \"Lebewohl\" (said heartfully to a single person). Indeed, Beethoven wrote the syllables \"Le-be-wohl\" over the first three chords.",
+        "On the first 1811 publication, a dedication was added reading \"On the departure of his Imperial Highness, for the Archduke Rudolph in admiration\".",
+        "An average performance of the piece lasts about 17 minutes. The sonata is one of Beethoven's most challenging sonatas because of the mature emotions that must be conveyed throughout as well as the technical difficulties involved. It is also the bridge between his middle period and his later period and is considered the third great sonata of the middle period."
+      ]
+    },
+    {
+      "heading": "Form",
+      "paragraphs": [
+        "The three movements of Les Adieux were originally written in German and French, and the last two movements are described in German because of the unusual tempo."
+      ]
+    },
+    {
+      "heading": "I. Das Lebewohl",
+      "paragraphs": [
+        "The first movement oscillates between a turbulent first subject which portrays deep disturbance and a second subject which is more lyrical in nature and gives the impression of reflections. The rhythmic figure of two short notes and a longer note which is used repeatedly in the first subject is developed inexorably through the \"development\" section, with rich harmonies and discords which are harmonically closer to the later period of Beethoven's compositions than the middle for their intellectual penetration.",
+        "The first movement has a long coda that occupies over a quarter of the movement's length. The coda encompasses both the subjects in a display of powerful mastery over composition. Typically the movement played with the expected repeats lasts a little over 7 minutes."
+      ]
+    },
+    {
+      "heading": "Relation to Dussek's Sonata",
+      "paragraphs": [
+        "It has been said that this sonata was influenced by Dussek's own Les Adieux.",
+        "The pianist Frederick Marvin said that Dussek's sonata could \"have been a model for the Les Adieux Sonata by Beethoven ten years later.\" Marvin further points out the similarities in motives and form in Beethoven's sonata to Dussek's."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 26 (Beethoven)",
+    "revision": 1386325575,
+    "date": "2026-11-17",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386325575",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._26_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano sonatas — Tonhalle cycle",
+      "performers": "András Schiff, piano",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/product/ludwig-van-beethoven-the-piano-sonatas-volume-i-andras-schiff/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Recorded live in Zürich, 2004–06",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s live Zürich cycle treats the sonatas as an evolving musical language. Follow the conversation between the hands and the relation of a movement’s opening gesture to what follows. The complete cycle is distributed across eight volumes.",
+      "sound_note": ""
+    },
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano; Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 436
+}

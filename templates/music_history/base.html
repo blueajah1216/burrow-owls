@@ -20,6 +20,7 @@
       <a href="{{ url_for('music.music_index') }}" {% if request.endpoint == 'music.music_index' %}aria-current="page"{% endif %}>Music overview</a>
       <a href="{{ url_for('music.music_home') }}" {% if request.endpoint == 'music.music_home' %}aria-current="page"{% endif %}>Seattle concerts</a>
       <a href="{{ url_for('music.history') }}" {% if request.endpoint in ('music.history', 'music.history_piece', 'music.history_composer') %}aria-current="page"{% endif %}>Music history</a>
+      <a href="{{ url_for('music.great_works') }}" {% if request.endpoint in ('music.great_works', 'music.great_work', 'music.great_works_about') %}aria-current="page"{% endif %}>Great Works</a>
       <a href="{{ url_for('choir.index') }}">Practice</a>
     </nav>
     {% include 'shared/gallery_account.html' %}

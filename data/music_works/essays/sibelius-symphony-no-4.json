@@ -1,0 +1,74 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Symphony No. 4 in A minor, Op. 63, is a four-movement work for orchestra written from 1909 to 1911 by the Finnish composer Jean Sibelius."
+      ]
+    },
+    {
+      "heading": "Instrumentation",
+      "paragraphs": [
+        "Some conductors have substituted tubular bells for the glockenspiel part in Movement IV, given that the score says \"glocken\". However, in a 15 May 1942 letter to his publisher, Breitkopf & Härtel, Sibelius specified his intention: \"There are some errors in [the score of] Symphony 4 (e.g., it should be glockenspiel, instead of bells, which is natural because of the tempo)\"."
+      ]
+    },
+    {
+      "heading": "Movements",
+      "paragraphs": [
+        "For this work Sibelius reversed the traditional classical positions of the second and third movements, placing the slow movement as the third. He also begins the piece with a slow movement instead of the traditional fast opening movement (this is the same order as many baroque orchestral works). A typical performance lasts 35 to 40 minutes."
+      ]
+    },
+    {
+      "heading": "Analysis",
+      "paragraphs": [
+        "The interval of the tritone dominates the melodic and harmonic material of the piece, but in a completely different way from how it dominates the Third Symphony. It is stated immediately, in a dark phrase for cellos, double basses and bassoons, rising C–D–Fsharp–E over a hard unison C.",
+        "Most of the themes of the symphony involve the tritone; in the finale, much of the harmonic tension arises from a collision between the keys of A minor and Eflat major, a tritone apart. The bitonal clash between A and Eflat in the finale's recapitulation leads to tonal chaos in the coda, in which the rival notes C, A, Eflat and Fsharp (that is, the interlocking tritone pairs C–Fsharp, A–Eflat) each strive for ascendancy in a series of grinding dissonances with many clashes between major and minor thirds.",
+        "The glockenspiel tries in vain to hail the momentary establishment of A major; but in the end it is the insistence of Cnatural (the note with which the work so strikingly began) that forces the movement and the symphony to close in a desolate A minor, without melody or rhythmic pulse.",
+        "Many commentators have heard in the symphony evidence of struggle or despair.",
+        "According to Sibelius' biographer Erik W. Tawaststjerna, the symphony reflects the psychoanalytical and introspective era when Sigmund Freud and Henri Bergson stressed the meaning of the unconscious, and he calls the Fourth Symphony \"one of the most remarkable documents of the psychoanalytical era\". Even Sibelius himself called his composition \"a psychological symphony\". His brother, the psychiatrist Christian Sibelius (1869–1922), was one of the first scholars to discuss psychoanalysis in Finland.",
+        "In the year before beginning the symphony, Sibelius had met many of his contemporaries in central Europe, including Arnold Schoenberg, Igor Stravinsky, and others; his encounter with their music provoked a crisis in his own compositional life. He said in a letter to his friend (and biographer) Rosa Newmarch about the symphony: \"It stands as a protest against present-day music. It has absolutely nothing of the circus about it.\" Later, when asked about the symphony, he quoted August Strindberg: \"Det är synd om människorna\" (One feels pity for human beings).",
+        "The symphony briefly had a nickname, Lucus a non lucendo, an expression that literally means \"a grove from not shining\", suggesting, in this case, a place where light does not penetrate."
+      ]
+    }
+  ],
+  "reception": [
+    "It was premiered in Helsinki on 3 April 1911 by the Philharmonia Society, with Sibelius conducting."
+  ],
+  "source": {
+    "title": "Symphony No. 4 (Sibelius)",
+    "revision": 1385099141,
+    "date": "2026-11-11",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385099141",
+    "history": "https://en.wikipedia.org/wiki/Symphony_No._4_(Sibelius)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete symphonies — Lahti cycle",
+      "performers": "Lahti Symphony Orchestra",
+      "label": "BIS",
+      "source": "https://www.naxos.com/CatalogueDetail/?id=BIS-CD-1286-88",
+      "conductor": "Osmo Vänskä",
+      "catalogue": "BIS-CD-1286/88",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Vänskä’s Lahti cycle helped establish an especially influential modern Sibelius viewpoint. Compare the precision of rhythmic detail, the treatment of sustained pedals and the way small motifs build a much larger musical form. These are the Lahti performances, not the later Minnesota cycle.",
+      "sound_note": "A CD-era stereo reference whose interest lies in the orchestral presentation rather than a format badge. Audition the low-level wind detail, the position of the brass and the sense of space around sustained strings. Later high-resolution Minnesota releases are different performances."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete symphonies — Lahti cycle",
+      "performers": "Lahti Symphony Orchestra",
+      "label": "BIS",
+      "source": "https://www.naxos.com/CatalogueDetail/?id=BIS-CD-1286-88",
+      "conductor": "Osmo Vänskä",
+      "catalogue": "BIS-CD-1286/88",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Vänskä’s Lahti cycle helped establish an especially influential modern Sibelius viewpoint. Compare the precision of rhythmic detail, the treatment of sustained pedals and the way small motifs build a much larger musical form. These are the Lahti performances, not the later Minnesota cycle.",
+      "sound_note": "A CD-era stereo reference whose interest lies in the orchestral presentation rather than a format badge. Audition the low-level wind detail, the position of the brass and the sense of space around sustained strings. Later high-resolution Minnesota releases are different performances."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Osmo Vänskä. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 549
+}

@@ -1,0 +1,82 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Ludwig van Beethoven's Piano Sonata No. 5 in C minor, Op. 10, No. 1 was composed some time during 1796–98. Like all three sonatas of his Op. 10, it is dedicated to Anna Margarete von Browne, the wife of one of Beethoven's patrons, a Russian diplomat in Vienna.",
+        "The first movement of the sonata has a time34 meter, the second movement time24, and the final movement time22. Beethoven's Piano Sonata No. 5 is a first-period composition, anticipating more notable C minor works such as the Pathétique Sonata and the Fifth Symphony in its nervous energy."
+      ]
+    },
+    {
+      "heading": "I. Allegro molto e con brio",
+      "paragraphs": [
+        "The first movement, in sonata form, opens energetically with contrasting loud and soft phrases. The theme is angular in shape, both in its rising arpeggios and its dotted rhythm. The movement features alternating strongly and weakly stressed bars, though Beethoven gradually and subtly switches the stress from odd-numbered measures to even-numbered measures. In addition to rhythmic syncopation, this movement juxtaposes short fragmentary themes with longer, more lyrical melodies, heightening the dramatic, impulsive effect.",
+        "The exposition lasts from mm. 1–105. The primary theme, a modified sentence structure, lasts from mm. 1–30. The transition, which is separately thematized and provides a quiet contrast, is in two parts and lasts from mm. 31–55. The secondary theme, which is accompanied by an Alberti bass, lasts from mm. 56–75 and ends with the essential exposition closure. The closing section, in two parts, quotes both secondary and primary themes.",
+        "The development (after Darcy/Hepokoski's Sonata Theory) is half-rotational and divides into pre-core and core sections (after William Caplin); it lasts from mm. 106–168. The retransition, mm. 158–167, leads into the recapitulation.",
+        "The recapitulation is at mm. 168–284, 11 measures longer than the exposition. The exposition's transition is altered harmonically in the recapitulation. Initially, the secondary theme is stated in F major (major subdominant), a \"false start\", before being stated in tonic C minor. The secondary theme is also expanded from the exposition. The essential structural closure is in m. 253."
+      ]
+    },
+    {
+      "heading": "II. Adagio molto",
+      "paragraphs": [
+        "The second movement is a lyrical Adagio with many embellishments. It is in \"sonatina\" form (there is no development section, only a single bar of a rolled V7 chord (E♭7) leading back to the tonic key); an apparent third appearance of the main theme turns into a coda, imitating a cello solo, which slowly fades to a final perfect cadence."
+      ]
+    },
+    {
+      "heading": "III. Finale: Prestissimo",
+      "paragraphs": [
+        "The third movement is in sonata form, making heavy use of a figure of five eighth notes. Like the first movement, it is fast, dramatic, and angular. The short development section contains an unmistakable foreshadow of the theme from Beethoven's Symphony No. 5. It slows down in the coda, leading to a final outburst which fades to a quiet Picardy third on a leading-tone imperfect authentic cadence, giving a sense of relief."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 5 (Beethoven)",
+    "revision": 1353638357,
+    "date": "2026-05-11",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1353638357",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._5_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano sonatas — Tonhalle cycle",
+      "performers": "András Schiff, piano",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/product/ludwig-van-beethoven-the-piano-sonatas-volume-i-andras-schiff/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Recorded live in Zürich, 2004–06",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s live Zürich cycle treats the sonatas as an evolving musical language. Follow the conversation between the hands and the relation of a movement’s opening gesture to what follows. The complete cycle is distributed across eight volumes.",
+      "sound_note": ""
+    },
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano; Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 460
+}

@@ -1,0 +1,60 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Wolfgang Amadeus Mozart's Piano Sonata No. 1 in C major, K. 279 / 189d (1775), is a piano sonata in three movements. Except for the first part of the opening movement, it was written during Mozart's visit to Munich for the production of La finta giardiniera from December 1774 to March 1775. Although Mozart is known to have written at least five other solo piano sonatas in his youth, K. 279 is the first of his 18 extant solo piano sonatas. A typical performance of the sonata takes about 14 minutes."
+      ]
+    },
+    {
+      "heading": "I. Allegro",
+      "paragraphs": [
+        "The first movement, marked Allegro, is structured in sonata form; the exposition opens with a turning figure for the left hand, which forms the basis for much of this movement. After a repeat of the opening 2 bars, an Alberti bass is introduced for the left hand, whilst the right hand plays the melody based on the opening turning figure. The opening section uses chromatic appoggiaturas for colour. An imperfect cadence leads towards the dominant (G major) in preparation for the 2nd subject, as expected. The second subject focuses on rapid scales and leads to a perfect cadence in G major, ready for the development section. The exposition is repeated, which is standard for sonata form. The development begins in G minor uses the opening theme to follow a series of ascending arpeggios in several keys before moving towards G major and then back to the tonic, C major, for the recapitulation. The recapitulation follows a similar structure to the exposition, although the imperfect cadence that led to the dominant previously now leads to the final 10 bars of the exposition, this time in the tonic key. The first movement ends with a perfect cadence and a three bar elaboration on the tonic with an inverted c major chord."
+      ]
+    },
+    {
+      "heading": "II. Andante",
+      "paragraphs": [
+        "The Andante is full of expressive shading, the result of Mozart's harmonic freedom. This movement is based in F major, the subdominant of the whole work's tonal home and is structured in sonata form. By the end of the exposition, Mozart has modulated to the dominant, C major and begins the development in this key. The work then quickly makes temporary transitions through G and D minor, in order to move back to the tonic for the recapitulation, which follows the exposition closely."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 1 (Mozart)",
+    "revision": 1386910141,
+    "date": "2026-11-21",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386910141",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._1_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Complete solo keyboard music",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "Original CD / lossless stereo",
+      "interpretation_note": "Brautigam’s complete Mozart keyboard survey supplies a period-instrument alternative to modern-piano cycles. Listen for the way quick decay, register changes and the character of the bass influence articulation and phrase length.",
+      "sound_note": "Audition the fortepiano’s scale and colour on the specific sonata volume. The source identifies a complete Mozart project, but these are CD-era recordings and should not be confused with Brautigam’s later SACD concerto cycle. The comparison is about instrument and presentation, not simply higher file resolution."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Complete solo keyboard music",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "Original CD / lossless stereo",
+      "interpretation_note": "Brautigam’s complete Mozart keyboard survey supplies a period-instrument alternative to modern-piano cycles. Listen for the way quick decay, register changes and the character of the bass influence articulation and phrase length.",
+      "sound_note": "Audition the fortepiano’s scale and colour on the specific sonata volume. The source identifies a complete Mozart project, but these are CD-era recordings and should not be confused with Brautigam’s later SACD concerto cycle. The comparison is about instrument and presentation, not simply higher file resolution."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 383
+}

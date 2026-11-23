@@ -10,6 +10,7 @@
     <p>Hear it live. Discover its story. Make it your own.</p>
     <p class="landing-intro">Three ways to spend a little more time with music. Where would you like to begin?</p>
   </header>
+  <a class="music-library-feature" href="{{ url_for('music.great_works') }}"><span class="library-feature-art" aria-hidden="true">◎</span><div><span class="destination-kicker">The listening library</span><h2>Great Works</h2><p>Explore the classical repertoire, its great interpreters, and the art of recorded sound.</p></div><span class="library-feature-action">Open the library <b>↗</b></span></a>
   {% include 'shared/gallery_invitation.html' %}
   <nav class="music-destinations" aria-label="Explore music">
     <a class="music-destination" href="{{ url_for('music.music_home') }}">

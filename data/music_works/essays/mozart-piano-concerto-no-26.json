@@ -1,0 +1,69 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Concerto No. 26 in D major, K. 537, was written by Wolfgang Amadeus Mozart and completed on 24 February 1788. It is generally known as the Coronation Concerto.",
+        "The concerto is scored for solo piano, one flute, 2 oboes, 2 bassoons, 2 horns, 2 trumpets, timpani (in D, A), and strings.",
+        "The autograph manuscript of the concerto is preserved in the Morgan Library & Museum."
+      ]
+    },
+    {
+      "heading": "Origin of the nickname \"Coronation\"",
+      "paragraphs": [
+        "The traditional name associated with this work is not Mozart's own, nor was the work written on the occasion for which posterity has named it. Mozart remarked in a letter to his wife in April 1789 that he had just performed this concerto at court. (While this performance on 14 April has often been assumed to have been the work's premiere, H. C. Robbins Landon considers this \"exceedingly unlikely\".) But the nickname \"Coronation\" was derived from his playing of the work at the time of the coronation of Leopold II as Holy Roman Emperor in October 1790 in Frankfurt. At the same concert, Mozart also played the Piano Concerto No. 19, K. 459.",
+        "Alan Tyson in his introduction to Dover Publications' facsimile of the autograph score (which today is in the Morgan Library & Museum in New York) comments that \"Although K. 459 has at times been called a 'Coronation' concerto, this title has nearly always been applied to K. 537\"."
+      ]
+    },
+    {
+      "heading": "The unfinished keyboard part",
+      "paragraphs": [
+        "There is a very unusual feature to this concerto. In addition to omitting the tempi for two of the movements, Mozart also, in Tyson's words, \"did not write any notes for the piano's left hand in a great many measures throughout the work\". As can be seen in the Dover Publications facsimile, large stretches of the solo part simply have nothing at all for the left hand, including the opening solo (mvmt. I, mm. 81–99) and the whole of the second movement. There is in fact no other Mozart piano concerto of which so much of the solo part was left unfinished by the composer.",
+        "The 1794 first edition had these gaps filled in, and most Mozart scholars such as Alfred Einstein and Alan Tyson have assumed that the additions were made by the publisher Johann André.",
+        "Nearly all of the passages that necessitated filling in for the first edition lack only simple accompanimental patterns such as Alberti bass figures and chords. For example, measures 145–151 of the first movement, which involve more complicated virtuoso passagework, are fully written out in the autograph. For the less complex portions of the solo, it is clear that Mozart \"knew perfectly well what he had to play\" and so left them incomplete.",
+        "The old Breitkopf & Härtel Mozart Complete Works score of this concerto does not make any distinction between what Mozart himself wrote and what André (or someone commissioned by him) supplied. However, the Neue Mozart-Ausgabe volume referenced above prints André's supplements in smaller type, to clearly distinguish them from Mozart's own notes."
+      ]
+    }
+  ],
+  "reception": [
+    "While this concerto enjoyed a great popularity at the time due to its beauty and rococo (or galant) style, later judgments have been more divided. Some authorities have judged it to be of a lower quality than the twelve previous Viennese piano concertos or the final concerto in Bflat. This amounts to a complete reversal of critical opinion, since K. 537 used to be one of Mozart's most celebrated keyboard concertos, especially during the 19th century. Still in 1935, Friedrich Blume, editor of the Eulenburg edition of this work, described it as \"the best known and most frequently played\" of Mozart's piano concertos.",
+    "Nonetheless, the \"Coronation\" concerto remains frequently performed today, and more recently prominent Mozart's interpreters, such as the pianist Mitsuko Uchida and the conductor Colin Davis, have described it as an underrated masterpiece."
+  ],
+  "source": {
+    "title": "Piano Concerto No. 26 (Mozart)",
+    "revision": 1380260391,
+    "date": "2026-10-14",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380260391",
+    "history": "https://en.wikipedia.org/wiki/Piano_Concerto_No._26_(Mozart)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano concertos — fortepiano edition",
+      "performers": "Ronald Brautigam, fortepiano; Kölner Akademie; additional soloists/ensemble in the multiple-keyboard concertos",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/mozart-complete-piano-concertos.html",
+      "conductor": "Michael Alexander Willens; see individual credits for multiple-keyboard works",
+      "catalogue": "BIS-2544 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A period-keyboard perspective on Mozart’s concerto writing. Compare the solo instrument’s lighter bass and quicker decay with a modern grand, and listen to the balance between keyboard figuration and independent wind lines. Consult the track credits for the multiple-keyboard concertos.",
+      "sound_note": "The named complete SACD set is a useful audition choice for natural instrumental scale. Listen for the keyboard’s changing colour rather than sheer weight; a revealing system should keep the orchestral bass and the fortepiano’s bass distinct."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano concertos — fortepiano edition",
+      "performers": "Ronald Brautigam, fortepiano; Kölner Akademie; additional soloists/ensemble in the multiple-keyboard concertos",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/performers/brautigam-ronald/mozart-complete-piano-concertos.html",
+      "conductor": "Michael Alexander Willens; see individual credits for multiple-keyboard works",
+      "catalogue": "BIS-2544 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A period-keyboard perspective on Mozart’s concerto writing. Compare the solo instrument’s lighter bass and quicker decay with a modern grand, and listen to the balance between keyboard figuration and independent wind lines. Consult the track credits for the multiple-keyboard concertos.",
+      "sound_note": "The named complete SACD set is a useful audition choice for natural instrumental scale. Listen for the keyboard’s changing colour rather than sheer weight; a revealing system should keep the orchestral bass and the fortepiano’s bass distinct."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Michael Alexander Willens; see individual credits for multiple-keyboard works. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 624
+}

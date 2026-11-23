@@ -1,0 +1,76 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "\"Viderunt omnes\" is a Gregorian chant based on Psalm XCVIII (98), sung as the gradual at the Masses of Christmas Day and historically on its octave, the Feast of the Circumcision. Two of the many settings of the text are famous as being among the earliest pieces of polyphony by known composers, Léonin and Pérotin of the Notre Dame school. Their music, known as organum, adds florid counterpoint to the Gregorian melody of the intonation and verse, portions normally sung by the cantors, the remainder of the chant being sung unchanged by the choir."
+      ]
+    },
+    {
+      "heading": "Text",
+      "paragraphs": [
+        "The text is derived from and describes God's oversight of the Earth, an especially symbolic message given the musical unity that the composition came to represent."
+      ]
+    },
+    {
+      "heading": "Léonin",
+      "paragraphs": [
+        "Léonin's two-part version of Viderunt Omnes was written about 1170 (the composer's dates are fl. 1150s — d. ? 1201). In his variation, the bottom voice sings the familiar chant as a drone while the top voice echoes in rich polyphony—a symbol of religious unity; a form of communal togetherness. As a theorist, Léonin developed complex sets of rhythmic modes and patterns that could only be written with a certain styling of ligatures. Due in large part to the development of mensural notation, his vision became common practice, allowing for discant and clausula."
+      ]
+    },
+    {
+      "heading": "Pérotin",
+      "paragraphs": [
+        "Pérotin's four-part version of Viderunt, one of the few existing examples of organum quadruplum, may have been written for the Feast of the Circumcision in 1198. We know that at this time Eudes de Sully, Bishop of Paris, was promoting the use of polyphony.",
+        "The melismas in particular are especially diminuted, rendering the text virtually incomprehensible. While only solo sections are polyphonic, the organum remains clear when juxtaposed with the traditional, monophonic choir chant."
+      ]
+    },
+    {
+      "heading": "Evolution with the motet",
+      "paragraphs": [
+        "By the thirteenth century, syllabic introductions birthed the motet, placing an organum plainchant in the bottom voice and introducing new text in the upper registers of the vocal range. The texture, such as that of Adam de la Halle's 'De Ma Dame Vient', quotes the Latin 'Viderunt Omnes' while the upper voices sing a similar French passage. The divergent quality of two simultaneous texts adapts the pieces to a more elaborate syllabic setting. To accommodate the rhythmic freedom, Halle's use of mensural notation allowed the textural shapes to characterize the length of a pitch. The system allowed for shorter notes and stratified textures, allowing rapid movement of certain lines."
+      ]
+    }
+  ],
+  "reception": [
+    "The original chant has been recorded for example by the monks of Santo Domingo de Silos (on the album Chant Noël: Chants For The Holiday Season).",
+    "There are a number of recordings of Perotin's setting. Several versions have been compared by Ivan Hewett, a music critic for the British newspaper The Telegraph. Hewett, who takes as his starting-point a 2005 recording by the vocal ensemble Tonus Peregrinus, does not discuss whether it is appropriate to use instruments in this music. However, a recording by the Deller Consort uses some instruments to accompany the singers. and there is an arrangement for string quartet by the Kronos Quartet (included on the album Early Music (Lachrymæ Antiquæ))."
+  ],
+  "source": {
+    "title": "Viderunt omnes",
+    "revision": 1386028210,
+    "date": "2026-11-16",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386028210",
+    "history": "https://en.wikipedia.org/wiki/Viderunt_omnes?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Perotin",
+      "performers": "The Hilliard Ensemble",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/artists/perotin/",
+      "conductor": "",
+      "catalogue": "ECM 1385",
+      "date": "Issued 1989",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "A defining recording in the modern reception of Notre-Dame polyphony. Listen to the contrast between sustained lower notes and the activity above them, and to how the singers give direction to exceptionally long musical spans.",
+      "sound_note": "The ECM recording is a useful candidate for hearing voices within a resonant acoustic. Audition whether the upper lines remain traceable while the room sustains the harmony. A wide image alone is less revealing than the relationship between the direct voice and the sound that follows it."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Perotin",
+      "performers": "The Hilliard Ensemble",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/artists/perotin/",
+      "conductor": "",
+      "catalogue": "ECM 1385",
+      "date": "Issued 1989",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "A defining recording in the modern reception of Notre-Dame polyphony. Listen to the contrast between sustained lower notes and the activity above them, and to how the singers give direction to exceptionally long musical spans.",
+      "sound_note": "The ECM recording is a useful candidate for hearing voices within a resonant acoustic. Audition whether the upper lines remain traceable while the room sustains the harmony. A wide image alone is less revealing than the relationship between the direct voice and the sound that follows it."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include The Hilliard Ensemble. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 510
+}

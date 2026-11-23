@@ -1,0 +1,62 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Sonata pian' e forte was composed by Italian composer and organist Giovanni Gabrieli and published in 1597. This is one of the earliest known pieces of music to specify loud and quiet passages in print. A known earlier piece is Adriano Banchieri's La organistina bella in echo published in 1596."
+      ]
+    },
+    {
+      "heading": "Description",
+      "paragraphs": [
+        "The title Sonata pian’e forte refers to an instrumental piece that uses soft and loud dynamics. The piece is an example of the Venetian polychoral style, which developed in sixteenth-century northern Italy, and found particular favor at St Mark's Basilica due to its two opposing choir lofts, one on each side of the main altar, allowing for spatially separated groups of musicians.",
+        "The term \"sonata\" at this time in Baroque music referred specifically to a work originally conceived for instruments, as opposed to those based on vocal works. It was most probably intended for a Catholic service in Venice at either St Mark's or the Scuola Grande di San Rocco. It is written for eight instruments divided into two groups of four players, spatially separated: cornetto, 3 sackbuts (group 1); viola, 3 sackbuts (group 2)."
+      ]
+    },
+    {
+      "heading": "Form",
+      "paragraphs": [
+        "Gabrieli's Sonata pian ’e forte is a through-composed work, the structure of which is defined by dialogue between the two instrumental choirs. The formal division into an initial section (mm. 1–31), a longer, relatively complex middle section (mm. 31–71) and a final section (mm. 71–81) conforms to the conventions prevalent at the time.",
+        "Within the each section there are frequent examples of phrase elision, such as in m. 14, where the cadence of the first choir overlaps with the entrance of the second choir. Individual phrases often begin or end on weak beats within the measure."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Sonata pian' e forte",
+    "revision": 1382361533,
+    "date": "2026-10-28",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382361533",
+    "history": "https://en.wikipedia.org/wiki/Sonata_pian%27_e_forte?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Sacrae symphoniae, 1597",
+      "performers": "His Majestys Sagbutts & Cornetts",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dw.asp?dc=W4872_GBAJY9790809",
+      "conductor": "Timothy Roberts",
+      "catalogue": "CDA66908",
+      "date": "Recorded March 1997",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "The ensemble’s period instruments make Gabrieli’s contrast of groups and dynamics audible in a distinctive palette. This performance uses the lower-pitched disposition identified in the track title.",
+      "sound_note": "Antony Howell and Julian Millard recorded the March 1997 sessions at St Jude-on-the-Hill. The lossless stereo production is an excellent candidate for cornett and sackbut timbre, antiphonal space and the decay of the shared church acoustic."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Sacrae symphoniae, 1597",
+      "performers": "His Majestys Sagbutts & Cornetts",
+      "label": "Hyperion",
+      "source": "https://www.hyperion-records.co.uk/dw.asp?dc=W4872_GBAJY9790809",
+      "conductor": "Timothy Roberts",
+      "catalogue": "CDA66908",
+      "date": "Recorded March 1997",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "The ensemble’s period instruments make Gabrieli’s contrast of groups and dynamics audible in a distinctive palette. This performance uses the lower-pitched disposition identified in the track title.",
+      "sound_note": "Antony Howell and Julian Millard recorded the March 1997 sessions at St Jude-on-the-Hill. The lossless stereo production is an excellent candidate for cornett and sackbut timbre, antiphonal space and the decay of the shared church acoustic."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Timothy Roberts. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 281
+}

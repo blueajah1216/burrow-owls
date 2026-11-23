@@ -1,0 +1,87 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Ludwig van Beethoven completed his String Quartet No. 12 in Eflat major, Op. 127, in 1825. It is the first of his late quartets. Commissioned by Nicolas Galitzin over a year earlier, the work was not ready when it was scheduled to premiere. When it was finally premiered by the Schuppanzigh Quartet, it was not well received. Only with subsequent performances by the Böhm Quartet and the Mayseder Quartet did it begin to gain public appreciation."
+      ]
+    },
+    {
+      "heading": "Background",
+      "paragraphs": [
+        "String Quartet No. 12, Op. 127, is the first of Beethoven's late quartets and was commissioned by the wealthy Russian prince Nicolas Galitzin, an enthusiast of Beethoven's music. A cellist himself, Galitzin strove to play Beethoven's music, waiting impatiently for him to compose at whatever price he saw fit. Galitzin's commission brought Beethoven back to composing in the string quartet genre after a 10-year absence, and suspended his financial woes. Beethoven replied to Galitzin on 25 January 1823, requesting 50 ducats for three quartets: Opp. 127, 132, and 130. He committed to completing the first quartet by the end of February or mid-March. At the time, his Symphony No. 9 was taking the majority of Beethoven's time. Therefore he pushed work on Op. 127 back well over a year, completing Symphony No. 9 in February 1824."
+      ]
+    },
+    {
+      "heading": "Analysis",
+      "paragraphs": [
+        "Op. 127 has four movements and a typical performance takes 36–38 minutes. Beethoven initially planned two additional movements: one between the first and second, and another between the third and fourth.",
+        "In the first edition of 1826, published by Schott, the finale had no initial tempo marking other than Finale, and the third movement's opening indication was \"Scherzo: Vivace\", not \"Scherzando vivace\"."
+      ]
+    },
+    {
+      "heading": "I. Maestoso – Allegro",
+      "paragraphs": [
+        "The first movement is in sonata form and opens with a six-bar chorale-like Maestoso. The Allegro ensues with the start of the exposition at bar 7 with a more committed tone. The Maestoso has an unusual rhythmic structure. Rhythms of two-bar groups fall in a 5+3 pattern in eighth notes. The metric pulse is in quarter notes. Each of its bars stresses a rising step until ultimately C is reached in the first violin with an elaborate trill leading to the Allegro. Episodic explosions or virtuosic passages occur toward the middle of the development. Contrapuntal texture ensues in the first half of the development. Canons come in with thematic material, leading to thematic material from the C major Maestoso."
+      ]
+    },
+    {
+      "heading": "II. Adagio, ma non troppo e molto cantabile",
+      "paragraphs": [
+        "The penultimate variation recapitulates the theme after a contrasting section in the submediant, while the final variation restores the tonic and basic thematic material after an episode in the subdominant. Beethoven based this tonal progression on the finale of the Ninth Symphony, where the orchestral double fugue episode in Bflat is followed by the \"grand\" variation for full orchestra and choir in D major, followed by the \"Seid umschlungen\" episode in G major, which moves into the choral double fugue in the tonic D major."
+      ]
+    }
+  ],
+  "reception": [
+    "The Schuppanzigh Quartet premiered Op. 127 on 6 March 1825. Few people were moved as the performance was regarded as a failure. Its first listeners described it as incomprehensible."
+  ],
+  "source": {
+    "title": "String Quartet No. 12 (Beethoven)",
+    "revision": 1364247359,
+    "date": "2026-07-15",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1364247359",
+    "history": "https://en.wikipedia.org/wiki/String_Quartet_No._12_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete string quartets",
+      "performers": "Takács Quartet",
+      "label": "Decca",
+      "source": "https://www.deccaclassics.com/en/catalogue/products/beethoven-string-quartets-takacs-quartet-612",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "An expressive modern-instrument reference across Beethoven’s early, middle and late quartet writing. Listen to the changing role of the first violin: leadership repeatedly gives way to argument, accompaniment and a more equal conversation.",
+      "sound_note": ""
+    },
+    {
+      "title": "Beethoven Around the World — complete audio cycle",
+      "performers": "Quatuor Ébène",
+      "label": "Erato",
+      "source": "https://www.warnerclassics.com/release/quatuor-ebene-beethoven",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Audio performances recorded 2019–20",
+      "format": "Complete audio cycle: CD / lossless; venues vary",
+      "interpretation_note": "A twenty-first-century account recorded in performances across several cities. Compare the ensemble’s immediate response to changes of character with the more settled studio approach of an older complete cycle.",
+      "sound_note": "Choose the 2019–20 audio cycle, rather than the separate 2020 Paris video cycle discussed on the label page. Because the audio performances come from several halls, this is also an invitation to hear how venue and microphone perspective change the apparent size of a quartet."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Beethoven Around the World — complete audio cycle",
+      "performers": "Quatuor Ébène",
+      "label": "Erato",
+      "source": "https://www.warnerclassics.com/release/quatuor-ebene-beethoven",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Audio performances recorded 2019–20",
+      "format": "Complete audio cycle: CD / lossless; venues vary",
+      "interpretation_note": "A twenty-first-century account recorded in performances across several cities. Compare the ensemble’s immediate response to changes of character with the more settled studio approach of an older complete cycle.",
+      "sound_note": "Choose the 2019–20 audio cycle, rather than the separate 2020 Paris video cycle discussed on the label page. Because the audio performances come from several halls, this is also an invitation to hear how venue and microphone perspective change the apparent size of a quartet."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Takács Quartet; Quatuor Ébène. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 507
+}

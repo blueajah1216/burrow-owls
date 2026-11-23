@@ -1,0 +1,59 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Arnold Schoenberg's Suite for Piano (German: Suite für Klavier), Op. 25, is a 12-tone piece for piano composed between 1921 and 1923. The work is the earliest in which Schoenberg employs a row of \"12 tones related only to one another\" in every movement: the earlier 5 Stücke, Op. 23 (1920–23) employs a 12-tone row only in the final waltz movement, and the Serenade, Op. 24, uses a single row in its central Sonnet."
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "In form and style, the work echoes many features of the Baroque suite.",
+        "The basic tone row of the suite consists of the following pitches: E–F–G–Db–Gb–Eb–Ab–D–B–C–A–Bb. Schoenberg employs transpositions and inversions of the row for the first time: the sets employed are P-0, I-0, P-6, I-6 and their retrogrades.",
+        "The Gavotte movement contains \"a parody of a baroque keyboard suite that involves the cryptogram of Bach's name as an important harmonic and melodic device\" and a related quotation of Schoenberg's Op. 19/vi.",
+        "Edward T. Cone (1972) has catalogued what he believes to be a number of mistakes in Reinhold Brinkmann's 1968 revised edition of Schoenberg's piano music, one of which is in measure number five of the Suite's \"Gavotte\", Gflat instead of Gnatural. Henry Klumpenhouwer invokes Sigmund Freud's concept of parapraxes (i.e., mental slips) to suggest a psychological context explaining the deviation from the note predicted from the tone row."
+      ]
+    }
+  ],
+  "reception": [
+    "The suite was first performed by Schoenberg's pupil Eduard Steuermann in Vienna on 25 February 1924. Steuermann made a commercial recording of the work in 1957. The first recording of the Suite for Piano to be released was made by Niels Viggo Bentzon some time before 1950."
+  ],
+  "source": {
+    "title": "Suite for Piano (Schoenberg)",
+    "revision": 1357990373,
+    "date": "2026-06-05",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1357990373",
+    "history": "https://en.wikipedia.org/wiki/Suite_for_Piano_(Schoenberg)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Solo piano music / Piano concerto",
+      "performers": "Maurizio Pollini, piano; Berliner Philharmoniker in the concerto",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/schoenberg-solo-piano-musicpiano-concertopollini-3552",
+      "conductor": "Claudio Abbado in the piano concerto",
+      "catalogue": "",
+      "date": "Collection issued 2001",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Pollini’s clarity makes a central reference for Schoenberg’s piano writing. The Suite is unaccompanied; Abbado conducts only the concerto. Follow the phrase structure and dance character as carefully as the twelve-note organisation.",
+      "sound_note": "Choose the lossless stereo edition and distinguish the solo-piano sessions from the concerto. Audition the separation of registers and the decay after sharp attacks; in the concerto, preserve the piano’s body within the orchestral texture."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Solo piano music / Piano concerto",
+      "performers": "Maurizio Pollini, piano; Berliner Philharmoniker in the concerto",
+      "label": "Deutsche Grammophon",
+      "source": "https://www.deutschegrammophon.com/en/catalogue/products/schoenberg-solo-piano-musicpiano-concertopollini-3552",
+      "conductor": "Claudio Abbado in the piano concerto",
+      "catalogue": "",
+      "date": "Collection issued 2001",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Pollini’s clarity makes a central reference for Schoenberg’s piano writing. The Suite is unaccompanied; Abbado conducts only the concerto. Follow the phrase structure and dance character as carefully as the twelve-note organisation.",
+      "sound_note": "Choose the lossless stereo edition and distinguish the solo-piano sessions from the concerto. Audition the separation of registers and the decay after sharp attacks; in the concerto, preserve the piano’s body within the orchestral texture."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Claudio Abbado in the piano concerto. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 271
+}

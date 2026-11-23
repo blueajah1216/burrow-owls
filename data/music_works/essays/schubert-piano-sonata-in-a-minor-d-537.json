@@ -1,0 +1,67 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "The Piano Sonata in A minor, 537, of Franz Schubert is a sonata for solo piano, composed in March 1817."
+      ]
+    },
+    {
+      "heading": "I. Allegro ma non troppo",
+      "paragraphs": [
+        "The first movement is in sonata form. The exposition modulates to the submediant, F major, rather than to the usual mediant, C major. The recapitulation begins in the subdominant, D minor, and most of the recapitulation's second group is in A major before a short coda returns to the minor mode for the movement's ending."
+      ]
+    },
+    {
+      "heading": "II. Allegretto quasi andantino",
+      "paragraphs": [
+        "Schubert also composes brief transitions at the ends of each episode—that between the B section and the medial A section features a small amount of the B section's material in F major (the medial A section's key), while that between the C section and the final A section modulates from the C section's D minor up a tone to E minor, and then sits on its dominant for a few measures before the return to the movement's tonic key with the final A section. The movement ends with a short coda that is completely diatonic."
+      ]
+    },
+    {
+      "heading": "III. Allegro vivace",
+      "paragraphs": [
+        "The third movement is in sonata form without a development. The exposition begins with A minor and modulates to E major. The recapitulation begins in E minor and moves to A major, in which the movement ends.",
+        "The work takes approximately 25 minutes to perform. Daniel Coren has summarised the nature of the recapitulation in the last movement of this sonata. Harald Krebs has noted that Schubert reworked the opening of the second movement of the D. 537 sonata into the opening theme of the finale of the A major piano sonata, D. 959."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata in A minor, D 537 (Schubert)",
+    "revision": 1344811307,
+    "date": "2026-03-22",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1344811307",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_in_A_minor,_D_537_(Schubert)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Piano sonatas, impromptus & other piano works",
+      "performers": "András Schiff, piano",
+      "label": "Decca",
+      "source": "https://www.deccaclassics.com/de/katalog/produkte/schubert-piano-sonatas-impromptus-2809",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Decca collection reissued 2011",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s Decca survey offers a modern-piano reference for Schubert’s long melodic spans and sudden harmonic changes. Compare how a return to familiar material can feel altered by everything that has happened in between.",
+      "sound_note": "Use the Decca studio cycle named here, rather than assuming that Schiff’s later fortepiano recordings are the same performances. Audition singing treble against bass resonance, and allow the quietest passages enough playback level to retain their harmonic detail."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Piano sonatas, impromptus & other piano works",
+      "performers": "András Schiff, piano",
+      "label": "Decca",
+      "source": "https://www.deccaclassics.com/de/katalog/produkte/schubert-piano-sonatas-impromptus-2809",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Decca collection reissued 2011",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s Decca survey offers a modern-piano reference for Schubert’s long melodic spans and sudden harmonic changes. Compare how a return to familiar material can feel altered by everything that has happened in between.",
+      "sound_note": "Use the Decca studio cycle named here, rather than assuming that Schiff’s later fortepiano recordings are the same performances. Audition singing treble against bass resonance, and allow the quietest passages enough playback level to retain their harmonic detail."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 264
+}

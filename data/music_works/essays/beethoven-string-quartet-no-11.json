@@ -1,0 +1,97 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Ludwig van Beethoven's String Quartet No. 11 in F minor, Op. 95, from 1810, was his last before his late string quartets. It is commonly referred to as the \"Serioso,\" stemming from his title \"Quartett[o] Serioso\" at the beginning and the tempo designation for the third movement.",
+        "It is one of the shortest and most compact of all the Beethoven quartets, and shares a tonality (F) with the first and last quartets Beethoven published (Op. 18, no. 1, and Op. 135). In character and key, as well as in the presence of a final frenetic section in the parallel major, it is related to another composition of Beethoven's middle period — the overture to his incidental music for Goethe's drama Egmont, which he was composing in the same year he was working on this quartet.",
+        "The historical picture of this time period helps to put the piece in context. Napoleon had invaded Vienna in May 1809 (see Battle of Wagram) for the second time in four years, and this upset Beethoven greatly. All of his aristocratic friends had fled Vienna, but Beethoven stayed and dramatically complained about the loud bombings."
+      ]
+    },
+    {
+      "heading": "Exposition (bars 1–59)",
+      "paragraphs": [
+        "1st tonal area, F minor (bars 1–21): Neapolitan (Gflat chord) important (bar 6, 19); the Neapolitan appears in root position, not its normal first inversion, and the large-scale tritone motion of the bass voice (from Gflat in bar 6 to C in bar 10) again emphasises the strident nature of this movement. It ends on a half cadence on the downbeat of bar 21.",
+        "Transition (bar 21–23): The unison C on the downbeat of bar 21 (V of F minor) is reinterpreted immediately as the leading tone to the second tonal area, Dflat major. A very short transitional phrase solidifies the move to Dflat major.",
+        "2nd tonal area, Dflat major (bars 24–57): This is signified by a two-bar-long lyrical melody first stated in the viola, then passing through the cello and second violin, then cello again. A long V of Dflat (bars 32–37) is unexpectedly resolved to A major, which is simply a deceptive V–bVI cadence (flatVI of Dflat major would be Bdoubleflat, here enharmonically respelled as A). The A-major chord is also V of the Neapolitan (flatII in Dflat major would be Edoubleflat, enharmonically respelled as D). This V–I motion of the Neapolitan is explicitly stated by the quartet in unison in bar 39. Bars 40–43 return to the lyrical nature of the second theme and solidify Dflat major. A modified counterstatement of this entire gesture occurs, landing us on an even more explicit use of the Neapolitan, again enharmonically respelled as Dnatural, in bars 49–50.",
+        "Closing (bars 58–59): There is no repeat of this already very short exposition, which adds to the startling nature of this piece as a whole."
+      ]
+    },
+    {
+      "heading": "Development (bars 60–81)",
+      "paragraphs": [
+        "The expected dominant pedal occurs beginning in bar 77, but the C prolongation is an upper pedal in the first violin."
+      ]
+    },
+    {
+      "heading": "Recapitulation (bars 82–128)",
+      "paragraphs": [
+        "The three-bar transitional phrase reappears (bars 86–88) but is not recomposed as would be expected. We are again taken to Dflat major.",
+        "The 2nd theme begins in Dflat major again, but returns to the tonic major (F major) beginning in bar 93. The move to a D-major chord in measure 107 corresponds to the similar passage in bar 49, but here the D-major chord functions as a V/ii, which initiates a circle-of-fifths progression (D–G–C–F), arriving on F in bar 112."
+      ]
+    },
+    {
+      "heading": "Coda (bars 129–end)",
+      "paragraphs": [
+        "Begins in flatVI (Dflat major): Primary scalar motive of the beginning is developed. This coda is shorter than one might expect considering the already short development.",
+        "As Arnold Schoenberg notes in an essay reprinted in the collection Style and Idea, most of the themes and events of this movement – and the main theme of the second movement – contain some form of the motive Dflat–C–D–E found in the second bar, even if transposed and changed in some way."
+      ]
+    },
+    {
+      "heading": "IV. Larghetto espressivo; Allegretto agitato; Allegro",
+      "paragraphs": [
+        "This is in sonata rondo form. In a sonata-rondo, the piece follows the thematic outline of a rondo (ABACABA), and the tonal outline of a sonata (I V I or i III i, etc.). Beethoven uses Mozart's favourite rondo form for this movement (ABACBA). The absence of the A theme in between the C and second B is a surprise and adds interest by reducing the repetition of the A theme. Intro, F minor (bars 1–9) (Larghetto expressivo) A, F minor (bars 10–32) (Allegretto agitato): It might be prudent to note that the \"missing A\" from the typical rondo-sonata form could be analysed as being shifted from its \"rightful\" place after \"C\" to a more intriguing place in bar 23. B, C minor (bars 32–50) A', F minor (bars 51–64) C (bars 65–82) B' (bars 82–97): Here is where the sonata part of sonata-rondo comes in. This time it is in F minor instead of C minor. A', F minor (bars 98–132) Coda, F major (bars 133–175) (Allegro): The light and bouncy ending is in sharp contrast to the dark, stormy, introspective mood of the rest of the quartet."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "String Quartet No. 11 (Beethoven)",
+    "revision": 1361818796,
+    "date": "2026-06-30",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1361818796",
+    "history": "https://en.wikipedia.org/wiki/String_Quartet_No._11_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete string quartets",
+      "performers": "Takács Quartet",
+      "label": "Decca",
+      "source": "https://www.deccaclassics.com/en/catalogue/products/beethoven-string-quartets-takacs-quartet-612",
+      "conductor": "",
+      "catalogue": "",
+      "date": "",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "An expressive modern-instrument reference across Beethoven’s early, middle and late quartet writing. Listen to the changing role of the first violin: leadership repeatedly gives way to argument, accompaniment and a more equal conversation.",
+      "sound_note": ""
+    },
+    {
+      "title": "Beethoven Around the World — complete audio cycle",
+      "performers": "Quatuor Ébène",
+      "label": "Erato",
+      "source": "https://www.warnerclassics.com/release/quatuor-ebene-beethoven",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Audio performances recorded 2019–20",
+      "format": "Complete audio cycle: CD / lossless; venues vary",
+      "interpretation_note": "A twenty-first-century account recorded in performances across several cities. Compare the ensemble’s immediate response to changes of character with the more settled studio approach of an older complete cycle.",
+      "sound_note": "Choose the 2019–20 audio cycle, rather than the separate 2020 Paris video cycle discussed on the label page. Because the audio performances come from several halls, this is also an invitation to hear how venue and microphone perspective change the apparent size of a quartet."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Beethoven Around the World — complete audio cycle",
+      "performers": "Quatuor Ébène",
+      "label": "Erato",
+      "source": "https://www.warnerclassics.com/release/quatuor-ebene-beethoven",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Audio performances recorded 2019–20",
+      "format": "Complete audio cycle: CD / lossless; venues vary",
+      "interpretation_note": "A twenty-first-century account recorded in performances across several cities. Compare the ensemble’s immediate response to changes of character with the more settled studio approach of an older complete cycle.",
+      "sound_note": "Choose the 2019–20 audio cycle, rather than the separate 2020 Paris video cycle discussed on the label page. Because the audio performances come from several halls, this is also an invitation to hear how venue and microphone perspective change the apparent size of a quartet."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Takács Quartet; Quatuor Ébène. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 831
+}

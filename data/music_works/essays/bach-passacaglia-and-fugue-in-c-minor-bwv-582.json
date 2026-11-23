@@ -1,0 +1,82 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Passacaglia and Fugue in C minor (BWV 582) is an organ piece by Johann Sebastian Bach. Presumably composed early in Bach's career, it is one of his most important and well-known works, and an important influence on 19th- and 20th-century passacaglias: Robert Schumann described the variations of the passacaglia as \"intertwined so ingeniously that one can never cease to be amazed.\""
+      ]
+    },
+    {
+      "heading": "History",
+      "paragraphs": [
+        "The autograph manuscript of BWV 582 is currently considered lost; the work, as is typical for pieces by Bach and his contemporaries, is known only through a number of copies. There is some evidence that the original was notated in organ tablature. It is not known precisely when Bach composed the work, but the available sources point to the period between 1706 and 1713. It is possible that BWV 582 was composed in Arnstadt soon after Bach's return from Lübeck (where he may have studied Buxtehude's ostinato works).",
+        "However, some scholars dispute Raison's influence. Bach's work shares some features with north German ostinato works, most notably Buxtehude's two chaconnes (BuxWV 159 and 160) and a passacaglia (BuxWV 161), and there is clear influence of Pachelbel's chaconnes in several variations and the overall structure."
+      ]
+    },
+    {
+      "heading": "Passacaglia",
+      "paragraphs": [
+        "The passacaglia is in time34 time, which is typical of the form. Bach's ostinato comprises eight bars, which is unusual but not unheard of: an ostinato of the same length is used, for example, in Johann Krieger's organ passacaglia. The opening of the piece, which consists of the ostinato stated in the pedal with no accompaniment from the manuals, is slightly more unusual, although this idea also occurs elsewhere, and may even have been used by Buxtehude.",
+        "There are 20 variations in BWV 582/1. The first begins with a typical C minor affekt, \"a painful longing\" according to Spitta, similar to the beginning of Buxtehude's Chaconne in C minor, BuxWV 159. Numerous attempts have been made to figure out an overarching symmetrical structure of the work, but scholars have yet to agree on a single interpretation. Particularly important attempts were made by Christoph Wolff and Siegfried Vogelsänger. Some scholars have speculated that there is a symbolic component to the structure of the work: for instance, Martin Radulescu argues that BWV 582/1 is \"in the form of a cross\".",
+        "There is agreement among most scholars that the Passacaglia builds up until its climax in variation twelve. This is followed by three quiet variations, forming a short intermezzo, and then the remaining five variations end the work.",
+        "Alain also points out that the numbers (21 repetitions of the Passacaglia ground and 12 statements of the fugue subjects) are inversions."
+      ]
+    },
+    {
+      "heading": "Fugue",
+      "paragraphs": [
+        "The passacaglia is followed, without break, by a double fugue. The first half of the passacaglia ostinato is used as the first subject; a transformed version of the second half is used as the second subject. Both are heard simultaneously in the beginning of the fugue. A countersubject enters immediately afterwards and is then used throughout the piece. When the three subjects appear simultaneously, they never do so in the same combination of voices twice; this therefore is a permutation fugue, possibly inspired by Johann Adam Reincken's works.",
+        "As the fugue progresses, Bach ventures into major keys (Eflat – relative to C minor – and Bflat) and the time between the statements increases from 1–3 bars to 7–13."
+      ]
+    },
+    {
+      "heading": "Transcriptions",
+      "paragraphs": [
+        "Guillermo Cides released his re-arrangement of Passacaglia for Chapman Stick and loop pedal on his album 'Primitivo' in 1998 and has performed this piece on stage on several occasions.",
+        "In Stokowski's orchestral transcription the whole of the coda is slow and fortissimo without the possibility of a final massive rallentando. He made six commercial recordings of it between 1928 and 1972."
+      ]
+    }
+  ],
+  "reception": [
+    "The first half of the passacaglia's ostinato, which also serves as the fugue's main subject, was most probably taken from a short work by the French composer André Raison, Christe: Trio en passacaille from Messe du deuxieme ton of the Premier livre d'orgue. It is possible that the second half of the ostinato was also taken from Raison, the bass line of Christe: Trio en chaconne of Messe du sixieme ton of the same publication is very similar. See Example 1 for Bach's and Raison's themes.",
+    "The passacaglia has been transcribed for orchestra by Leopold Stokowski, Ottorino Respighi, René Leibowitz, Eugene Ormandy, Sir Andrew Davis and Tomasz Golka and for piano by numerous composer/pianists including Eugen d'Albert, Georgy Catoire, Max Reger (in a version for 2 pianos), Fazıl Say, Krystian Zimerman, Émile Naoumoff and Awadagin Pratt. It has also been arranged for a brass quintet by Neil Balm and performed by The Canadian Brass. A transcription for viol consort was recorded by the UK group Fretwork in 2005. In 2006, the passacaglia was transcribed for handbells by Kevin McChesney and recorded by Cast of Bronze from Dallas, Texas. The passacaglia was also transcribed by Donald Hunsberger for the Eastman Wind Ensemble (symphonic wind ensemble) and for the Eastman Trombone Choir (trombone octet). In 2009, the work was transcribed for string quartet by Nicholas Kitchen for performance by the Borromeo String Quartet.",
+    "In 1993, the Passacaglia only (arranged by Bert Lams) was recorded by Robert Fripp's group The Robert Fripp String Quintet in the studio album The Bridge Between."
+  ],
+  "source": {
+    "title": "Passacaglia and Fugue in C minor, BWV 582",
+    "revision": 1384702713,
+    "date": "2026-11-09",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384702713",
+    "history": "https://en.wikipedia.org/wiki/Passacaglia_and_Fugue_in_C_minor,_BWV_582?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Organ works, volume 3",
+      "performers": "Masaaki Suzuki, 1714 Gottfried Silbermann organ, Freiberg Cathedral",
+      "label": "BIS",
+      "source": "https://bach-cantatas.com/~bachcant/Pic-NonVocal-BIG/Suzuki-M-R04c%5BBIS-SACD-booklet%5D.pdf",
+      "conductor": "",
+      "catalogue": "Bach organ works, volume 3",
+      "date": "Issued 2019",
+      "format": "Hybrid SACD: stereo and surround",
+      "interpretation_note": "Suzuki makes the recurring bass the foundation of a continuously changing structure. Follow registration, articulation and the handover into the fugue, rather than hearing the work only as an accumulating crescendo.",
+      "sound_note": "Hans Kipfer’s stereo and surround recording is an excellent historical-organ audition. Listen for pitch in the pedal line, the relationship between stops and the cathedral’s decay; more low-frequency energy should not erase contrapuntal detail."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Organ works, volume 3",
+      "performers": "Masaaki Suzuki, 1714 Gottfried Silbermann organ, Freiberg Cathedral",
+      "label": "BIS",
+      "source": "https://bach-cantatas.com/~bachcant/Pic-NonVocal-BIG/Suzuki-M-R04c%5BBIS-SACD-booklet%5D.pdf",
+      "conductor": "",
+      "catalogue": "Bach organ works, volume 3",
+      "date": "Issued 2019",
+      "format": "Hybrid SACD: stereo and surround",
+      "interpretation_note": "Suzuki makes the recurring bass the foundation of a continuously changing structure. Follow registration, articulation and the handover into the fugue, rather than hearing the work only as an accumulating crescendo.",
+      "sound_note": "Hans Kipfer’s stereo and surround recording is an excellent historical-organ audition. Listen for pitch in the pedal line, the relationship between stops and the cathedral’s decay; more low-frequency energy should not erase contrapuntal detail."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Masaaki Suzuki, 1714 Gottfried Silbermann organ, Freiberg Cathedral. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 868
+}

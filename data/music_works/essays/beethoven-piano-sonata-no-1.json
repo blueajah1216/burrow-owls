@@ -1,0 +1,78 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Ludwig van Beethoven's Piano Sonata No. 1 in F minor, Op. 2 No. 1, was written in 1795 and dedicated to Joseph Haydn. It was published simultaneously with his second and third piano sonatas in 1796."
+      ]
+    },
+    {
+      "heading": "I. Allegro",
+      "paragraphs": [
+        "The first movement, in cut time, is in the tonic key of F minor and in conventional sonata form, as was typical at Beethoven's time. A tense, agitated feel is ubiquitous throughout the movement.",
+        "The piece opens with an ascending arpeggiated figure (a so-called Mannheim Rocket, like that opening the fourth movement of Mozart's Symphony No. 40), culminating in a sixteenth-note triplet turn. This theme was used by Arnold Schoenberg for his initial example of sentence form. This subject is reiterated and increasingly shortened until reaching a climatic half cadence in measure 8. After a short intriguing fermata, the ascending-arpeggio motif is now introduced on the dominant minor key (C minor), played by the left hand. This is seamlessly continued by imitative sequences (mm. 9–14), effectively working as a transition preparing the secondary key (see sonata form).",
+        "A new melodic subject based on a descending arpeggio is presented over a ceaseless dominant pedal in broken octaves (mm. 20–25). This subject clearly references the opening subject of the sonata, both being quarter-note arpeggios, whilst contrasting with it by inverting its contour (descending vs. ascending), articulation (legato vs. staccato) and harmony (outlining a dominant ninth chord as opposed to the tonic chord in the opening subject). This dual quality of unity and contrast achieved by using the same musical material in opposite ways (to articulate the tonic and secondary keys respectively), proved to be an effective device for Beethoven, which he would use again for his other much more famous piano sonata in F minor, Op. 57.",
+        "The second subject stays in Ab major throughout, as would be expected of conventional sonata form, although it also hints its parallel minor key (Ab minor). After sequencing iterations (mm. 26–31) of the 3-note motif that followed the descending arpeggio, the music seems to take off on a loud closing theme outlining a cadential progression (III6, IV6, V64, V7). which is played twice (mm. 33–40) and solidly resolves to an Ab major chord. A little codetta (or cadence theme, mm. 41–48) echoing the second half of the opening subject (m. 2), again with shadings of Ab minor, and eventually resolving in an emphatically perfect cadence (the first one so far). The exposition is repeated.",
+        "The development opens with the initial theme (mm. 49–54) in the secondary key, Ab minor, but is mostly dedicated to the second subject and its eighth-note accompaniment (mm. 55–73), first in its original form, then exchanging roles between the hands. This goes through the relatively close keys of Bflat minor, C minor, Bflat minor and back to Aflat major, where it creates a sequence on the last two notes of the theme (mm. 73–80), going through a descending-fifths progression leading to a terse dominant pedal on C (mm. 81–92), preparing the return of the tonic key. A very quiet passage of mysterious-sounding suspensions follows (mm. 93–100), over which the exposition's transition material is reprised, serving as a retransition back to the opening material.",
+        "The recapitulation (mm. 101–145) starts loudly instead of quietly (a common device in Beethoven's early piano sonatas), and with many of the left-hand chords now happening on strong beats, unlike the syncopated exposition. Most events from the exposition are reprised in the same order, with slight changes of dynamics and voicings. Most significantly, all the material previously stated on the secondary key is now restated in the tonic, so that this time the final perfect cadence is heard on the tonic-key, giving a satisfying resolution to the key dichotomy in the exposition. To this end, the original transition to the secondary key is rewritten passing through the subdominant key and leading back to the tonic, which is a conventional procedure in classical sonata recapitulations.",
+        "At the end of the recapitulation, instead of giving the perfect cadence in the exact parallel location to that of the exposition, Beethoven delays the resolution for an extra 6 measures, during which two 'fake' attempts at a final resolution (in the subdominant and relative major keys, respectively) heighten anticipation for the 'true' cadence. The movement finishes on a fortissimo perfect cadence on F minor."
+      ]
+    },
+    {
+      "heading": "II. Adagio",
+      "paragraphs": [
+        "The second movement is in ternary form (or sonata form without development). It opens with a highly ornamented lyrical theme in time34 time in F major (mm. 1–16). This is followed by a more agitated, 5-measure transitional passage in D minor (mm. 17–22) accompanied by quiet parallel thirds, followed by the second theme, a passage full of thirty-second notes in C major (mm. 23–31). This leads straight from the exposition to the recapitulation and to a more embellished form of the F major theme (mm. 32–47), which is followed by an F major variation of the second theme (mm. 48–55), which reaffirms F major as the key of the movement. Finally, there is a short coda (mm. 56–61)."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Piano Sonata No. 1 (Beethoven)",
+    "revision": 1338669181,
+    "date": "2026-02-16",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1338669181",
+    "history": "https://en.wikipedia.org/wiki/Piano_Sonata_No._1_(Beethoven)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The complete piano sonatas — Tonhalle cycle",
+      "performers": "András Schiff, piano",
+      "label": "ECM New Series",
+      "source": "https://ecmrecords.com/product/ludwig-van-beethoven-the-piano-sonatas-volume-i-andras-schiff/",
+      "conductor": "",
+      "catalogue": "",
+      "date": "Recorded live in Zürich, 2004–06",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Schiff’s live Zürich cycle treats the sonatas as an evolving musical language. Follow the conversation between the hands and the relation of a movement’s opening gesture to what follows. The complete cycle is distributed across eight volumes.",
+      "sound_note": ""
+    },
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The complete piano sonatas — fortepiano",
+      "performers": "Ronald Brautigam, fortepiano",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/label/bis/beethoven-the-complete-piano-sonatas.html",
+      "conductor": "",
+      "catalogue": "BIS-2000 SACD",
+      "date": "",
+      "format": "Hybrid SACD; studio-quality download",
+      "interpretation_note": "A change of instrument is a change of perspective. Brautigam’s fortepiano cycle invites comparison with a modern grand, especially in the decay of a chord, the bass register and the balance of melody and accompaniment.",
+      "sound_note": "Audition the attack and decay of the fortepiano rather than expecting modern concert-grand weight. The hybrid-SACD edition is particularly useful for examining how instrument colour and room response interact. The source identifies a complete cycle, not a collection of selected sonatas."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include András Schiff, piano; Ronald Brautigam, fortepiano. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 835
+}

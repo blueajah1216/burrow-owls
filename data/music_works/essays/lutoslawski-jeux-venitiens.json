@@ -1,0 +1,56 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Jeux vénitiens (French for Venetian Games) is a 1961 composition by Polish composer Witold Lutosławski, under commission from the Krakow Philharmonic. It premiered April 24, 1961 in Venice. Another performance occurred at Warsaw Autumn in 1961."
+      ]
+    },
+    {
+      "heading": "Music",
+      "paragraphs": [
+        "Inspired by John Cage, Jeux vénitiens is notable for its use of limited aleatory techniques. In the piece, Lutosławski determined the overall form and harmonic boundaries, yet he left the realization of the exact contrapuntal and harmonic details up to chance in performance. The indeterminate character produces aleatoric counterpoint, which is a type of sound mass.",
+        "The score of the first movement contains eight boxed musical events labeled A-B-C-D-E-F-G-H. Sections A, C, E, and G function as a refrain. Four percussion instruments signal the beginning of these sections, which are composed of lively un-metered lines played by woodwinds. Each subsequent refrain adds instrumentation. Thus, section C utilizes woodwinds and 3 timpani; section E utilizes woodwinds, 3 timpani, and 3 brass instruments; and section G utilizes woodwinds, 3 timpani, 3 brass instruments, and piano. Except for section E, each subsequent refrain adds duration in multiples of 6 seconds. Thus, the durations for each section are: A-12″, C-18″, E-6″, and G-24″.",
+        "Sections B, D, F, and H function as contrasting interludes. Similar to the refrains, percussion instruments signal the beginning of these sections, which are composed of static soft string clusters."
+      ]
+    }
+  ],
+  "reception": [],
+  "source": {
+    "title": "Jeux vénitiens",
+    "revision": 1357135084,
+    "date": "2026-05-31",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1357135084",
+    "history": "https://en.wikipedia.org/wiki/Jeux_v%C3%A9nitiens?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Vocal & orchestral works — complete Gardner series",
+      "performers": "BBC Symphony Orchestra; additional soloists in the collection",
+      "label": "Chandos",
+      "source": "https://www.chandos.net/products/catalogue/CHSA%205223",
+      "conductor": "Edward Gardner",
+      "catalogue": "CHSA 5223",
+      "date": "",
+      "format": "Hybrid SACD collection / lossless",
+      "interpretation_note": "Gardner’s sustained survey makes a valuable route from the folk-derived Concerto for Orchestra to the controlled freedoms of the later scores. Listen for the precise point at which apparently independent instrumental activity coalesces into a shared gesture.",
+      "sound_note": "The label supplies surround-sound editions of the series. Audition the separation of instrumental groups and the difference between quiet suspended detail and hard orchestral attacks. Accurate placement is especially useful in music whose texture changes without a conventional tune to follow."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Vocal & orchestral works — complete Gardner series",
+      "performers": "BBC Symphony Orchestra; additional soloists in the collection",
+      "label": "Chandos",
+      "source": "https://www.chandos.net/products/catalogue/CHSA%205223",
+      "conductor": "Edward Gardner",
+      "catalogue": "CHSA 5223",
+      "date": "",
+      "format": "Hybrid SACD collection / lossless",
+      "interpretation_note": "Gardner’s sustained survey makes a valuable route from the folk-derived Concerto for Orchestra to the controlled freedoms of the later scores. Listen for the precise point at which apparently independent instrumental activity coalesces into a shared gesture.",
+      "sound_note": "The label supplies surround-sound editions of the series. Audition the separation of instrumental groups and the difference between quiet suspended detail and hard orchestral attacks. Accurate placement is especially useful in music whose texture changes without a conventional tune to follow."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Edward Gardner. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 225
+}

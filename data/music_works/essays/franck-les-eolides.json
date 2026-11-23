@@ -1,0 +1,65 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Les Éolides, (Op. 26), FWV 43, CFF 127, is a symphonic poem by French composer César Franck written in 1876 and premiered the next year. Its approximate duration is 11 minutes."
+      ]
+    },
+    {
+      "heading": "Background",
+      "paragraphs": [
+        "A revival of the piece in February 1882 under Charles Lamoureux's baton might have impelled Franck to compose his next symphonic poem, Le Chasseur maudit, and the orchestral colours of Les Éolides made their way into his last instalment in that genre, Psyché (1888)."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "Les Éolides is a symphonic poem with a complex structure slightly resembling the sonata form. There are three main themes, two of which are in A major (that is the first subject), while the last is stated in F minor (second subject). A long development section begins with a new statement of the second theme, but it soon gives place for proper thematic development, ending with a slower tempo section based mainly on the third theme (E major). In the recapitulation the A major themes return, and a slower tempo section is heard again, this time in the home key (thus it can be said to be a proper sonata form). After this comes a short coda.",
+        "The first theme (Allegretto vivo) gives thematic material for the whole piece. It is a lilting ascending melody played by the strings and then accompanied by the woodwinds. However, one soon realises that it is a motto and serves as just an introduction to the main (second) theme, which is much more joyful and vigorous. This theme consists of three sections: the most important is the first one (ascending; bars 79–90), while the second (descending; 103–110) is just an answer for it and a transition to the third, that is built around the tonic (111–118). Their statement is followed by a characteristic 'windy' motive in the woodwinds, which is used much in later portions of the work, mostly to accompany other melodies, but sometimes independently. The music reaches its summit, and now comes the motto theme again, triumphant, with elegant harp arpeggios supporting its breathings. The woodwinds motive emerges to the foreground, and at last the key changes to Franck's favourite F minor. Upon this the clarinet introduces the sorrowful third theme (171–180).",
+        "The same motive accompanies the development section. It begins with the main theme in A major, whose second section is omitted, and the first one is reworked again and again. After a climax the motto theme enters in C major, played by horns and violins. It is rounded by the cornets with the third section of the main theme. The tempo becomes slower (Un poco più lento) to let the violins sing the third theme, now in E major. However, it is constantly disturbed by the scattered elements of the main theme in other voices.",
+        "The music modulates to A major, and the main theme rallies its forces (Tempo I) to begin the recapitulation. All the three sections of this theme are heard. The remnants of the woodwinds motive lead to the motto theme, played at first in E and then in A major. It goes directly into another slow tempo section (Un poco più lento), where the third theme is given in the home key. In the coda (Tempo del inizio) the motto and the main theme are heard simultaneously. The woodwinds motive marks a transition to the third theme concluding the piece."
+      ]
+    }
+  ],
+  "reception": [
+    "The initial inspiration for the piece came from a poem by Leconte de Lisle about the Aeolids, daughters of the keeper of the winds Aeolus. The work, begun early in 1875, didn't go well until Franck came for summer vacation in Languedoc. He finished the piece in September 1875 and revised it in 1876. The instrumentation was completed on 7 June, but a performance was a difficult task, as at that time the Société Nationale de Musique rarely organised orchestral concerts. The piece was premiered on 13 May 1877 on the 70th concert of the Société in the Salle Érard (Paris). Although he had mauled Franck's oratorio Rédemption some years earlier, Édouard Colonne was appointed to conduct. Les Éolides were well received by the public."
+  ],
+  "source": {
+    "title": "Les Éolides",
+    "revision": 1352476521,
+    "date": "2026-05-04",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1352476521",
+    "history": "https://en.wikipedia.org/wiki/Les_%C3%89olides?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "Franck: orchestral works",
+      "performers": "BBC Philharmonic; Louis Lortie, piano in the Variations",
+      "label": "Chandos",
+      "source": "https://www.chandos.net/products/catalogue/CHAN%209875",
+      "conductor": "Yan Pascal Tortelier",
+      "catalogue": "CHAN 9875",
+      "date": "Recorded January 2000",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Tortelier’s programme places the concerto-like Variations beside Franck’s orchestral writing. Follow the continuity of the musical argument through changes of tempo and the solo piano’s changing relationship with the ensemble.",
+      "sound_note": "The January 2000 Manchester recordings offer a modern lossless stereo comparison with older French accounts. Audition the piano’s tonal body and the presence of inner orchestral lines under the warm string sound."
+    }
+  ],
+  "sound": [
+    {
+      "title": "Franck: orchestral works",
+      "performers": "BBC Philharmonic; Louis Lortie, piano in the Variations",
+      "label": "Chandos",
+      "source": "https://www.chandos.net/products/catalogue/CHAN%209875",
+      "conductor": "Yan Pascal Tortelier",
+      "catalogue": "CHAN 9875",
+      "date": "Recorded January 2000",
+      "format": "CD / lossless stereo",
+      "interpretation_note": "Tortelier’s programme places the concerto-like Variations beside Franck’s orchestral writing. Follow the continuity of the musical argument through changes of tempo and the solo piano’s changing relationship with the ensemble.",
+      "sound_note": "The January 2000 Manchester recordings offer a modern lossless stereo comparison with older French accounts. Audition the piano’s tonal body and the presence of inner orchestral lines under the warm string sound."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Yan Pascal Tortelier. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 684
+}

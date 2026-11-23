@@ -1,0 +1,58 @@
+{
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Sergei Prokofiev wrote his Symphony No. 2 in D minor, Op. 40, in Paris in 1924-25, during what he called \"nine months of frenzied toil\". He characterized this symphony as a work of \"iron and steel\"."
+      ]
+    },
+    {
+      "heading": "Structure",
+      "paragraphs": [
+        "Prokofiev modeled the symphony's structure on Ludwig van Beethoven's last piano sonata (Op. 111): a tempestuous minor-key first movement followed by a set of variations. The first movement, in traditional sonata form, is rhythmically unrelenting, harmonically dissonant, and texturally thick. The second movement, twice as long as the first, comprises a set of variations on a plaintive, diatonic theme played on the oboe, which provides strong contrast to the defiant coda of the first movement. The subsequent variations contrast moments of beautiful meditation with cheeky playfulness, yet the tension of the first movement is never far away and contributes an ongoing sense of unease. The last variation integrates the theme with the violence of the first movement, reaching an inevitable climax. The symphony ends with a touching restatement of the initial oboe theme, eventually dispelled by an eerie chord on the strings."
+      ]
+    }
+  ],
+  "reception": [
+    "The piece was premiered in Paris on June 6, 1925, conducted by its dedicatee Serge Koussevitzky, and was not well received. After the premiere, Prokofiev commented that neither he nor the audience understood the piece.",
+    "Prokofiev later said that this symphony led him to have doubts about his ability as a composer for the first time in his life.",
+    "Prokofiev intended to reconstruct the piece in three movements, going so far as to assign the project the opus number 136, but the composer died before he could undertake the revisions. The symphony, little-known and rarely performed, remains among the least-played of Prokofiev's works. Despite the negative criticism, the contemporary composer Christopher Rouse called it \"the best of all of them\" in regards to Prokofiev's work, and composed his own Symphony No. 3 in homage to the piece."
+  ],
+  "source": {
+    "title": "Symphony No. 2 (Prokofiev)",
+    "revision": 1359740433,
+    "date": "2026-06-16",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1359740433",
+    "history": "https://en.wikipedia.org/wiki/Symphony_No._2_(Prokofiev)?action=history"
+  },
+  "interpretations": [
+    {
+      "title": "The symphonies",
+      "performers": "Bergen Philharmonic Orchestra",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/conductors/litton-andrew/prokofiev-the-symphonies.html",
+      "conductor": "Andrew Litton",
+      "catalogue": "BIS-2594",
+      "date": "",
+      "format": "CD / studio-quality lossless; 96 kHz edition available",
+      "interpretation_note": "Litton’s survey makes a useful modern reference for Prokofiev’s mixture of lyricism, irony and hard orchestral edges. Hear how a melody’s apparent simplicity changes when the harmony or accompanying rhythm turns against it.",
+      "sound_note": "A named modern cycle available in studio-quality stereo. Audition the orchestral bass, the location of percussion and the texture of massed strings. Sharp attacks should retain a recognisable instrumental character rather than becoming an undifferentiated glare."
+    }
+  ],
+  "sound": [
+    {
+      "title": "The symphonies",
+      "performers": "Bergen Philharmonic Orchestra",
+      "label": "BIS",
+      "source": "https://bis.eclassical.com/conductors/litton-andrew/prokofiev-the-symphonies.html",
+      "conductor": "Andrew Litton",
+      "catalogue": "BIS-2594",
+      "date": "",
+      "format": "CD / studio-quality lossless; 96 kHz edition available",
+      "interpretation_note": "Litton’s survey makes a useful modern reference for Prokofiev’s mixture of lyricism, irony and hard orchestral edges. Hear how a melody’s apparent simplicity changes when the harmony or accompanying rhythm turns against it.",
+      "sound_note": "A named modern cycle available in studio-quality stereo. Audition the orchestral bass, the location of percussion and the texture of massed strings. Sharp attacks should retain a recognisable instrumental character rather than becoming an undifferentiated glare."
+    }
+  ],
+  "interpreter_note": "Recorded perspectives in this guide include Andrew Litton. The release notes below identify the relevant ensemble, edition and interpretive approach.",
+  "word_count": 315
+}
