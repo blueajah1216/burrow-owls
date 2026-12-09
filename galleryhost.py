@@ -1,7 +1,7 @@
 """Serve the gallery at the root of its own domain (thegreatgallery.art).
 
 On that host, /p/x is handled as /fineart/p/x, links drop the /fineart prefix, and any old /fineart/... URL
-redirects to the clean one. Music history, concert listings, and photography keep
+redirects to the clean one. Music history, concert listings, films, and photography keep
 their public paths. /music is the landing page for concerts, history, and practice.
 """
 import os
@@ -44,7 +44,7 @@ class GalleryHostMiddleware:
             return [b""]
 
         # Old calendar bookmarks and cached links should land on the Gallery.
-        if host in LEGACY_HOSTS and (path == "/music" or path.startswith("/music/")):
+        if host in LEGACY_HOSTS and (path == "/music" or path.startswith("/music/") or path.rstrip("/") == "/films"):
             destination = "/music/concerts" if path.rstrip("/") == "/music" else path
             return redirect(f"https://{CANONICAL}{destination}" + (f"?{qs}" if qs else ""))
         if host not in HOSTS:
@@ -58,7 +58,7 @@ class GalleryHostMiddleware:
                 clean = path[len("/fineart"):] or "/"
                 return redirect(clean + (f"?{qs}" if qs else ""))
             return self.wsgi(environ, start_response)
-        if path == "/robots.txt" or path.startswith("/static/") or path == "/photography" or path.startswith("/photography/"):
+        if path == "/robots.txt" or path.startswith("/static/") or path == "/photography" or path.startswith("/photography/") or path.rstrip("/") == "/films":
             return self.wsgi(environ, start_response)
         if path == "/music" or path.startswith("/music/"):
             choir_path = (path.rstrip("/") == "/music/practice" or
@@ -101,7 +101,7 @@ def init_gallery_host(app):
             "fa_base": "" if is_gallery_host() else "/fineart",
             "gallery_analytics_id": app.config["UMAMI_WEBSITE_ID"] if (
                 is_gallery_host() and request.endpoint and
-                request.blueprint in ("fineart", "photo", "choir", "music")
+                request.blueprint in ("fineart", "photo", "choir", "music", "films")
             ) else None,
         }
 

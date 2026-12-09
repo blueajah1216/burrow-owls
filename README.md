@@ -4,6 +4,32 @@ This repository serves `https://thegreatgallery.art`. The Burrow Owls website is
 being retired; all new work belongs on the gallery domain. See [PROJECT_MEMORY.md](PROJECT_MEMORY.md)
 for the user's standing direction and public music paths.
 
+## Films — Richard's Classic Cinema Guide
+
+`https://thegreatgallery.art/films` presents all 165 films from Richard's
+1955–1985 guide, preserving its notes, approximate runtimes, three era chapters,
+and 33 original gold-marked recommendations. Search matches titles, genres,
+years and notes; era, genre and recommendation/watched filters combine. Year
+and film anchors support direct links. The watched checklist is stored only in
+this browser (`gg-cinema-watched-v1`), separately from Gallery account saves.
+The full chronological guide and year links also work without JavaScript.
+
+- `films.py`, `templates/films/`, `static/films/`: route and responsive dark page.
+- `data/films/films.json`: film content plus individual film/poster source URLs.
+- `static/films/posters/`: small cached images, each linked to its source credit;
+  poster copyrights remain with their respective rights holders.
+- `films_build/import_guide.py /path/to/guide.pdf`: optional PDF rebuild, requiring
+  PyMuPDF at build time only; preserves existing poster metadata.
+- `films_build/fetch_posters.py --download`: optional Wikipedia/Wikimedia poster
+  refresh with paced requests, on-disk caching, and a hard stop on 403/429.
+- `node films_build/verify_browser.cjs`: checks the real Gallery Host middleware,
+  poster decoding, filters, checklist persistence, anchors, no-JS browsing and
+  responsive layouts. Use a disposable local Flask server on port 5059 with
+  `MUSIC_AUTOREFRESH=0 DATABASE_URL=sqlite:///:memory:` and a local `SECRET_KEY`.
+
+No new runtime dependencies, API keys or database tables are needed. The page
+is linked from the painting, photography and practice menus and music header.
+
 ## Music — three equal sections
 
 `thegreatgallery.art/music` is a landing page with three matching links:

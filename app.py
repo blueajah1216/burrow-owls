@@ -255,6 +255,9 @@ photography.init_photography(app)
 import choir
 choir.init_choir(app)
 
+import films
+films.init_films(app)
+
 import galleryhost
 
 galleryhost.init_gallery_host(app)
