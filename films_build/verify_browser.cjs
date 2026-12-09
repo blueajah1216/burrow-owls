@@ -45,6 +45,18 @@ async function collectionScreenshot(page, filename) {
     assert.equal(await page.locator('.year-section').count(),31);
     assert.equal(await page.locator('.film-meta .pick-mark').count(),33);
     assert.equal(await page.locator('.film-card .poster-link img').count(),165);
+    assert.equal(await page.locator('.film-origin').count(),165);
+    for (const [id,countries,languages] of [
+      ['pather-panchali-1955','India','Bengali'],
+      ['waterloo-1970','Italy, Soviet Union','English'],
+      ['autumn-sonata-1978','West Germany','Swedish'],
+      ['tora-tora-tora-1970','United States, Japan','English, Japanese'],
+    ]) {
+      const details = page.locator(`[id="${id}"] .film-origin dd`);
+      assert.equal(await details.nth(0).textContent(),countries);
+      assert.equal(await details.nth(1).textContent(),languages);
+    }
+    assert(films.every(f=>f.countries?.length && f.primary_languages?.length && f.origin_source?.startsWith('https://en.wikipedia.org/w/index.php?oldid=')));
     // Verify every locally served poster decodes, including those below the fold.
     const images = await page.evaluate(async () => {
       const imgs = [...document.querySelectorAll('img')];
@@ -62,9 +74,18 @@ async function collectionScreenshot(page, filename) {
     assert(await page.getByRole('navigation',{name:'Main menu'}).getByRole('link',{name:'Films',exact:true}).isVisible());
     await page.keyboard.press('Escape');
     assert.equal(await page.locator('#menu-btn').getAttribute('aria-expanded'),'false');
-    await page.getByLabel('Search titles, genres or notes').fill('engineering');
+    await page.getByLabel('Search titles, genres, countries, languages or notes').fill('engineering');
     await page.waitForFunction(() => document.querySelector('#result-count').textContent !== '165 films in the collection');
     assert.equal(await page.locator(visible).count(),films.filter(f => `${f.title} ${f.note} ${f.genre}`.toLowerCase().includes('engineering')).length);
+    await page.getByRole('button',{name:'Clear filters',exact:true}).click();
+    await page.locator('#film-search').fill('Bengali');
+    await page.waitForFunction(() => document.querySelector('#result-count').textContent === '1 of 165 films');
+    assert.equal(await page.locator(visible).getAttribute('id'),'pather-panchali-1955');
+    await page.getByRole('button',{name:'Clear filters',exact:true}).click();
+    await page.locator('#film-search').fill('Soviet Union');
+    await page.waitForFunction(() => document.querySelector('#result-count').textContent === '4 of 165 films');
+    assert.deepEqual((await page.locator(visible).evaluateAll(nodes=>nodes.map(node=>node.id))).sort(),
+      ['andrei-rublev-1966','solaris-1972','stalker-1979','waterloo-1970']);
     await page.getByRole('button',{name:'Clear filters',exact:true}).click();
     await page.locator('[data-era-link="1966-1975"]').click();
     assert.equal(await page.locator(visible).count(),55);
@@ -107,12 +128,22 @@ async function collectionScreenshot(page, filename) {
       await collectionScreenshot(page, `collection-${size.width}.png`);
       await width(page);
     }
+    // Long co-production and multilingual labels must wrap on narrow phones.
+    await page.setViewportSize({width:320,height:900});
+    for (const id of ['superman-1978','shoah-1985']) {
+      await page.evaluate(id=>document.getElementById(id).scrollIntoView({block:'start',behavior:'instant'}),id);
+      await page.locator(`[id="${id}"] img`).evaluate(img=>img.decode());
+      await width(page);
+      assert(await page.locator(`[id="${id}"] .film-origin`).evaluate(el=>el.scrollWidth<=el.clientWidth));
+      await page.screenshot({path:artifacts+`/origin-${id}-mobile.png`});
+    }
     // This page remains a complete, navigable film guide without JavaScript.
     const nojs = await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});
     await routes(nojs);
     const fallback = await nojs.newPage();
     await fallback.goto(base+'/films');
     assert.equal(await fallback.locator(visible).count(),165);
+    assert.equal(await fallback.locator('.film-origin').count(),165);
     assert.equal(await fallback.locator('.watched-control:visible').count(),0);
     await width(fallback);
     await fallback.getByRole('link',{name:'1985',exact:true}).click();

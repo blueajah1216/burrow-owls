@@ -14,7 +14,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/East_of_Eden_%281955_film_poster%29.jpg/330px-East_of_Eden_%281955_film_poster%29.jpg",
     "poster_file": "East_of_Eden_(1955_film_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:East_of_Eden_(1955_film_poster).jpg",
-    "poster": "films/posters/east-of-eden-1955.jpg"
+    "poster": "films/posters/east-of-eden-1955.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389833493",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "mister-roberts-1955",
@@ -31,7 +39,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mister_Roberts_%281955_movie_poster%29.jpg/330px-Mister_Roberts_%281955_movie_poster%29.jpg",
     "poster_file": "Mister_Roberts_(1955_movie_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Mister_Roberts_(1955_movie_poster).jpg",
-    "poster": "films/posters/mister-roberts-1955.jpg"
+    "poster": "films/posters/mister-roberts-1955.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1385497390",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-night-of-the-hunter-1955",
@@ -48,7 +64,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/The_Night_of_the_Hunter_%281955_poster%29.jpg/330px-The_Night_of_the_Hunter_%281955_poster%29.jpg",
     "poster_file": "The_Night_of_the_Hunter_(1955_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Night_of_the_Hunter_(1955_poster).jpg",
-    "poster": "films/posters/the-night-of-the-hunter-1955.jpg"
+    "poster": "films/posters/the-night-of-the-hunter-1955.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389335454",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "pather-panchali-1955",
@@ -65,7 +89,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/7/77/Pather_panchali_poster_in_color_1.jpg",
     "poster_file": "Pather_panchali_poster_in_color_1.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Pather_panchali_poster_in_color_1.jpg",
-    "poster": "films/posters/pather-panchali-1955.jpg"
+    "poster": "films/posters/pather-panchali-1955.jpg",
+    "countries": [
+      "India"
+    ],
+    "primary_languages": [
+      "Bengali"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390050887",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-dam-busters-1955",
@@ -82,7 +114,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/3/39/Dam_Busters_1954.jpg",
     "poster_file": "Dam_Busters_1954.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Dam_Busters_1954.jpg",
-    "poster": "films/posters/the-dam-busters-1955.jpg"
+    "poster": "films/posters/the-dam-busters-1955.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387739999",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-ten-commandments-1956",
@@ -99,7 +139,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/The_Ten_Commandments_%281956_film_poster%29.jpg/330px-The_Ten_Commandments_%281956_film_poster%29.jpg",
     "poster_file": "The_Ten_Commandments_(1956_film_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Ten_Commandments_(1956_film_poster).jpg",
-    "poster": "films/posters/the-ten-commandments-1956.jpg"
+    "poster": "films/posters/the-ten-commandments-1956.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390066768",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "a-man-escaped-1956",
@@ -116,7 +164,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/c/c0/A-man-escaped.jpg",
     "poster_file": "A-man-escaped.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:A-man-escaped.jpg",
-    "poster": "films/posters/a-man-escaped-1956.jpg"
+    "poster": "films/posters/a-man-escaped-1956.jpg",
+    "countries": [
+      "France"
+    ],
+    "primary_languages": [
+      "French"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388933141",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "forbidden-planet-1956",
@@ -133,7 +189,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Forbiddenplanetposter.jpg/330px-Forbiddenplanetposter.jpg",
     "poster_file": "Forbiddenplanetposter.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Forbiddenplanetposter.jpg",
-    "poster": "films/posters/forbidden-planet-1956.jpg"
+    "poster": "films/posters/forbidden-planet-1956.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390344132",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-searchers-1956",
@@ -150,7 +214,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/SearchersPoster-BillGold.jpg/330px-SearchersPoster-BillGold.jpg",
     "poster_file": "SearchersPoster-BillGold.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:SearchersPoster-BillGold.jpg",
-    "poster": "films/posters/the-searchers-1956.jpg"
+    "poster": "films/posters/the-searchers-1956.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1383642493",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "lust-for-life-1956",
@@ -167,7 +239,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/8/84/Lust_for_Life_1956_poster.png",
     "poster_file": "Lust_for_Life_1956_poster.png",
     "poster_source": "https://en.wikipedia.org/wiki/File:Lust_for_Life_1956_poster.png",
-    "poster": "films/posters/lust-for-life-1956.png"
+    "poster": "films/posters/lust-for-life-1956.png",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389658371",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "12-angry-men-1957",
@@ -184,7 +264,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/12_Angry_Men_%281957_film_poster%29.jpg/330px-12_Angry_Men_%281957_film_poster%29.jpg",
     "poster_file": "12_Angry_Men_(1957_film_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:12_Angry_Men_(1957_film_poster).jpg",
-    "poster": "films/posters/12-angry-men-1957.jpg"
+    "poster": "films/posters/12-angry-men-1957.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390284393",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-bridge-on-the-river-kwai-1957",
@@ -201,7 +289,16 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/The_Bridge_on_the_River_Kwai_%281958_US_poster_-_Style_A%29.jpg/330px-The_Bridge_on_the_River_Kwai_%281958_US_poster_-_Style_A%29.jpg",
     "poster_file": "The_Bridge_on_the_River_Kwai_(1958_US_poster_-_Style_A).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Bridge_on_the_River_Kwai_(1958_US_poster_-_Style_A).jpg",
-    "poster": "films/posters/the-bridge-on-the-river-kwai-1957.jpg"
+    "poster": "films/posters/the-bridge-on-the-river-kwai-1957.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390212581",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-seventh-seal-1957",
@@ -218,7 +315,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/6/69/Seventhsealposter.jpg",
     "poster_file": "Seventhsealposter.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Seventhsealposter.jpg",
-    "poster": "films/posters/the-seventh-seal-1957.jpg"
+    "poster": "films/posters/the-seventh-seal-1957.jpg",
+    "countries": [
+      "Sweden"
+    ],
+    "primary_languages": [
+      "Swedish"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388606014",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "paths-of-glory-1957",
@@ -235,7 +340,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Paths_of_Glory_%281957_poster%29.jpg/330px-Paths_of_Glory_%281957_poster%29.jpg",
     "poster_file": "Paths_of_Glory_(1957_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Paths_of_Glory_(1957_poster).jpg",
-    "poster": "films/posters/paths-of-glory-1957.jpg"
+    "poster": "films/posters/paths-of-glory-1957.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389535950",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "wild-strawberries-1957",
@@ -252,7 +365,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/4/48/Wildstrawberriesposter.jpg",
     "poster_file": "Wildstrawberriesposter.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Wildstrawberriesposter.jpg",
-    "poster": "films/posters/wild-strawberries-1957.jpg"
+    "poster": "films/posters/wild-strawberries-1957.jpg",
+    "countries": [
+      "Sweden"
+    ],
+    "primary_languages": [
+      "Swedish"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388925992",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "a-night-to-remember-1958",
@@ -269,7 +390,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/A_Night_To_Remember_%281958%29_-_US_Poster.jpg/330px-A_Night_To_Remember_%281958%29_-_US_Poster.jpg",
     "poster_file": "A_Night_To_Remember_(1958)_-_US_Poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:A_Night_To_Remember_(1958)_-_US_Poster.jpg",
-    "poster": "films/posters/a-night-to-remember-1958.jpg"
+    "poster": "films/posters/a-night-to-remember-1958.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387047883",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "vertigo-1958",
@@ -286,7 +415,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Vertigomovie_restoration.jpg/330px-Vertigomovie_restoration.jpg",
     "poster_file": "Vertigomovie_restoration.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Vertigomovie_restoration.jpg",
-    "poster": "films/posters/vertigo-1958.jpg"
+    "poster": "films/posters/vertigo-1958.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388263880",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-big-country-1958",
@@ -303,7 +440,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Big_country833.jpg/330px-Big_country833.jpg",
     "poster_file": "Big_country833.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Big_country833.jpg",
-    "poster": "films/posters/the-big-country-1958.jpg"
+    "poster": "films/posters/the-big-country-1958.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388981944",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-hidden-fortress-1958",
@@ -320,7 +465,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/b/b1/The_Hidden_Fortress.jpg",
     "poster_file": "The_Hidden_Fortress.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Hidden_Fortress.jpg",
-    "poster": "films/posters/the-hidden-fortress-1958.jpg"
+    "poster": "films/posters/the-hidden-fortress-1958.jpg",
+    "countries": [
+      "Japan"
+    ],
+    "primary_languages": [
+      "Japanese"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389533076",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-inn-of-the-sixth-happiness-1958",
@@ -337,7 +490,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/a/a3/Inn_Of_Sixth_Happiness_02%281958%29.jpeg",
     "poster_file": "Inn_Of_Sixth_Happiness_02(1958).jpeg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Inn_Of_Sixth_Happiness_02(1958).jpeg",
-    "poster": "films/posters/the-inn-of-the-sixth-happiness-1958.jpeg"
+    "poster": "films/posters/the-inn-of-the-sixth-happiness-1958.jpeg",
+    "countries": [
+      "United States",
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1378853338",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "ben-hur-1959",
@@ -354,7 +516,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ben_Hur_1959_film_Poster.jpg/330px-Ben_Hur_1959_film_Poster.jpg",
     "poster_file": "Ben_Hur_1959_film_Poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Ben_Hur_1959_film_Poster.jpg",
-    "poster": "films/posters/ben-hur-1959.jpg"
+    "poster": "films/posters/ben-hur-1959.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390187968",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "north-by-northwest-1959",
@@ -371,7 +541,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Northbynorthwest1.jpg/330px-Northbynorthwest1.jpg",
     "poster_file": "Northbynorthwest1.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Northbynorthwest1.jpg",
-    "poster": "films/posters/north-by-northwest-1959.jpg"
+    "poster": "films/posters/north-by-northwest-1959.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390121085",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-diary-of-anne-frank-1959",
@@ -388,7 +566,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/c/cf/Diary_anne_frank.jpg",
     "poster_file": "Diary_anne_frank.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Diary_anne_frank.jpg",
-    "poster": "films/posters/the-diary-of-anne-frank-1959.jpg"
+    "poster": "films/posters/the-diary-of-anne-frank-1959.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388267875",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "on-the-beach-1959",
@@ -405,7 +591,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/On_the_Beach_1959_film_poster.jpg/330px-On_the_Beach_1959_film_poster.jpg",
     "poster_file": "On_the_Beach_1959_film_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:On_the_Beach_1959_film_poster.jpg",
-    "poster": "films/posters/on-the-beach-1959.jpg"
+    "poster": "films/posters/on-the-beach-1959.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388079570",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-400-blows-1959",
@@ -422,7 +616,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/f/f9/Quatre_coups2.jpg",
     "poster_file": "Quatre_coups2.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Quatre_coups2.jpg",
-    "poster": "films/posters/the-400-blows-1959.jpg"
+    "poster": "films/posters/the-400-blows-1959.jpg",
+    "countries": [
+      "France"
+    ],
+    "primary_languages": [
+      "French"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390064157",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "spartacus-1960",
@@ -439,7 +641,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Spartacus_-_1960_-_poster.png/330px-Spartacus_-_1960_-_poster.png",
     "poster_file": "Spartacus_-_1960_-_poster.png",
     "poster_source": "https://en.wikipedia.org/wiki/File:Spartacus_-_1960_-_poster.png",
-    "poster": "films/posters/spartacus-1960.png"
+    "poster": "films/posters/spartacus-1960.png",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388840142",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "exodus-1960",
@@ -456,7 +666,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Exodus_poster.jpg/330px-Exodus_poster.jpg",
     "poster_file": "Exodus_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Exodus_poster.jpg",
-    "poster": "films/posters/exodus-1960.jpg"
+    "poster": "films/posters/exodus-1960.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390265014",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "inherit-the-wind-1960",
@@ -473,7 +691,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/a/a7/Inherit-the-Wind-poster.jpg",
     "poster_file": "Inherit-the-Wind-poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Inherit-the-Wind-poster.jpg",
-    "poster": "films/posters/inherit-the-wind-1960.jpg"
+    "poster": "films/posters/inherit-the-wind-1960.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388187671",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "la-dolce-vita-1960",
@@ -490,7 +716,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/c/c1/La_Dolce_Vita_%281960_film%29_coverart.jpg",
     "poster_file": "La_Dolce_Vita_(1960_film)_coverart.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:La_Dolce_Vita_(1960_film)_coverart.jpg",
-    "poster": "films/posters/la-dolce-vita-1960.jpg"
+    "poster": "films/posters/la-dolce-vita-1960.jpg",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "primary_languages": [
+      "Italian"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390502251",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-apartment-1960",
@@ -507,7 +742,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/The_Apartment_%281960_poster%29.jpg/330px-The_Apartment_%281960_poster%29.jpg",
     "poster_file": "The_Apartment_(1960_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Apartment_(1960_poster).jpg",
-    "poster": "films/posters/the-apartment-1960.jpg"
+    "poster": "films/posters/the-apartment-1960.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388340601",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "judgment-at-nuremberg-1961",
@@ -524,7 +767,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Judgment_at_Nuremberg_%281961_film_poster%29.jpg/330px-Judgment_at_Nuremberg_%281961_film_poster%29.jpg",
     "poster_file": "Judgment_at_Nuremberg_(1961_film_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Judgment_at_Nuremberg_(1961_film_poster).jpg",
-    "poster": "films/posters/judgment-at-nuremberg-1961.jpg"
+    "poster": "films/posters/judgment-at-nuremberg-1961.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1384744959",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-guns-of-navarone-1961",
@@ -541,7 +792,16 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/GunsofNavarone.jpg/330px-GunsofNavarone.jpg",
     "poster_file": "GunsofNavarone.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:GunsofNavarone.jpg",
-    "poster": "films/posters/the-guns-of-navarone-1961.jpg"
+    "poster": "films/posters/the-guns-of-navarone-1961.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387549870",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "el-cid-1961",
@@ -558,7 +818,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/4/4a/El_Cild_film_poster.jpg",
     "poster_file": "El_Cild_film_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:El_Cild_film_poster.jpg",
-    "poster": "films/posters/el-cid-1961.jpg"
+    "poster": "films/posters/el-cid-1961.jpg",
+    "countries": [
+      "Italy",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1379309982",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "through-a-glass-darkly-1961",
@@ -575,7 +844,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/b/ba/S%C3%A5som_i_en_spegel.jpg",
     "poster_file": "Såsom_i_en_spegel.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:S%C3%A5som_i_en_spegel.jpg",
-    "poster": "films/posters/through-a-glass-darkly-1961.jpg"
+    "poster": "films/posters/through-a-glass-darkly-1961.jpg",
+    "countries": [
+      "Sweden"
+    ],
+    "primary_languages": [
+      "Swedish"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1385961255",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "west-side-story-1961",
@@ -592,7 +869,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/West_Side_Story_1961_film_poster.jpg/330px-West_Side_Story_1961_film_poster.jpg",
     "poster_file": "West_Side_Story_1961_film_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:West_Side_Story_1961_film_poster.jpg",
-    "poster": "films/posters/west-side-story-1961.jpg"
+    "poster": "films/posters/west-side-story-1961.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1386310592",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "lawrence-of-arabia-1962",
@@ -609,7 +894,16 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Lawrence_of_arabia_ver3_xxlg.jpg/330px-Lawrence_of_arabia_ver3_xxlg.jpg",
     "poster_file": "Lawrence_of_arabia_ver3_xxlg.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Lawrence_of_arabia_ver3_xxlg.jpg",
-    "poster": "films/posters/lawrence-of-arabia-1962.jpg"
+    "poster": "films/posters/lawrence-of-arabia-1962.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389408021",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-manchurian-candidate-1962",
@@ -626,7 +920,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/The_Manchurian_Candidate_%281962_poster%29.jpg/330px-The_Manchurian_Candidate_%281962_poster%29.jpg",
     "poster_file": "The_Manchurian_Candidate_(1962_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Manchurian_Candidate_(1962_poster).jpg",
-    "poster": "films/posters/the-manchurian-candidate-1962.jpg"
+    "poster": "films/posters/the-manchurian-candidate-1962.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388647949",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "to-kill-a-mockingbird-1962",
@@ -643,7 +945,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/To_Kill_a_Mockingbird_%281963_US_theatrical_poster%29.jpg/330px-To_Kill_a_Mockingbird_%281963_US_theatrical_poster%29.jpg",
     "poster_file": "To_Kill_a_Mockingbird_(1963_US_theatrical_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:To_Kill_a_Mockingbird_(1963_US_theatrical_poster).jpg",
-    "poster": "films/posters/to-kill-a-mockingbird-1962.jpg"
+    "poster": "films/posters/to-kill-a-mockingbird-1962.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1385268104",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-man-who-shot-liberty-valance-1962",
@@ -660,7 +970,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/The_Man_Who_Shot_Liberty_Valance_%281962_poster%29.jpg/330px-The_Man_Who_Shot_Liberty_Valance_%281962_poster%29.jpg",
     "poster_file": "The_Man_Who_Shot_Liberty_Valance_(1962_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Man_Who_Shot_Liberty_Valance_(1962_poster).jpg",
-    "poster": "films/posters/the-man-who-shot-liberty-valance-1962.jpg"
+    "poster": "films/posters/the-man-who-shot-liberty-valance-1962.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388698118",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "harakiri-1962",
@@ -677,7 +995,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/f/fd/Harakiri_Poster.jpg",
     "poster_file": "Harakiri_Poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Harakiri_Poster.jpg",
-    "poster": "films/posters/harakiri-1962.jpg"
+    "poster": "films/posters/harakiri-1962.jpg",
+    "countries": [
+      "Japan"
+    ],
+    "primary_languages": [
+      "Japanese"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387860123",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-leopard-1963",
@@ -694,7 +1020,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/2/28/OLeopardo.jpg",
     "poster_file": "OLeopardo.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:OLeopardo.jpg",
-    "poster": "films/posters/the-leopard-1963.jpg"
+    "poster": "films/posters/the-leopard-1963.jpg",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "primary_languages": [
+      "Italian"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1380800153",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-great-escape-1963",
@@ -711,7 +1046,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/a/ac/The_Great_Escape_%28film%29_poster.jpg",
     "poster_file": "The_Great_Escape_(film)_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Great_Escape_(film)_poster.jpg",
-    "poster": "films/posters/the-great-escape-1963.jpg"
+    "poster": "films/posters/the-great-escape-1963.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389080740",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "8-1-2-1963",
@@ -728,7 +1071,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/4/46/8Mezzo.jpg",
     "poster_file": "8Mezzo.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:8Mezzo.jpg",
-    "poster": "films/posters/8-1-2-1963.jpg"
+    "poster": "films/posters/8-1-2-1963.jpg",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "primary_languages": [
+      "Italian"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1374390481",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-cardinal-1963",
@@ -745,7 +1097,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/The_cardinal.jpg/330px-The_cardinal.jpg",
     "poster_file": "The_cardinal.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_cardinal.jpg",
-    "poster": "films/posters/the-cardinal-1963.jpg"
+    "poster": "films/posters/the-cardinal-1963.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1380668259",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "winter-light-1963",
@@ -762,7 +1122,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/e/e4/Winterlightcriterion.jpg",
     "poster_file": "Winterlightcriterion.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Winterlightcriterion.jpg",
-    "poster": "films/posters/winter-light-1963.jpg"
+    "poster": "films/posters/winter-light-1963.jpg",
+    "countries": [
+      "Sweden"
+    ],
+    "primary_languages": [
+      "Swedish"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1381516607",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "dr-strangelove-1964",
@@ -779,7 +1147,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/e/e6/Dr._Strangelove_poster.jpg",
     "poster_file": "Dr._Strangelove_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Dr._Strangelove_poster.jpg",
-    "poster": "films/posters/dr-strangelove-1964.jpg"
+    "poster": "films/posters/dr-strangelove-1964.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388590006",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "becket-1964",
@@ -796,7 +1173,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/c/ce/Becket_Poster.jpeg",
     "poster_file": "Becket_Poster.jpeg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Becket_Poster.jpeg",
-    "poster": "films/posters/becket-1964.jpeg"
+    "poster": "films/posters/becket-1964.jpeg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390513398",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "fail-safe-1964",
@@ -813,7 +1199,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/9/9a/Fail_safe_moviep.jpg",
     "poster_file": "Fail_safe_moviep.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Fail_safe_moviep.jpg",
-    "poster": "films/posters/fail-safe-1964.jpg"
+    "poster": "films/posters/fail-safe-1964.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387267140",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-gospel-according-to-st-matthew-1964",
@@ -830,7 +1224,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/2/2b/Pasolini_Gospel_Poster.jpg",
     "poster_file": "Pasolini_Gospel_Poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Pasolini_Gospel_Poster.jpg",
-    "poster": "films/posters/the-gospel-according-to-st-matthew-1964.jpg"
+    "poster": "films/posters/the-gospel-according-to-st-matthew-1964.jpg",
+    "countries": [
+      "Italy",
+      "France"
+    ],
+    "primary_languages": [
+      "Italian"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1384842395",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "my-fair-lady-1964",
@@ -847,7 +1250,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/d/d5/My_fair_lady_poster.jpg",
     "poster_file": "My_fair_lady_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:My_fair_lady_poster.jpg",
-    "poster": "films/posters/my-fair-lady-1964.jpg"
+    "poster": "films/posters/my-fair-lady-1964.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390295476",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "doctor-zhivago-1965",
@@ -864,7 +1275,17 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/6/64/DrZhivago_Asheet.jpg",
     "poster_file": "DrZhivago_Asheet.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:DrZhivago_Asheet.jpg",
-    "poster": "films/posters/doctor-zhivago-1965.jpg"
+    "poster": "films/posters/doctor-zhivago-1965.jpg",
+    "countries": [
+      "United Kingdom",
+      "Italy",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390189578",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-spy-who-came-in-from-the-cold-1965",
@@ -881,7 +1302,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/5/52/Spy_cold.jpg",
     "poster_file": "Spy_cold.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Spy_cold.jpg",
-    "poster": "films/posters/the-spy-who-came-in-from-the-cold-1965.jpg"
+    "poster": "films/posters/the-spy-who-came-in-from-the-cold-1965.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389670971",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-sound-of-music-1965",
@@ -898,7 +1327,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Sound_of_music.jpg/330px-Sound_of_music.jpg",
     "poster_file": "Sound_of_music.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Sound_of_music.jpg",
-    "poster": "films/posters/the-sound-of-music-1965.jpg"
+    "poster": "films/posters/the-sound-of-music-1965.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387944930",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-agony-and-the-ecstasy-1965",
@@ -915,7 +1352,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/9/9b/Agony_and_the_Ecstasy_1965.jpg",
     "poster_file": "Agony_and_the_Ecstasy_1965.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Agony_and_the_Ecstasy_1965.jpg",
-    "poster": "films/posters/the-agony-and-the-ecstasy-1965.jpg"
+    "poster": "films/posters/the-agony-and-the-ecstasy-1965.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1384619714",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-flight-of-the-phoenix-1965",
@@ -932,7 +1377,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/b/ba/The_Flight_of_the_Phoenix_-_1965_-_Poster.png",
     "poster_file": "The_Flight_of_the_Phoenix_-_1965_-_Poster.png",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Flight_of_the_Phoenix_-_1965_-_Poster.png",
-    "poster": "films/posters/the-flight-of-the-phoenix-1965.png"
+    "poster": "films/posters/the-flight-of-the-phoenix-1965.png",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387237626",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-hill-1965",
@@ -949,7 +1402,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/6/6b/Hill_movieposter.jpg",
     "poster_file": "Hill_movieposter.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Hill_movieposter.jpg",
-    "poster": "films/posters/the-hill-1965.jpg"
+    "poster": "films/posters/the-hill-1965.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390410344",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "chimes-at-midnight-1965",
@@ -966,7 +1427,17 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Falstaff-1967-Poster.jpg/330px-Falstaff-1967-Poster.jpg",
     "poster_file": "Falstaff-1967-Poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Falstaff-1967-Poster.jpg",
-    "poster": "films/posters/chimes-at-midnight-1965.jpg"
+    "poster": "films/posters/chimes-at-midnight-1965.jpg",
+    "countries": [
+      "Spain",
+      "France",
+      "Switzerland"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1380063192",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "king-rat-1965",
@@ -983,7 +1454,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/f/f2/King_Rat_film_poster.jpg",
     "poster_file": "King_Rat_film_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:King_Rat_film_poster.jpg",
-    "poster": "films/posters/king-rat-1965.jpg"
+    "poster": "films/posters/king-rat-1965.jpg",
+    "countries": [
+      "United States",
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1385884140",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-ipcress-file-1965",
@@ -1000,7 +1480,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/4/49/Ipcress_File_British_quad_poster.jpg",
     "poster_file": "Ipcress_File_British_quad_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Ipcress_File_British_quad_poster.jpg",
-    "poster": "films/posters/the-ipcress-file-1965.jpg"
+    "poster": "films/posters/the-ipcress-file-1965.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389459428",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-shop-on-main-street-1965",
@@ -1017,7 +1505,18 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/7/72/The_shop_on_main_street_post.jpg",
     "poster_file": "The_shop_on_main_street_post.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_shop_on_main_street_post.jpg",
-    "poster": "films/posters/the-shop-on-main-street-1965.jpg"
+    "poster": "films/posters/the-shop-on-main-street-1965.jpg",
+    "countries": [
+      "Czechoslovakia"
+    ],
+    "primary_languages": [
+      "Slovak"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1374852809",
+    "origin_checked": "2026-12-09",
+    "origin_additional_sources": [
+      "https://en.wikipedia.org/wiki/The_Shop_on_Main_Street#Language"
+    ]
   },
   {
     "id": "a-man-for-all-seasons-1966",
@@ -1034,7 +1533,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/c/cb/A_Man_for_All_Seasons_%281966_movie_poster%29.gif",
     "poster_file": "A_Man_for_All_Seasons_(1966_movie_poster).gif",
     "poster_source": "https://en.wikipedia.org/wiki/File:A_Man_for_All_Seasons_(1966_movie_poster).gif",
-    "poster": "films/posters/a-man-for-all-seasons-1966.gif"
+    "poster": "films/posters/a-man-for-all-seasons-1966.gif",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1386733544",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "andrei-rublev-1966",
@@ -1051,7 +1558,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/a/ae/Andrei_Rublev_Russian_poster.jpg",
     "poster_file": "Andrei_Rublev_Russian_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Andrei_Rublev_Russian_poster.jpg",
-    "poster": "films/posters/andrei-rublev-1966.jpg"
+    "poster": "films/posters/andrei-rublev-1966.jpg",
+    "countries": [
+      "Soviet Union"
+    ],
+    "primary_languages": [
+      "Russian"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387987680",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-battle-of-algiers-1966",
@@ -1068,7 +1583,17 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/a/aa/The_Battle_of_Algiers_poster.jpg",
     "poster_file": "The_Battle_of_Algiers_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Battle_of_Algiers_poster.jpg",
-    "poster": "films/posters/the-battle-of-algiers-1966.jpg"
+    "poster": "films/posters/the-battle-of-algiers-1966.jpg",
+    "countries": [
+      "Italy",
+      "Algeria"
+    ],
+    "primary_languages": [
+      "Arabic",
+      "French"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389704847",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-sand-pebbles-1966",
@@ -1085,7 +1610,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/9/98/The_Sand_Pebbles_film_poster.jpg",
     "poster_file": "The_Sand_Pebbles_film_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Sand_Pebbles_film_poster.jpg",
-    "poster": "films/posters/the-sand-pebbles-1966.jpg"
+    "poster": "films/posters/the-sand-pebbles-1966.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1381130864",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-good-the-bad-and-the-ugly-1966",
@@ -1102,7 +1635,17 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/4/45/Good_the_bad_and_the_ugly_poster.jpg",
     "poster_file": "Good_the_bad_and_the_ugly_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Good_the_bad_and_the_ugly_poster.jpg",
-    "poster": "films/posters/the-good-the-bad-and-the-ugly-1966.jpg"
+    "poster": "films/posters/the-good-the-bad-and-the-ugly-1966.jpg",
+    "countries": [
+      "Italy"
+    ],
+    "primary_languages": [
+      "Italian",
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1386912054",
+    "origin_checked": "2026-12-09",
+    "language_note": "Italian and English release versions"
   },
   {
     "id": "in-the-heat-of-the-night-1967",
@@ -1119,7 +1662,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d5/In_the_Heat_of_the_Night_%28film%29.jpg/330px-In_the_Heat_of_the_Night_%28film%29.jpg",
     "poster_file": "In_the_Heat_of_the_Night_(film).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:In_the_Heat_of_the_Night_(film).jpg",
-    "poster": "films/posters/in-the-heat-of-the-night-1967.jpg"
+    "poster": "films/posters/in-the-heat-of-the-night-1967.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390055786",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "playtime-1967",
@@ -1136,7 +1687,17 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/c/c8/Playtimeoriginalposter.jpg",
     "poster_file": "Playtimeoriginalposter.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Playtimeoriginalposter.jpg",
-    "poster": "films/posters/playtime-1967.jpg"
+    "poster": "films/posters/playtime-1967.jpg",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "primary_languages": [
+      "French",
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387982935",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "cool-hand-luke-1967",
@@ -1153,7 +1714,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/4/48/Cool_Hand_Luke_Poster.jpg",
     "poster_file": "Cool_Hand_Luke_Poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Cool_Hand_Luke_Poster.jpg",
-    "poster": "films/posters/cool-hand-luke-1967.jpg"
+    "poster": "films/posters/cool-hand-luke-1967.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388883888",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-graduate-1967",
@@ -1170,7 +1739,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/8/8b/Graduateposter67.jpg",
     "poster_file": "Graduateposter67.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Graduateposter67.jpg",
-    "poster": "films/posters/the-graduate-1967.jpg"
+    "poster": "films/posters/the-graduate-1967.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388294193",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "bonnie-and-clyde-1967",
@@ -1187,7 +1764,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bonnie_and_Clyde_%281967_teaser_poster%29.jpg/330px-Bonnie_and_Clyde_%281967_teaser_poster%29.jpg",
     "poster_file": "Bonnie_and_Clyde_(1967_teaser_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Bonnie_and_Clyde_(1967_teaser_poster).jpg",
-    "poster": "films/posters/bonnie-and-clyde-1967.jpg"
+    "poster": "films/posters/bonnie-and-clyde-1967.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390323707",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "2001-a-space-odyssey-1968",
@@ -1204,7 +1789,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/1/11/2001_A_Space_Odyssey_%281968%29.png",
     "poster_file": "2001_A_Space_Odyssey_(1968).png",
     "poster_source": "https://en.wikipedia.org/wiki/File:2001_A_Space_Odyssey_(1968).png",
-    "poster": "films/posters/2001-a-space-odyssey-1968.png"
+    "poster": "films/posters/2001-a-space-odyssey-1968.png",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388505651",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-lion-in-winter-1968",
@@ -1221,7 +1815,16 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/Lion_In_Winter1.jpg/330px-Lion_In_Winter1.jpg",
     "poster_file": "Lion_In_Winter1.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Lion_In_Winter1.jpg",
-    "poster": "films/posters/the-lion-in-winter-1968.jpg"
+    "poster": "films/posters/the-lion-in-winter-1968.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1379305057",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "planet-of-the-apes-1968",
@@ -1238,7 +1841,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/f/fd/PlanetoftheapesPoster.jpg",
     "poster_file": "PlanetoftheapesPoster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:PlanetoftheapesPoster.jpg",
-    "poster": "films/posters/planet-of-the-apes-1968.jpg"
+    "poster": "films/posters/planet-of-the-apes-1968.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1384986969",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "once-upon-a-time-in-the-west-1968",
@@ -1255,7 +1866,18 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/a/a2/Once_upon_a_Time_in_the_West.jpg",
     "poster_file": "Once_upon_a_Time_in_the_West.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Once_upon_a_Time_in_the_West.jpg",
-    "poster": "films/posters/once-upon-a-time-in-the-west-1968.jpg"
+    "poster": "films/posters/once-upon-a-time-in-the-west-1968.jpg",
+    "countries": [
+      "Italy",
+      "United States"
+    ],
+    "primary_languages": [
+      "Italian",
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1386258513",
+    "origin_checked": "2026-12-09",
+    "language_note": "Italian and English release versions"
   },
   {
     "id": "oliver-1968",
@@ -1272,7 +1894,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/d9/Oliver%21_%281968_movie_poster%29.jpg/330px-Oliver%21_%281968_movie_poster%29.jpg",
     "poster_file": "Oliver!_(1968_movie_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Oliver%21_(1968_movie_poster).jpg",
-    "poster": "films/posters/oliver-1968.jpg"
+    "poster": "films/posters/oliver-1968.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1381640776",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "army-of-shadows-1969",
@@ -1289,7 +1919,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/0/08/ARMY_OF_SHADOWS_1SH.jpg",
     "poster_file": "ARMY_OF_SHADOWS_1SH.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:ARMY_OF_SHADOWS_1SH.jpg",
-    "poster": "films/posters/army-of-shadows-1969.jpg"
+    "poster": "films/posters/army-of-shadows-1969.jpg",
+    "countries": [
+      "France",
+      "Italy"
+    ],
+    "primary_languages": [
+      "French"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1382324319",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "z-1969",
@@ -1306,7 +1945,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/8/80/CostaGavrasZ.jpg",
     "poster_file": "CostaGavrasZ.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:CostaGavrasZ.jpg",
-    "poster": "films/posters/z-1969.jpg"
+    "poster": "films/posters/z-1969.jpg",
+    "countries": [
+      "France",
+      "Algeria"
+    ],
+    "primary_languages": [
+      "French"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1386070876",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "anne-of-the-thousand-days-1969",
@@ -1323,7 +1971,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/f/f6/Original_movie_poster_for_the_film_Anne_of_the_Thousand_Days.jpg",
     "poster_file": "Original_movie_poster_for_the_film_Anne_of_the_Thousand_Days.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Original_movie_poster_for_the_film_Anne_of_the_Thousand_Days.jpg",
-    "poster": "films/posters/anne-of-the-thousand-days-1969.jpg"
+    "poster": "films/posters/anne-of-the-thousand-days-1969.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387208486",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "butch-cassidy-and-the-sundance-kid-1969",
@@ -1340,7 +1997,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/f/fd/Butch_sundance_poster.jpg",
     "poster_file": "Butch_sundance_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Butch_sundance_poster.jpg",
-    "poster": "films/posters/butch-cassidy-and-the-sundance-kid-1969.jpg"
+    "poster": "films/posters/butch-cassidy-and-the-sundance-kid-1969.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389066554",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-prime-of-miss-jean-brodie-1969",
@@ -1357,7 +2022,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/5/57/Original_movie_poster_for_the_film_The_Prime_of_Miss_Jean_Brodie.jpg",
     "poster_file": "Original_movie_poster_for_the_film_The_Prime_of_Miss_Jean_Brodie.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Original_movie_poster_for_the_film_The_Prime_of_Miss_Jean_Brodie.jpg",
-    "poster": "films/posters/the-prime-of-miss-jean-brodie-1969.jpg"
+    "poster": "films/posters/the-prime-of-miss-jean-brodie-1969.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1384944809",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "patton-1970",
@@ -1374,7 +2047,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/f/f2/70_patton.jpg",
     "poster_file": "70_patton.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:70_patton.jpg",
-    "poster": "films/posters/patton-1970.jpg"
+    "poster": "films/posters/patton-1970.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388212419",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "waterloo-1970",
@@ -1391,7 +2072,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/e/e6/Waterloo_1970_poster.jpg",
     "poster_file": "Waterloo_1970_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Waterloo_1970_poster.jpg",
-    "poster": "films/posters/waterloo-1970.jpg"
+    "poster": "films/posters/waterloo-1970.jpg",
+    "countries": [
+      "Italy",
+      "Soviet Union"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1384000967",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-conformist-1970",
@@ -1408,7 +2098,17 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/7/78/The_Conformist_poster.jpg",
     "poster_file": "The_Conformist_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Conformist_poster.jpg",
-    "poster": "films/posters/the-conformist-1970.jpg"
+    "poster": "films/posters/the-conformist-1970.jpg",
+    "countries": [
+      "Italy",
+      "France",
+      "West Germany"
+    ],
+    "primary_languages": [
+      "Italian"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1385418626",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "tora-tora-tora-1970",
@@ -1425,7 +2125,17 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/1/1a/ToraToraTora1970.png",
     "poster_file": "ToraToraTora1970.png",
     "poster_source": "https://en.wikipedia.org/wiki/File:ToraToraTora1970.png",
-    "poster": "films/posters/tora-tora-tora-1970.png"
+    "poster": "films/posters/tora-tora-tora-1970.png",
+    "countries": [
+      "United States",
+      "Japan"
+    ],
+    "primary_languages": [
+      "English",
+      "Japanese"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388790840",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "cromwell-1970",
@@ -1442,7 +2152,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/4/46/Cromwell_poster.jpg",
     "poster_file": "Cromwell_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Cromwell_poster.jpg",
-    "poster": "films/posters/cromwell-1970.jpg"
+    "poster": "films/posters/cromwell-1970.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387239313",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "fiddler-on-the-roof-1971",
@@ -1459,7 +2177,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/5/5e/Fiddler_on_the_roof.jpg",
     "poster_file": "Fiddler_on_the_roof.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Fiddler_on_the_roof.jpg",
-    "poster": "films/posters/fiddler-on-the-roof-1971.jpg"
+    "poster": "films/posters/fiddler-on-the-roof-1971.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389471472",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "nicholas-and-alexandra-1971",
@@ -1476,7 +2202,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/e/e6/Nicholas_and_alexandra.jpg",
     "poster_file": "Nicholas_and_alexandra.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Nicholas_and_alexandra.jpg",
-    "poster": "films/posters/nicholas-and-alexandra-1971.jpg"
+    "poster": "films/posters/nicholas-and-alexandra-1971.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389815811",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-french-connection-1971",
@@ -1493,7 +2227,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/b/b8/TheFrenchConnection.jpg",
     "poster_file": "TheFrenchConnection.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:TheFrenchConnection.jpg",
-    "poster": "films/posters/the-french-connection-1971.jpg"
+    "poster": "films/posters/the-french-connection-1971.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390064216",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-last-picture-show-1971",
@@ -1510,7 +2252,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/8/8f/The_Last_Picture_Show_%28movie_poster%29.jpg",
     "poster_file": "The_Last_Picture_Show_(movie_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Last_Picture_Show_(movie_poster).jpg",
-    "poster": "films/posters/the-last-picture-show-1971.jpg"
+    "poster": "films/posters/the-last-picture-show-1971.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389744196",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "a-clockwork-orange-1971",
@@ -1527,7 +2277,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/7/73/A_Clockwork_Orange_%281971%29.png",
     "poster_file": "A_Clockwork_Orange_(1971).png",
     "poster_source": "https://en.wikipedia.org/wiki/File:A_Clockwork_Orange_(1971).png",
-    "poster": "films/posters/a-clockwork-orange-1971.png"
+    "poster": "films/posters/a-clockwork-orange-1971.png",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390323398",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-godfather-1972",
@@ -1544,7 +2303,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/1/1c/Godfather_ver1.jpg",
     "poster_file": "Godfather_ver1.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Godfather_ver1.jpg",
-    "poster": "films/posters/the-godfather-1972.jpg"
+    "poster": "films/posters/the-godfather-1972.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389420757",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "solaris-1972",
@@ -1561,7 +2328,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/5/54/Solyaris_ussr_poster.jpg",
     "poster_file": "Solyaris_ussr_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Solyaris_ussr_poster.jpg",
-    "poster": "films/posters/solaris-1972.jpg"
+    "poster": "films/posters/solaris-1972.jpg",
+    "countries": [
+      "Soviet Union"
+    ],
+    "primary_languages": [
+      "Russian"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390063558",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "cabaret-1972",
@@ -1578,7 +2353,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/3/3e/Original_movie_poster_for_Cabaret.jpg",
     "poster_file": "Original_movie_poster_for_Cabaret.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Original_movie_poster_for_Cabaret.jpg",
-    "poster": "films/posters/cabaret-1972.jpg"
+    "poster": "films/posters/cabaret-1972.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388204134",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "aguirre-the-wrath-of-god-1972",
@@ -1595,7 +2378,20 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Aguirre%2C_The_Wrath_of_God_%28New_Yorker_Films%2C_1977%29.jpg/330px-Aguirre%2C_The_Wrath_of_God_%28New_Yorker_Films%2C_1977%29.jpg",
     "poster_file": "Aguirre,_The_Wrath_of_God_(New_Yorker_Films,_1977).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Aguirre%2C_The_Wrath_of_God_(New_Yorker_Films%2C_1977).jpg",
-    "poster": "films/posters/aguirre-the-wrath-of-god-1972.jpg"
+    "poster": "films/posters/aguirre-the-wrath-of-god-1972.jpg",
+    "countries": [
+      "West Germany",
+      "Mexico",
+      "Peru"
+    ],
+    "primary_languages": [
+      "German"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387047687",
+    "origin_checked": "2026-12-09",
+    "origin_additional_sources": [
+      "https://cineuropa.org/en/film/401198/"
+    ]
   },
   {
     "id": "sleuth-1972",
@@ -1612,7 +2408,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/e/e2/Sleuth_movie.jpg",
     "poster_file": "Sleuth_movie.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Sleuth_movie.jpg",
-    "poster": "films/posters/sleuth-1972.jpg"
+    "poster": "films/posters/sleuth-1972.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390147667",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-day-of-the-jackal-1973",
@@ -1629,7 +2434,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/3/31/Day_of_the_Jackal_1973_Poster.jpg",
     "poster_file": "Day_of_the_Jackal_1973_Poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Day_of_the_Jackal_1973_Poster.jpg",
-    "poster": "films/posters/the-day-of-the-jackal-1973.jpg"
+    "poster": "films/posters/the-day-of-the-jackal-1973.jpg",
+    "countries": [
+      "United Kingdom",
+      "France"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389720401",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-sting-1973",
@@ -1646,7 +2460,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/The_Sting_%281973_alt_poster%29.jpeg/330px-The_Sting_%281973_alt_poster%29.jpeg",
     "poster_file": "The_Sting_(1973_alt_poster).jpeg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Sting_(1973_alt_poster).jpeg",
-    "poster": "films/posters/the-sting-1973.jpeg"
+    "poster": "films/posters/the-sting-1973.jpeg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388736964",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "paper-moon-1973",
@@ -1663,7 +2485,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/7/71/Paper-moon_small.jpg",
     "poster_file": "Paper-moon_small.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Paper-moon_small.jpg",
-    "poster": "films/posters/paper-moon-1973.jpg"
+    "poster": "films/posters/paper-moon-1973.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1382557939",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "serpico-1973",
@@ -1680,7 +2510,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/e/ef/Serpico_poster.jpg",
     "poster_file": "Serpico_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Serpico_poster.jpg",
-    "poster": "films/posters/serpico-1973.jpg"
+    "poster": "films/posters/serpico-1973.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389454558",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "american-graffiti-1973",
@@ -1697,7 +2535,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/e/e6/American_graffiti_ver1.jpg",
     "poster_file": "American_graffiti_ver1.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:American_graffiti_ver1.jpg",
-    "poster": "films/posters/american-graffiti-1973.jpg"
+    "poster": "films/posters/american-graffiti-1973.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390274094",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-godfather-part-ii-1974",
@@ -1714,7 +2560,19 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/0/03/Godfather_part_ii.jpg",
     "poster_file": "Godfather_part_ii.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Godfather_part_ii.jpg",
-    "poster": "films/posters/the-godfather-part-ii-1974.jpg"
+    "poster": "films/posters/the-godfather-part-ii-1974.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English",
+      "Sicilian"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390145644",
+    "origin_checked": "2026-12-09",
+    "origin_additional_sources": [
+      "https://catalog.afi.com/Film/54026-THE-GODFATHERPARTII"
+    ]
   },
   {
     "id": "the-conversation-1974",
@@ -1731,7 +2589,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/e/e0/Theconversation.jpg",
     "poster_file": "Theconversation.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Theconversation.jpg",
-    "poster": "films/posters/the-conversation-1974.jpg"
+    "poster": "films/posters/the-conversation-1974.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388292905",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "chinatown-1974",
@@ -1748,7 +2614,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/3/38/Chinatownposter1.jpg",
     "poster_file": "Chinatownposter1.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Chinatownposter1.jpg",
-    "poster": "films/posters/chinatown-1974.jpg"
+    "poster": "films/posters/chinatown-1974.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389925640",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "murder-on-the-orient-express-1974",
@@ -1765,7 +2639,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/61/Murder_on_the_Orient_Express_-_UK_poster.png/330px-Murder_on_the_Orient_Express_-_UK_poster.png",
     "poster_file": "Murder_on_the_Orient_Express_-_UK_poster.png",
     "poster_source": "https://en.wikipedia.org/wiki/File:Murder_on_the_Orient_Express_-_UK_poster.png",
-    "poster": "films/posters/murder-on-the-orient-express-1974.png"
+    "poster": "films/posters/murder-on-the-orient-express-1974.png",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388390908",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-apprenticeship-of-duddy-kravitz-1974",
@@ -1782,7 +2664,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/8/8c/DuddyKravitz.png",
     "poster_file": "DuddyKravitz.png",
     "poster_source": "https://en.wikipedia.org/wiki/File:DuddyKravitz.png",
-    "poster": "films/posters/the-apprenticeship-of-duddy-kravitz-1974.png"
+    "poster": "films/posters/the-apprenticeship-of-duddy-kravitz-1974.png",
+    "countries": [
+      "Canada"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389421341",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "barry-lyndon-1975",
@@ -1799,7 +2689,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/e/ee/Barry_Lyndon_A.jpg",
     "poster_file": "Barry_Lyndon_A.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Barry_Lyndon_A.jpg",
-    "poster": "films/posters/barry-lyndon-1975.jpg"
+    "poster": "films/posters/barry-lyndon-1975.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390037715",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "one-flew-over-the-cuckoo-s-nest-1975",
@@ -1816,7 +2715,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/26/One_Flew_Over_the_Cuckoo%27s_Nest_poster.jpg/330px-One_Flew_Over_the_Cuckoo%27s_Nest_poster.jpg",
     "poster_file": "One_Flew_Over_the_Cuckoo's_Nest_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:One_Flew_Over_the_Cuckoo%27s_Nest_poster.jpg",
-    "poster": "films/posters/one-flew-over-the-cuckoo-s-nest-1975.jpg"
+    "poster": "films/posters/one-flew-over-the-cuckoo-s-nest-1975.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390244147",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-man-who-would-be-king-1975",
@@ -1833,7 +2740,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/8/8c/The_Man_Who_Would_Be_King.jpg",
     "poster_file": "The_Man_Who_Would_Be_King.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Man_Who_Would_Be_King.jpg",
-    "poster": "films/posters/the-man-who-would-be-king-1975.jpg"
+    "poster": "films/posters/the-man-who-would-be-king-1975.jpg",
+    "countries": [
+      "United States",
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389742131",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "three-days-of-the-condor-1975",
@@ -1850,7 +2766,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/2/25/Three_Days_of_the_Condor_poster.JPG",
     "poster_file": "Three_Days_of_the_Condor_poster.JPG",
     "poster_source": "https://en.wikipedia.org/wiki/File:Three_Days_of_the_Condor_poster.JPG",
-    "poster": "films/posters/three-days-of-the-condor-1975.jpg"
+    "poster": "films/posters/three-days-of-the-condor-1975.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387474719",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "monty-python-and-the-holy-grail-1975",
@@ -1867,7 +2791,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/08/Monty-Python-1975-poster.png/330px-Monty-Python-1975-poster.png",
     "poster_file": "Monty-Python-1975-poster.png",
     "poster_source": "https://en.wikipedia.org/wiki/File:Monty-Python-1975-poster.png",
-    "poster": "films/posters/monty-python-and-the-holy-grail-1975.png"
+    "poster": "films/posters/monty-python-and-the-holy-grail-1975.png",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1386070657",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "nashville-1975",
@@ -1884,7 +2816,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/7/75/Nashville_%28movie_poster%29.jpg",
     "poster_file": "Nashville_(movie_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Nashville_(movie_poster).jpg",
-    "poster": "films/posters/nashville-1975.jpg"
+    "poster": "films/posters/nashville-1975.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387599605",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-wind-and-the-lion-1975",
@@ -1901,7 +2841,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/9/92/Wind_and_the_lion_movie_poster.jpg",
     "poster_file": "Wind and the lion movie poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Wind_and_the_lion_movie_poster.jpg",
-    "poster": "films/posters/the-wind-and-the-lion-1975.jpg"
+    "poster": "films/posters/the-wind-and-the-lion-1975.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388915274",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "dog-day-afternoon-1975",
@@ -1918,7 +2866,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/4/44/Dog_Day_Afternoon_film_poster.jpg",
     "poster_file": "Dog_Day_Afternoon_film_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Dog_Day_Afternoon_film_poster.jpg",
-    "poster": "films/posters/dog-day-afternoon-1975.jpg"
+    "poster": "films/posters/dog-day-afternoon-1975.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390481210",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "jaws-1975",
@@ -1935,7 +2891,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Jaws_movie_poster.jpg/330px-Jaws_movie_poster.jpg",
     "poster_file": "Jaws_movie_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Jaws_movie_poster.jpg",
-    "poster": "films/posters/jaws-1975.jpg"
+    "poster": "films/posters/jaws-1975.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390230415",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "winstanley-1975",
@@ -1952,7 +2916,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/2/28/Winstanley_1975_film_poster.jpg",
     "poster_file": "Winstanley_1975_film_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Winstanley_1975_film_poster.jpg",
-    "poster": "films/posters/winstanley-1975.jpg"
+    "poster": "films/posters/winstanley-1975.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1339478866",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "all-the-president-s-men-1976",
@@ -1969,7 +2941,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/9/92/All_the_president%27s_men.jpg",
     "poster_file": "All_the_president's_men.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:All_the_president%27s_men.jpg",
-    "poster": "films/posters/all-the-president-s-men-1976.jpg"
+    "poster": "films/posters/all-the-president-s-men-1976.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390111323",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "network-1976",
@@ -1986,7 +2966,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/e/e3/Network_%281976_poster%29.png",
     "poster_file": "Network_(1976_poster).png",
     "poster_source": "https://en.wikipedia.org/wiki/File:Network_(1976_poster).png",
-    "poster": "films/posters/network-1976.png"
+    "poster": "films/posters/network-1976.png",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388925397",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "taxi-driver-1976",
@@ -2003,7 +2991,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/3/33/Taxi_Driver_%281976_film_poster%29.jpg",
     "poster_file": "Taxi_Driver_(1976_film_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Taxi_Driver_(1976_film_poster).jpg",
-    "poster": "films/posters/taxi-driver-1976.jpg"
+    "poster": "films/posters/taxi-driver-1976.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390189581",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "marathon-man-1976",
@@ -2020,7 +3016,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/f/f7/Marathon_man.jpg",
     "poster_file": "Marathon_man.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Marathon_man.jpg",
-    "poster": "films/posters/marathon-man-1976.jpg"
+    "poster": "films/posters/marathon-man-1976.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390370912",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "rocky-1976",
@@ -2037,7 +3041,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/1/18/Rocky_poster.jpg",
     "poster_file": "Rocky_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Rocky_poster.jpg",
-    "poster": "films/posters/rocky-1976.jpg"
+    "poster": "films/posters/rocky-1976.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390045168",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "a-bridge-too-far-1977",
@@ -2054,7 +3066,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/e/e7/Bridge_too_far_movieposter.jpg",
     "poster_file": "Bridge_too_far_movieposter.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Bridge_too_far_movieposter.jpg",
-    "poster": "films/posters/a-bridge-too-far-1977.jpg"
+    "poster": "films/posters/a-bridge-too-far-1977.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390076979",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "close-encounters-of-the-third-kind-1977",
@@ -2071,7 +3092,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/b/ba/Close_Encounters_of_the_Third_Kind_%281977%29_theatrical_poster.jpg",
     "poster_file": "Close_Encounters_of_the_Third_Kind_(1977)_theatrical_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Close_Encounters_of_the_Third_Kind_(1977)_theatrical_poster.jpg",
-    "poster": "films/posters/close-encounters-of-the-third-kind-1977.jpg"
+    "poster": "films/posters/close-encounters-of-the-third-kind-1977.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389905638",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "star-wars-a-new-hope-1977",
@@ -2088,7 +3117,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/8/87/StarWarsMoviePoster1977.jpg",
     "poster_file": "StarWarsMoviePoster1977.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:StarWarsMoviePoster1977.jpg",
-    "poster": "films/posters/star-wars-a-new-hope-1977.jpg"
+    "poster": "films/posters/star-wars-a-new-hope-1977.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390459001",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "sorcerer-1977",
@@ -2105,7 +3142,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/a/a7/Sorcerer77poster.jpg",
     "poster_file": "Sorcerer77poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Sorcerer77poster.jpg",
-    "poster": "films/posters/sorcerer-1977.jpg"
+    "poster": "films/posters/sorcerer-1977.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389193678",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-duellists-1977",
@@ -2122,7 +3167,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/5/5d/Duellistsposter.jpg",
     "poster_file": "Duellistsposter.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Duellistsposter.jpg",
-    "poster": "films/posters/the-duellists-1977.jpg"
+    "poster": "films/posters/the-duellists-1977.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1383821875",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-deer-hunter-1978",
@@ -2139,7 +3193,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/5/57/The_Deer_Hunter_poster.jpg",
     "poster_file": "The_Deer_Hunter_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Deer_Hunter_poster.jpg",
-    "poster": "films/posters/the-deer-hunter-1978.jpg"
+    "poster": "films/posters/the-deer-hunter-1978.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388636236",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "days-of-heaven-1978",
@@ -2156,7 +3218,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/e/e7/Daysofheavenposter.jpg",
     "poster_file": "Daysofheavenposter.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Daysofheavenposter.jpg",
-    "poster": "films/posters/days-of-heaven-1978.jpg"
+    "poster": "films/posters/days-of-heaven-1978.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1376195896",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "autumn-sonata-1978",
@@ -2173,7 +3243,18 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/3/34/Autumnsonataposter.jpg",
     "poster_file": "Autumnsonataposter.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Autumnsonataposter.jpg",
-    "poster": "films/posters/autumn-sonata-1978.jpg"
+    "poster": "films/posters/autumn-sonata-1978.jpg",
+    "countries": [
+      "West Germany"
+    ],
+    "primary_languages": [
+      "Swedish"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1382242234",
+    "origin_checked": "2026-12-09",
+    "origin_additional_sources": [
+      "https://www.ingmarbergman.se/en/production/autumn-sonata"
+    ]
   },
   {
     "id": "superman-1978",
@@ -2190,7 +3271,21 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/b/b0/Superman_%281978_film_poster%29.jpg",
     "poster_file": "Superman_(1978_film_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Superman_(1978_film_poster).jpg",
-    "poster": "films/posters/superman-1978.jpg"
+    "poster": "films/posters/superman-1978.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States",
+      "Panama",
+      "Switzerland"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1380523504",
+    "origin_checked": "2026-12-09",
+    "origin_additional_sources": [
+      "https://catalog.afi.com/Catalog/moviedetails/57040"
+    ]
   },
   {
     "id": "the-boys-from-brazil-1978",
@@ -2207,7 +3302,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/b/bf/Boys_from_brazil.jpg",
     "poster_file": "Boys_from_brazil.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Boys_from_brazil.jpg",
-    "poster": "films/posters/the-boys-from-brazil-1978.jpg"
+    "poster": "films/posters/the-boys-from-brazil-1978.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387181098",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "stalker-1979",
@@ -2224,7 +3328,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/d/d4/Stalker_poster.jpg",
     "poster_file": "Stalker_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Stalker_poster.jpg",
-    "poster": "films/posters/stalker-1979.jpg"
+    "poster": "films/posters/stalker-1979.jpg",
+    "countries": [
+      "Soviet Union"
+    ],
+    "primary_languages": [
+      "Russian"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390105332",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "apocalypse-now-1979",
@@ -2241,7 +3353,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/c/c2/Apocalypse_Now_poster.jpg",
     "poster_file": "Apocalypse_Now_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Apocalypse_Now_poster.jpg",
-    "poster": "films/posters/apocalypse-now-1979.jpg"
+    "poster": "films/posters/apocalypse-now-1979.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389421064",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "alien-1979",
@@ -2258,7 +3378,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/c/c3/Alien_movie_poster.jpg",
     "poster_file": "Alien_movie_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Alien_movie_poster.jpg",
-    "poster": "films/posters/alien-1979.jpg"
+    "poster": "films/posters/alien-1979.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390285248",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-china-syndrome-1979",
@@ -2275,7 +3404,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/a/a5/China_syndrome.jpg",
     "poster_file": "China_syndrome.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:China_syndrome.jpg",
-    "poster": "films/posters/the-china-syndrome-1979.jpg"
+    "poster": "films/posters/the-china-syndrome-1979.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1376639505",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "kramer-vs-kramer-1979",
@@ -2292,7 +3429,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/b/b0/Oscar_posters_79.jpg",
     "poster_file": "Oscar_posters_79.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Oscar_posters_79.jpg",
-    "poster": "films/posters/kramer-vs-kramer-1979.jpg"
+    "poster": "films/posters/kramer-vs-kramer-1979.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389334030",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-elephant-man-1980",
@@ -2309,7 +3454,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/2/27/TheElephantManposter.jpg",
     "poster_file": "TheElephantManposter.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:TheElephantManposter.jpg",
-    "poster": "films/posters/the-elephant-man-1980.jpg"
+    "poster": "films/posters/the-elephant-man-1980.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1381585783",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-empire-strikes-back-1980",
@@ -2326,7 +3480,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/3/3f/The_Empire_Strikes_Back_%281980_film%29.jpg",
     "poster_file": "The_Empire_Strikes_Back_(1980_film).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Empire_Strikes_Back_(1980_film).jpg",
-    "poster": "films/posters/the-empire-strikes-back-1980.jpg"
+    "poster": "films/posters/the-empire-strikes-back-1980.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390417732",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "raging-bull-1980",
@@ -2343,7 +3505,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/5/5f/Raging_Bull_poster.jpg",
     "poster_file": "Raging_Bull_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Raging_Bull_poster.jpg",
-    "poster": "films/posters/raging-bull-1980.jpg"
+    "poster": "films/posters/raging-bull-1980.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389129421",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "kagemusha-1980",
@@ -2360,7 +3530,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/5/50/Kagemusha_poster.jpg",
     "poster_file": "Kagemusha_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Kagemusha_poster.jpg",
-    "poster": "films/posters/kagemusha-1980.jpg"
+    "poster": "films/posters/kagemusha-1980.jpg",
+    "countries": [
+      "Japan"
+    ],
+    "primary_languages": [
+      "Japanese"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1379329144",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "ordinary-people-1980",
@@ -2377,7 +3555,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/8/88/OrdinaryPeople.jpg",
     "poster_file": "OrdinaryPeople.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:OrdinaryPeople.jpg",
-    "poster": "films/posters/ordinary-people-1980.jpg"
+    "poster": "films/posters/ordinary-people-1980.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1379805037",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "das-boot-1981",
@@ -2394,7 +3580,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/a/a3/Das_boot_ver1.jpg",
     "poster_file": "Das_boot_ver1.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Das_boot_ver1.jpg",
-    "poster": "films/posters/das-boot-1981.jpg"
+    "poster": "films/posters/das-boot-1981.jpg",
+    "countries": [
+      "West Germany"
+    ],
+    "primary_languages": [
+      "German"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389573664",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "chariots-of-fire-1981",
@@ -2411,7 +3605,16 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b5/Chariots_of_fire.jpg/330px-Chariots_of_fire.jpg",
     "poster_file": "Chariots_of_fire.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Chariots_of_fire.jpg",
-    "poster": "films/posters/chariots-of-fire-1981.jpg"
+    "poster": "films/posters/chariots-of-fire-1981.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388829999",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "reds-1981",
@@ -2428,7 +3631,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/2/26/Redsposter.jpg",
     "poster_file": "Redsposter.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Redsposter.jpg",
-    "poster": "films/posters/reds-1981.jpg"
+    "poster": "films/posters/reds-1981.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1378978476",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "raiders-of-the-lost-ark-1981",
@@ -2445,7 +3656,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/4/4c/Raiders_of_the_Lost_Ark.jpg",
     "poster_file": "Raiders_of_the_Lost_Ark.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Raiders_of_the_Lost_Ark.jpg",
-    "poster": "films/posters/raiders-of-the-lost-ark-1981.jpg"
+    "poster": "films/posters/raiders-of-the-lost-ark-1981.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389797532",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "my-dinner-with-andre-1981",
@@ -2462,7 +3681,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/a/a5/My_Dinner_with_Andre_1981_film_theatrical_release_poster.jpg",
     "poster_file": "My_Dinner_with_Andre_1981_film_theatrical_release_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:My_Dinner_with_Andre_1981_film_theatrical_release_poster.jpg",
-    "poster": "films/posters/my-dinner-with-andre-1981.jpg"
+    "poster": "films/posters/my-dinner-with-andre-1981.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390256744",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "gandhi-1982",
@@ -2479,7 +3706,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/1/10/Gandhi-poster.png",
     "poster_file": "Gandhi-poster.png",
     "poster_source": "https://en.wikipedia.org/wiki/File:Gandhi-poster.png",
-    "poster": "films/posters/gandhi-1982.png"
+    "poster": "films/posters/gandhi-1982.png",
+    "countries": [
+      "United Kingdom",
+      "India"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389352634",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "blade-runner-1982",
@@ -2496,7 +3732,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/9/9f/Blade_Runner_%281982_poster%29.png",
     "poster_file": "Blade_Runner_(1982_poster).png",
     "poster_source": "https://en.wikipedia.org/wiki/File:Blade_Runner_(1982_poster).png",
-    "poster": "films/posters/blade-runner-1982.png"
+    "poster": "films/posters/blade-runner-1982.png",
+    "countries": [
+      "United States",
+      "Hong Kong"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389554438",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "fanny-and-alexander-1982",
@@ -2513,7 +3758,17 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/5/56/Fanny%26Alexander.jpg",
     "poster_file": "Fanny&Alexander.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Fanny%26Alexander.jpg",
-    "poster": "films/posters/fanny-and-alexander-1982.jpg"
+    "poster": "films/posters/fanny-and-alexander-1982.jpg",
+    "countries": [
+      "Sweden",
+      "France",
+      "West Germany"
+    ],
+    "primary_languages": [
+      "Swedish"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390053852",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "star-trek-ii-the-wrath-of-khan-1982",
@@ -2530,7 +3785,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/9/9a/Star_Trek_II_The_Wrath_of_Khan.png",
     "poster_file": "Star_Trek_II_The_Wrath_of_Khan.png",
     "poster_source": "https://en.wikipedia.org/wiki/File:Star_Trek_II_The_Wrath_of_Khan.png",
-    "poster": "films/posters/star-trek-ii-the-wrath-of-khan-1982.png"
+    "poster": "films/posters/star-trek-ii-the-wrath-of-khan-1982.png",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388483552",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-verdict-1982",
@@ -2547,7 +3810,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/e/ea/Verdict1.jpg",
     "poster_file": "Verdict1.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Verdict1.jpg",
-    "poster": "films/posters/the-verdict-1982.jpg"
+    "poster": "films/posters/the-verdict-1982.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1383819902",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-right-stuff-1983",
@@ -2564,7 +3835,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/d/d4/Right_stuff_ver1.jpg",
     "poster_file": "Right_stuff_ver1.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Right_stuff_ver1.jpg",
-    "poster": "films/posters/the-right-stuff-1983.jpg"
+    "poster": "films/posters/the-right-stuff-1983.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388238142",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "wargames-1983",
@@ -2581,7 +3860,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/2/29/Wargames.jpg",
     "poster_file": "Wargames.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Wargames.jpg",
-    "poster": "films/posters/wargames-1983.jpg"
+    "poster": "films/posters/wargames-1983.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387507449",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "local-hero-1983",
@@ -2598,7 +3885,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/6/6a/Local_Hero_Poster.jpg",
     "poster_file": "Local_Hero_Poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Local_Hero_Poster.jpg",
-    "poster": "films/posters/local-hero-1983.jpg"
+    "poster": "films/posters/local-hero-1983.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388200508",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-dresser-1983",
@@ -2615,7 +3910,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/4/47/The_Dresser_%28movie_poster%29.jpg",
     "poster_file": "The_Dresser_(movie_poster).jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Dresser_(movie_poster).jpg",
-    "poster": "films/posters/the-dresser-1983.jpg"
+    "poster": "films/posters/the-dresser-1983.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1378113214",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "return-of-the-jedi-1983",
@@ -2632,7 +3935,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/b/b2/ReturnOfTheJediPoster1983.jpg",
     "poster_file": "ReturnOfTheJediPoster1983.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:ReturnOfTheJediPoster1983.jpg",
-    "poster": "films/posters/return-of-the-jedi-1983.jpg"
+    "poster": "films/posters/return-of-the-jedi-1983.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390417768",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "amadeus-1984",
@@ -2649,7 +3960,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/2/2f/Amadeusmov.jpg",
     "poster_file": "Amadeusmov.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Amadeusmov.jpg",
-    "poster": "films/posters/amadeus-1984.jpg"
+    "poster": "films/posters/amadeus-1984.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389862847",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "once-upon-a-time-in-america-1984",
@@ -2666,7 +3985,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/c/c2/Once_Upon_a_Time_in_America.png",
     "poster_file": "Once_Upon_a_Time_in_America.png",
     "poster_source": "https://en.wikipedia.org/wiki/File:Once_Upon_a_Time_in_America.png",
-    "poster": "films/posters/once-upon-a-time-in-america-1984.png"
+    "poster": "films/posters/once-upon-a-time-in-america-1984.png",
+    "countries": [
+      "Italy",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1390419406",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "the-killing-fields-1984",
@@ -2683,7 +4011,19 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/3/32/The_Killing_Fields_film.jpg",
     "poster_file": "The_Killing_Fields_film.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:The_Killing_Fields_film.jpg",
-    "poster": "films/posters/the-killing-fields-1984.jpg"
+    "poster": "films/posters/the-killing-fields-1984.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English",
+      "Khmer"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387526697",
+    "origin_checked": "2026-12-09",
+    "origin_additional_sources": [
+      "https://cambodia-cfc.org/movies/the-killing-fields-1984/"
+    ]
   },
   {
     "id": "nineteen-eighty-four-1984",
@@ -2700,7 +4040,15 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c4/Nineteen_Eighty_Four.jpg/330px-Nineteen_Eighty_Four.jpg",
     "poster_file": "Nineteen_Eighty_Four.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Nineteen_Eighty_Four.jpg",
-    "poster": "films/posters/nineteen-eighty-four-1984.jpg"
+    "poster": "films/posters/nineteen-eighty-four-1984.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389270069",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "a-passage-to-india-1984",
@@ -2717,7 +4065,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/2/20/PassageToIndiaPoster.jpg",
     "poster_file": "PassageToIndiaPoster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:PassageToIndiaPoster.jpg",
-    "poster": "films/posters/a-passage-to-india-1984.jpg"
+    "poster": "films/posters/a-passage-to-india-1984.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388933725",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "ran-1985",
@@ -2734,7 +4091,16 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/f/f2/Kuroran.jpg",
     "poster_file": "Kuroran.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Kuroran.jpg",
-    "poster": "films/posters/ran-1985.jpg"
+    "poster": "films/posters/ran-1985.jpg",
+    "countries": [
+      "Japan",
+      "France"
+    ],
+    "primary_languages": [
+      "Japanese"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1383337893",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "brazil-1985",
@@ -2751,7 +4117,16 @@
     "poster_remote": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e9/Brazil_%281985_film%29_poster.jpg/330px-Brazil_%281985_film%29_poster.jpg",
     "poster_file": "Brazil_(1985_film)_poster.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Brazil_(1985_film)_poster.jpg",
-    "poster": "films/posters/brazil-1985.jpg"
+    "poster": "films/posters/brazil-1985.jpg",
+    "countries": [
+      "United Kingdom",
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1387048408",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "shoah-1985",
@@ -2768,7 +4143,20 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/8/84/Shoah_poster_1985_US.jpg",
     "poster_file": "Shoah_poster_1985_US.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Shoah_poster_1985_US.jpg",
-    "poster": "films/posters/shoah-1985.jpg"
+    "poster": "films/posters/shoah-1985.jpg",
+    "countries": [
+      "France"
+    ],
+    "primary_languages": [
+      "English",
+      "French",
+      "German",
+      "Hebrew",
+      "Polish",
+      "Yiddish"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1389964362",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "a-room-with-a-view-1985",
@@ -2785,7 +4173,15 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/9/91/Room_with_a_View.jpg",
     "poster_file": "Room_with_a_View.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Room_with_a_View.jpg",
-    "poster": "films/posters/a-room-with-a-view-1985.jpg"
+    "poster": "films/posters/a-room-with-a-view-1985.jpg",
+    "countries": [
+      "United Kingdom"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388492124",
+    "origin_checked": "2026-12-09"
   },
   {
     "id": "back-to-the-future-1985",
@@ -2802,6 +4198,14 @@
     "poster_remote": "https://upload.wikimedia.org/wikipedia/en/d/d2/Back_to_the_Future.jpg",
     "poster_file": "Back_to_the_Future.jpg",
     "poster_source": "https://en.wikipedia.org/wiki/File:Back_to_the_Future.jpg",
-    "poster": "films/posters/back-to-the-future-1985.jpg"
+    "poster": "films/posters/back-to-the-future-1985.jpg",
+    "countries": [
+      "United States"
+    ],
+    "primary_languages": [
+      "English"
+    ],
+    "origin_source": "https://en.wikipedia.org/w/index.php?oldid=1388645042",
+    "origin_checked": "2026-12-09"
   }
 ]

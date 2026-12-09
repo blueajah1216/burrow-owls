@@ -8,8 +8,10 @@ for the user's standing direction and public music paths.
 
 `https://thegreatgallery.art/films` presents all 165 films from Richard's
 1955–1985 guide, preserving its notes, approximate runtimes, three era chapters,
-and 33 original gold-marked recommendations. Search matches titles, genres,
-years and notes; era, genre and recommendation/watched filters combine. Year
+and 33 original gold-marked recommendations. Each film lists its production
+country or countries and primary original-release language or languages. Search
+matches titles, genres, years, countries, languages and notes; era, genre and
+recommendation/watched filters combine. Year
 and film anchors support direct links. The watched checklist is stored only in
 this browser (`gg-cinema-watched-v1`), separately from Gallery account saves.
 The full chronological guide and year links also work without JavaScript.
@@ -22,6 +24,11 @@ The full chronological guide and year links also work without JavaScript.
   PyMuPDF at build time only; preserves existing poster metadata.
 - `films_build/fetch_posters.py --download`: optional Wikipedia/Wikimedia poster
   refresh with paced requests, on-disk caching, and a hard stop on 403/429.
+- `films_build/research_metadata.py`: fetches the matched film pages' country and
+  language infobox fields into a temporary source report. `apply_metadata.py`
+  applies reviewed primary-language decisions, preserves co-production and
+  historical country names, and stores a source revision and review date per
+  film. These are build-time tools; the page makes no external metadata requests.
 - `node films_build/verify_browser.cjs`: checks the real Gallery Host middleware,
   poster decoding, filters, checklist persistence, anchors, no-JS browsing and
   responsive layouts. Use a disposable local Flask server on port 5059 with
