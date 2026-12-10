@@ -4,6 +4,10 @@ This repository serves `https://thegreatgallery.art`. The Burrow Owls website is
 being retired; all new work belongs on the gallery domain. See [PROJECT_MEMORY.md](PROJECT_MEMORY.md)
 for the user's standing direction and public music paths.
 
+`/about` introduces Richard Phillips in Seattle, Washington, explains the free
+Gallery, and links to account creation and his email for ideas and feature
+requests. It is linked from every collection's navigation.
+
 ## Films — Richard's Classic Cinema Guide
 
 `https://thegreatgallery.art/films` presents all 165 films from Richard's

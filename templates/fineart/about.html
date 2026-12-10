@@ -1,0 +1,39 @@
+{% extends "fineart/base.html" %}
+{% block title %}About · The Great Gallery{% endblock %}
+{% block desc %}Meet Richard Phillips, the art lover in Seattle, Washington who created The Great Gallery: a free place to discover and organize great art.{% endblock %}
+{% block head %}
+  <link rel="canonical" href="https://thegreatgallery.art/about">
+  <link rel="stylesheet" href="{{ url_for('static', filename='fineart/about.css') }}?v=1">
+{% endblock %}
+{% block body %}
+<main class="about-page" id="main">
+  <article aria-labelledby="about-title">
+    <header class="about-heading">
+      <p class="eyebrow">About The Great Gallery</p>
+      <h1 id="about-title">A place for<br><em>great art.</em></h1>
+      <p class="about-byline">Created by Richard Phillips in Seattle, Washington.</p>
+    </header>
+    <div class="about-story">
+      <p>I’m an art lover who wanted a place to discover and organize great art. I couldn’t find quite what I had in mind online, so I built The Great Gallery.</p>
+      <p>Here you can explore paintings, photography, music, and film, and spend a little more time with the things you love. Everything on the website is free. Create an account, make yourself at home, and enjoy!</p>
+    </div>
+    <div class="about-actions">
+      {% if fa_current %}
+      <a class="btn gold" href="{{ url_for('fineart_auth.my_gallery') }}">Open my gallery</a>
+      {% else %}
+      <a class="btn gold" href="{{ url_for('fineart_auth.signup') }}">Create your gallery</a>
+      {% endif %}
+      <a class="about-explore" href="{{ url_for('fineart.index') }}#browse">Explore the collection</a>
+    </div>
+    <section class="about-contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Ideas are welcome.</h2>
+      <p>Have a feature request or an idea for the site? I’d love to hear from you.</p>
+      <a class="about-email" href="mailto:raphillips@protonmail.com">raphillips@protonmail.com</a>
+      <p class="about-signature">Richard</p>
+    </section>
+  </article>
+</main>
+{% endblock %}
+{% block footer %}
+  <p><strong><a href="{{ url_for('fineart.index') }}">The Great Gallery</a></strong> · Free to explore. Made for the love of art.</p>
+{% endblock %}

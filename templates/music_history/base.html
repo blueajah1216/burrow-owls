@@ -23,6 +23,7 @@
       <a href="{{ url_for('music.great_works') }}" {% if request.endpoint in ('music.great_works', 'music.great_work', 'music.great_works_about') %}aria-current="page"{% endif %}>Great Works</a>
       <a href="{{ url_for('choir.index') }}">Practice</a>
       <a href="{{ url_for('films.index') }}">Films</a>
+      <a href="{{ url_for('fineart.about') }}">About</a>
     </nav>
     {% include 'shared/gallery_account.html' %}
   </header>

@@ -206,6 +206,11 @@ def index():
                            styles=[c for c in cols if c["group"] == "styles"])
 
 
+@bp.route("/about", strict_slashes=False)
+def about():
+    return render_template("fineart/about.html")
+
+
 @bp.route("/data.json")
 def data_json():
     data = load()

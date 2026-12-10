@@ -15,6 +15,7 @@
 <script>var FA_BASE="{{ fa_base }}";</script>
 {% include 'shared/analytics.html' %}
   <link rel="stylesheet" href="{{ url_for('static', filename='gallery/gallery.css') }}?v=1">
+  {% block head %}{% endblock %}
 </head>
 <body>
 <div class="sky" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -40,14 +41,17 @@
     <a href="{{ url_for('photo.index') }}">📷 Photography</a>
     <a href="{{ url_for('films.index') }}">🎞️ Films</a>
     <a href="{{ url_for('music.music_index') }}">🎵 Music</a>
+    <a href="{{ url_for('fineart.about') }}"{% if request.endpoint == 'fineart.about' %} aria-current="page"{% endif %}>ℹ️ About</a>
     <a href="{{ url_for('fineart.random_painting') }}" class="pill">🎲 Surprise me</a>
   </nav>
   {% include 'shared/gallery_account.html' %}
 </header>
 {% block body %}{% endblock %}
 <footer class="foot">
+  {% block footer %}
   <p><strong>The Great Gallery</strong> · Every painting here is in the public domain. Images come from <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a>; each painting links to its source page.</p>
   <p class="fine">Descriptions are written for curious kids. Some details of art history are debated — when in doubt, ask a librarian or a museum.</p>
+  {% endblock %}
 </footer>
 <script>window.FA_USER={{ 'true' if fa_current else 'false' }};window.FA_CSRF="{{ fa_csrf() if fa_current else '' }}";</script>
 
