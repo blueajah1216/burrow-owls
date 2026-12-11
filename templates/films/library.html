@@ -1,4 +1,7 @@
 {% extends 'films/base.html' %}
+{% from 'shared/gallery_save.html' import save_button with context %}
+{% block title %}{{ selected_film.title ~ ' · ' if selected_film else '' }}Great Films · The Great Gallery{% endblock %}
+{% block canonical %}{{ '/film/p/' ~ selected_film.id if selected_film else '/film' }}{% endblock %}
 {% block content %}
 {% if not filtered and page == 1 %}
 <section class="hero library-hero" aria-labelledby="film-title">
@@ -14,7 +17,7 @@
 </div></section>
 {% endif %}
 <section class="film-library" id="library" aria-labelledby="library-title">
-  <div class="collection-heading"><div><p class="eyebrow">Make a discovery</p><h2 id="library-title">{% if filters.award %}{{ award_name }} <em>winners.</em>{% else %}Find your next <em>great film.</em>{% endif %}</h2></div><a class="richard-link" href="{{ url_for('films.richard') }}">Richard’s personal guide · 165 classics</a></div>
+  <div class="collection-heading"><div><p class="eyebrow">Make a discovery</p><h2 id="library-title">{% if selected_film %}{{ selected_film.title }}{% elif filters.award %}{{ award_name }} <em>winners.</em>{% else %}Find your next <em>great film.</em>{% endif %}</h2></div><a class="richard-link" href="{{ url_for('films.richard') }}">Richard’s personal guide · 165 classics</a></div>
   <form class="library-filters" method="get" action="{{ url_for('films.index') }}#library" role="search">
     <div class="library-search"><label for="q">Search the library</label><div><input id="q" name="q" type="search" maxlength="150" value="{{ filters.q }}" placeholder="Film title, Oscar-winning actor, country…"><button class="button" type="submit">Find films</button></div></div>
     <details class="library-filter-details" open><summary>Filter by genre, language, years &amp; Oscars</summary>
@@ -49,6 +52,7 @@
           <details class="film-awards"><summary>{{ film.awards|length }} Oscar {{ 'win' if film.awards|length == 1 else 'wins' }}</summary><ul>{% for award in film.awards %}<li><a href="https://www.oscars.org/oscars/ceremonies/{{ award.year }}" target="_blank" rel="noopener">{{ award.year }} · {{ award.label }}</a>{% if award.recipient %}<span>{{ award.recipient|replace('|', ', ') }}</span>{% endif %}</li>{% endfor %}</ul></details>
         {% endif %}
         <div class="library-card-links"><a href="{{ film.source }}" target="_blank" rel="noopener">Film details &amp; source</a>{% if film.richard_id %}<a href="{{ url_for('films.richard') }}#{{ film.richard_id }}">In Richard’s guide</a>{% endif %}</div>
+        {{ save_button('film', film.id, compact=true) }}
       </div>
     </article>
     {% else %}<div class="empty-state"><h3>A different way in?</h3><p>Try a shorter title or widen the release and Oscar ceremony years.</p><a class="button" href="{{ url_for('films.index') }}#library">Browse all films</a></div>{% endfor %}

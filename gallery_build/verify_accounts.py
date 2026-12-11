@@ -12,6 +12,7 @@ from bs4 import BeautifulSoup
 from app import app, db
 import fineart
 import photography
+import films
 import fineart_auth as auth
 
 HOST='https://thegreatgallery.art'
@@ -26,6 +27,7 @@ class GalleryChecks(unittest.TestCase):
         while photography.load()['by_id'][cls.photo].get('n'):
             cls.photo=next(p['id'] for p in photography.load()['by_id'].values() if not p.get('n'))
         cls.music='bach-1'
+        cls.film=films.load_library()['by_richard']['east-of-eden-1955']['id']
         cls.patcher=patch('app.get_site_visits',return_value=0);cls.patcher.start()
     @classmethod
     def tearDownClass(cls):cls.patcher.stop()
@@ -63,7 +65,7 @@ class GalleryChecks(unittest.TestCase):
         legacy=self.post('/api/favorites',json={'add':[self.painting]})
         self.assertEqual(legacy.json['ids'],[self.painting])
         data=self.add(photo=[self.photo],music=[self.music,'practice:hava-nagila'])
-        self.assertEqual(data['counts'],dict(painting=1,photo=1,music=2))
+        self.assertEqual(data['counts'],dict(painting=1,photo=1,music=2,film=0))
         self.assertEqual(self.get('/api/favorites').json['ids'],[self.painting])
         page=self.get('/my-gallery');self.assertEqual(page.status_code,200)
         soup=BeautifulSoup(page.data,'html.parser')
@@ -77,12 +79,47 @@ class GalleryChecks(unittest.TestCase):
         self.signup();self.add(painting=[self.painting,self.painting],photo=[self.photo],music=[self.music])
         self.add(painting=[self.painting],photo=[self.photo])
         data=self.post('/api/gallery',json={'remove':{'photo':[self.photo],'painting':[self.painting]}}).json
-        self.assertEqual(data['counts'],dict(painting=0,photo=0,music=1))
+        self.assertEqual(data['counts'],dict(painting=0,photo=0,music=1,film=0))
         self.assertEqual(self.get('/api/gallery').json,data)
+    def test_film_saves_share_identity_across_library_and_richard(self):
+        self.signup()
+        result=self.add(film=[self.film,self.film],painting=[self.painting],photo=[self.photo],music=[self.music])
+        self.assertEqual(result['counts'],dict(painting=1,photo=1,music=1,film=1))
+        personal=BeautifulSoup(self.get('/film/richard').data,'html.parser')
+        button=personal.select_one(f'#east-of-eden-1955 [data-gallery-id="{self.film}"]')
+        self.assertEqual(button['aria-pressed'],'true')
+        page=BeautifulSoup(self.get('/my-gallery?kind=film&q=Eden').data,'html.parser')
+        self.assertEqual(len(page.select('.gg-item')),1)
+        self.assertIn('East of Eden',page.select_one('.gg-item h2').get_text())
+        self.assertIn('1955',page.select_one('.gg-item').get_text())
+        self.assertEqual(page.select_one('.gg-item img')['src'],films.load_library()['by_id'][self.film]['poster'])
+        link=page.select_one('.gg-item-art')['href']
+        self.assertEqual(link,f'/film/p/{self.film}#{self.film}')
+        detail=BeautifulSoup(self.get(link).data,'html.parser')
+        self.assertEqual(len(detail.select('.library-card')),1)
+        self.assertEqual(detail.select_one('link[rel=canonical]')['href'],HOST+f'/film/p/{self.film}')
+        self.assertEqual(detail.select_one(f'[data-gallery-id="{self.film}"]')['aria-pressed'],'true')
+        self.assertEqual(self.get('/film/p/not-a-film').status_code,404)
+    def test_film_form_fallback_validation_and_account_isolation(self):
+        self.assertEqual(self.get('/api/gallery').status_code,401)
+        self.signup()
+        response=self.post('/gallery/save',dict(kind='film',id=self.film,action='add',next=f'/film/p/{self.film}'))
+        self.assertEqual(response.status_code,303)
+        self.assertEqual(response.location,f'/film/p/{self.film}')
+        self.assertEqual(self.add(film=[self.film,'not-a-film'])['counts']['film'],1)
+        self.assertEqual(self.post('/gallery/save',dict(kind='film',id='not-a-film',action='add')).status_code,404)
+        self.assertEqual(self.post('/api/gallery',json={'add':{'film':[self.film]}},csrf=False).status_code,400)
+        second=app.test_client();self.signup('another',second)
+        self.post('/api/gallery',json={'remove':{'film':[self.film]}},client=second)
+        self.assertEqual(self.get('/api/gallery',second).json['counts']['film'],0)
+        self.assertEqual(self.get('/api/gallery').json['counts']['film'],1)
+        self.post('/gallery/save',dict(kind='film',id=self.film,action='remove',next='/my-gallery?kind=film'))
+        self.assertEqual(self.get('/api/gallery').json['counts']['film'],0)
+        self.assertFalse(BeautifulSoup(self.get('/my-gallery?kind=film').data,'html.parser').select('.gg-item'))
     def test_accounts_are_isolated(self):
         self.signup();self.add(photo=[self.photo],painting=[self.painting])
         second=app.test_client();self.signup('another',second)
-        self.assertEqual(self.get('/api/gallery',second).json['counts'],dict(painting=0,photo=0,music=0))
+        self.assertEqual(self.get('/api/gallery',second).json['counts'],dict(painting=0,photo=0,music=0,film=0))
         self.post('/api/gallery',json={'remove':{'painting':[self.painting]}},client=second)
         self.assertEqual(self.get('/api/gallery').json['counts']['painting'],1)
     def test_csrf_auth_and_validation(self):
@@ -92,9 +129,9 @@ class GalleryChecks(unittest.TestCase):
         self.assertEqual(self.post('/api/gallery',json={'add':{'photo':[self.photo]}},csrf=False).status_code,400)
         for payload in [[],{'add':[]},{'add':{'unknown':[]}},{'add':{'photo':'bad'}},{'remove':{'photo':[{}]} }]:
             self.assertEqual(self.post('/api/gallery',json=payload).status_code,400,payload)
-        self.assertEqual(self.add(photo=['not-real'],music=['not-real'])['counts'],dict(painting=0,photo=0,music=0))
+        self.assertEqual(self.add(photo=['not-real'],music=['not-real'])['counts'],dict(painting=0,photo=0,music=0,film=0))
     def test_public_profiles_only_share_paintings(self):
-        self.signup();self.add(painting=[self.painting],photo=[self.photo],music=[self.music])
+        self.signup();self.add(painting=[self.painting],photo=[self.photo],music=[self.music],film=[self.film])
         with app.app_context():uid=auth.User.query.first().id
         viewer=app.test_client()
         self.assertEqual(self.get(f'/lovers/{uid}',viewer).status_code,404)
@@ -103,9 +140,10 @@ class GalleryChecks(unittest.TestCase):
         self.assertEqual(public.status_code,200)
         self.assertNotIn(f'/photography/p/{self.photo}'.encode(),public.data)
         self.assertNotIn(f'/music/history/pieces/{self.music}'.encode(),public.data)
+        self.assertNotIn(f'/film/p/{self.film}'.encode(),public.data)
     def test_music_photo_and_painting_headers_recognize_login(self):
         self.signup()
-        for path in ['/','/photography/','/music','/music/concerts','/music/history','/music/practice']:
+        for path in ['/','/photography/','/music','/music/concerts','/music/history','/music/practice','/film','/film/richard']:
             response=self.get(path);self.assertEqual(response.status_code,200,path)
             soup=BeautifulSoup(response.data,'html.parser')
             self.assertTrue(soup.select_one('.gg-account-links a[href="/my-gallery"]'),path)
@@ -197,7 +235,7 @@ class GalleryChecks(unittest.TestCase):
         self.assertEqual(login.status_code,302)
         self.assertEqual(self.get('/api/gallery').json['counts']['photo'],1)
     def test_delete_cascades_to_all_saved_data(self):
-        self.signup();self.add(painting=[self.painting],photo=[self.photo],music=[self.music]);self.post('/account/public',dict(public='1'))
+        self.signup();self.add(painting=[self.painting],photo=[self.photo],music=[self.music],film=[self.film]);self.post('/account/public',dict(public='1'))
         self.assertEqual(self.post('/account/delete').status_code,302)
         with app.app_context():
             for model in [auth.User,auth.Favorite,auth.SavedItem,auth.Profile]:self.assertEqual(model.query.count(),0)

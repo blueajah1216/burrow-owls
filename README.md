@@ -16,6 +16,11 @@ competitive Oscar-winning features, Richard's 165 classics, audience favourites
 ranked by a vote-weighted TMDB score, and a reserved world-cinema selection.
 Every record has a poster, year, runtime, genres and original language; audience
 scores and vote counts are shown where present. Countries are also displayed.
+Each film has an “Add to my gallery” control in the library and Richard's guide.
+Both use one canonical film ID, so a movie is saved only once. Saved poster cards
+appear under Films in `/my-gallery` and link to `/film/p/<film_id>`; guest picks
+transfer on sign-up/login using the existing account system. Richard's watched
+checklist remains separate from gallery saves.
 
 Search matches titles, original titles, languages, countries, genres and Oscar
 recipients. Combine release years, genre, language, audience score, Oscar
@@ -288,24 +293,35 @@ A standalone-styled (blue + gold) gallery of ~1,350 famous public-domain paintin
 ### Create your gallery — shared accounts
 
 `fineart_auth.py` provides one username/password account across paintings, photography,
-and music. Prominent “Create your gallery” / “My gallery” controls appear throughout
+music, and films. Prominent “Create your gallery” / “My gallery” controls appear throughout
 the site. `/signup`, `/login`, `/account`, and `/my-gallery` are the public gallery-domain
 paths. The private collection combines paintings, photographs, music-history works,
-and practice songs, with type filters, search, and pagination. Account settings include
+practice songs, and films, with type filters, search, and pagination. Account settings include
 display name, password changes, painting-profile privacy, logout, and account deletion.
 
 `db.create_all()` creates `fa_users`, the original `fa_favorites` painting table,
-`fa_profiles`, and additive `fa_saved_items` for photography and music. Existing accounts,
+`fa_profiles`, and additive `fa_saved_items` for photography, music, and films. Films
+use the existing string-valued kind column and require no schema migration. Existing accounts,
 passwords, and painting favorites remain valid. Existing opt-in Art Lovers pages continue
-to publish paintings only; photo and music saves stay private. Authenticated HTML and
+to publish paintings only; photo, music, and film saves stay private. Authenticated HTML and
 favorites APIs are private/no-store; account pages are excluded from analytics and indexing.
 
 `static/gallery/gallery.js` manages browser favorites and account syncing. Guest picks
 made with the new UI transfer on login/signup; older browser-only favorites get an explicit
 import prompt in My gallery/account settings. Account-owned caches are replaced by server
 state on navigation, so removals on another device are preserved. Logging out clears all
-three browser caches. The legacy painting API remains compatible. Save forms also work
+four browser caches. The legacy painting API remains compatible. Save forms also work
 without JavaScript when logged in.
+
+`node gallery_build/verify_film_saves.cjs` checks film saves against a disposable
+local Flask server on port 5059 with the real Gallery Host header: guest import,
+shared library/guide identity, Films filtering/search, cross-device removal,
+error/retry, no-JS forms, logout/account isolation, and responsive screenshots.
+Use a temporary file-backed SQLite URL for this browser session (for example,
+`DATABASE_URL=sqlite:////private/tmp/gallery-film-saves-browser.sqlite`), with
+`MUSIC_AUTOREFRESH=0` and a local `SECRET_KEY`. Chrome resolves the Gallery hostname
+to loopback for the test, including redirects. The file-backed database survives
+connection recycling during longer manual reviews; no live account data is used.
 
 QA: `.venv/bin/python gallery_build/verify_accounts.py` uses an isolated in-memory
 database. `node gallery_build/verify_browser.cjs` exercises guest saving, signup/import,

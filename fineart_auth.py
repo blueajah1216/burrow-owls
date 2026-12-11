@@ -1,6 +1,6 @@
 """
-Create your gallery: one username/password account for paintings, photography,
-and music. Original painting favorites and public painting profiles are preserved.
+Create your gallery: one account for paintings, photography, music, and films.
+Original painting favorites and public painting profiles are preserved.
 
 Wired up from app.py with `init_auth(app, db)`; call it before db.create_all().
 
@@ -32,7 +32,7 @@ bp = Blueprint("fineart_auth", __name__, url_prefix="/fineart")
 USERNAME_RE = re.compile(r"^[a-z0-9_]{3,24}$")
 MAX_FAVS = 3000
 MAX_GALLERY = 6000
-KINDS = ("painting", "photo", "music")
+KINDS = ("painting", "photo", "music", "film")
 # pbkdf2 works on every Python build (scrypt is missing on some).
 def hash_pw(pw):
     return generate_password_hash(pw, method="pbkdf2:sha256:600000")
@@ -159,7 +159,7 @@ def init_auth(app, db):
         public = db.Column(db.Boolean, nullable=False, default=False)
 
     class _SavedItem(db.Model):
-        """Photo and music saves; the original painting table stays intact."""
+        """Photo, music and film saves; the original painting table stays intact."""
         __tablename__ = "fa_saved_items"
         id = db.Column(db.Integer, primary_key=True)
         user_id = db.Column(db.Integer, db.ForeignKey("fa_users.id"), nullable=False, index=True)
@@ -390,6 +390,7 @@ def gallery_catalog():
         import photography
         from music_history import load_history
         from music_works import load_works
+        from films import load_library
         history, composers, eras = load_history()
         practice_path = Path(__file__).parent / "data" / "choir" / "library.json"
         g.gallery_catalog = {
@@ -398,6 +399,7 @@ def gallery_catalog():
             "music": ({w["id"]: w for w in history["works"]}
                       | _practice_catalog(practice_path.stat().st_mtime)
                       | {"work:" + w["id"]: w for w in load_works()["works"]}),
+            "film": load_library()['by_id'],
         }
     return g.gallery_catalog
 
@@ -417,6 +419,11 @@ def _gallery_item(kind, item_id):
                     href=public_url("fineart.painting" if kind == "painting" else "photo.photo", pid=item_id))
         if not base["mature"]:
             base["thumbnail"] = fineart.img_url(item, 500) if kind == "painting" else item["th"]
+    elif kind == "film":
+        base.update(title=item['title'], label='Film', thumbnail=item['poster'],
+                    creator=' · '.join([', '.join(item['languages']), ', '.join(item['genres'])]),
+                    date=f"{item['year']} · {item['runtime']} min",
+                    href=public_url('films.index', film_id=item_id) + '#' + item_id)
     elif item_id.startswith("practice:"):
         base.update(title=item["title"], creator=item.get("origin") or item["category"], label="Practice song",
                     href=public_url("choir.index", song=item["id"]), date="Four-part singing")
@@ -474,7 +481,7 @@ def _parse_changes(body):
     for action in ("add", "remove"):
         values = body.get(action, {})
         if not isinstance(values, dict) or any(kind not in KINDS for kind in values):
-            abort(400, "Choose paintings, photography, or music.")
+            abort(400, "Choose paintings, photography, music, or films.")
         result = {}
         for kind, ids in values.items():
             if not isinstance(ids, list) or len(ids) > MAX_FAVS or any(not isinstance(i, str) or len(i) > 120 for i in ids):

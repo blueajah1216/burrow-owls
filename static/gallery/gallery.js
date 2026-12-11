@@ -4,7 +4,7 @@
   const node = document.getElementById('gallery-config');
   if (!node) return;
   const config = JSON.parse(node.textContent);
-  const keys = {painting:'fa_favs', photo:'ph_favs', music:'mu_favs'};
+  const keys = {painting:'fa_favs', photo:'ph_favs', music:'mu_favs', film:'film_favs'};
   const kinds = Object.keys(keys);
   const ownerKey = 'gg_favorites_owner';
   const pendingKey = 'gg_pending_import';
@@ -173,7 +173,7 @@
       for (const key of [...Object.values(keys),ownerKey,pendingKey]) remove(key);
     }
     if (event.target.matches('[data-gallery-delete]')) {
-      if (!confirm('Delete your account and all saved paintings, photographs, and music? This cannot be undone.')) {event.preventDefault(); return;}
+      if (!confirm('Delete your account and all saved paintings, photographs, music, and films? This cannot be undone.')) {event.preventDefault(); return;}
       for (const key of [...Object.values(keys),ownerKey,pendingKey]) remove(key);
     }
   });

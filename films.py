@@ -6,7 +6,7 @@ from datetime import date
 from functools import lru_cache
 from pathlib import Path
 
-from flask import Blueprint, redirect, render_template, request, url_for
+from flask import Blueprint, abort, redirect, render_template, request, url_for
 
 bp = Blueprint("films", __name__)
 
@@ -34,7 +34,8 @@ def legacy():
 
 @bp.route("/film/richard", strict_slashes=False)
 def richard():
-    films = load_films()
+    library = load_library()
+    films = [dict(film, gallery_id=library['by_richard'][film['id']]['id']) for film in load_films()]
     by_id = {f["id"]: f for f in films}
     return render_template(
         "films/index.html", films=films, eras=ERAS,
@@ -55,6 +56,8 @@ def load_library():
         film['search'] = search_text(' '.join([film['title'], film['original_title'], str(film['year']),
             *film['genres'], *film['languages'], *film['countries'],
             *[a['recipient'] for a in film['awards']]]))
+    data['by_id'] = {film['id']: film for film in data['films']}
+    data['by_richard'] = {film['richard_id']: film for film in data['films'] if film.get('richard_id')}
     return data
 
 
@@ -67,14 +70,18 @@ def integer_arg(name, low, high):
 
 
 @bp.route('/film', strict_slashes=False)
-def index():
+@bp.route('/film/p/<film_id>')
+def index(film_id=None):
     data = load_library()
-    films = data['films']
+    selected_film = data['by_id'].get(film_id) if film_id else None
+    if film_id and not selected_film:
+        abort(404)
+    films = [selected_film] if selected_film else data['films']
     latest = data['awards_through']
     current_year = date.today().year
     options = {
-        'genres': sorted({g for f in films for g in f['genres']}),
-        'languages': sorted({l for f in films for l in f['languages']}),
+        'genres': sorted({g for f in data['films'] for g in f['genres']}),
+        'languages': sorted({l for f in data['films'] for l in f['languages']}),
         'awards': data['award_categories'],
     }
     allowed_awards = {a['id'] for a in options['awards']} | {'any'}
@@ -137,7 +144,8 @@ def index():
     return render_template('films/library.html', data=data, films=shown[(page-1)*36:page*36],
         options=options, filters=filters, total=total, page=page, pages=pages,
         start=(page-1)*36+1 if total else 0, end=min(page*36,total), page_url=page_url,
-        filtered=any(v not in ('',None,0,'selection') for v in filters.values()),
+        filtered=bool(film_id) or any(v not in ('',None,0,'selection') for v in filters.values()),
+        selected_film=selected_film,
         latest=latest, first_fifty=latest-49, current_year=current_year,
         award_name=next((a['name'] for a in options['awards'] if a['id']==award), 'Oscar'),
         decade_counts={d:sum(d<=f['year']<d+10 for f in data['films']) for d in range(1930,current_year+1,10)})

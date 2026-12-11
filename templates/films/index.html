@@ -1,3 +1,4 @@
+{% from 'shared/gallery_save.html' import save_button with context %}
 <!doctype html>
 <html lang="en">
 <head>
@@ -12,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ url_for('static', filename='gallery/gallery.css') }}?v=1">
-  <link rel="stylesheet" href="{{ url_for('static', filename='films/films.css') }}?v=3">
+  <link rel="stylesheet" href="{{ url_for('static', filename='films/films.css') }}?v=4">
   <noscript><style>.top .menu{display:flex;position:static;flex-wrap:wrap;width:auto}.top{flex-wrap:wrap}.menu-btn{display:none}</style></noscript>
   {% include 'shared/analytics.html' %}
 </head>
@@ -97,6 +98,7 @@
                 </dl>
                 <p class="film-note">{{ film.note }}</p>
                 <div class="film-actions"><label class="watched-control" hidden><input type="checkbox" data-watched="{{ film.id }}"><span>Watched<span class="sr-only"> {{ film.title }}</span></span></label><a class="film-source" href="{{ film.origin_source }}" target="_blank" rel="noopener" aria-label="Read about {{ film.title }} and its country and language sources on Wikipedia (opens a new tab)">About the film</a></div>
+                {{ save_button('film', film.gallery_id, compact=true) }}
               </div>
             </article>
           {% endfor %}
