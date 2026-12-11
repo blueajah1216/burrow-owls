@@ -44,7 +44,7 @@ class GalleryHostMiddleware:
             return [b""]
 
         # Old calendar bookmarks and cached links should land on the Gallery.
-        if host in LEGACY_HOSTS and (path == "/music" or path.startswith("/music/") or path.rstrip("/") == "/films"):
+        if host in LEGACY_HOSTS and (path == "/music" or path.startswith("/music/") or path.rstrip("/") in ("/film", "/films") or path.startswith("/film/")):
             destination = "/music/concerts" if path.rstrip("/") == "/music" else path
             return redirect(f"https://{CANONICAL}{destination}" + (f"?{qs}" if qs else ""))
         if host not in HOSTS:
@@ -58,7 +58,7 @@ class GalleryHostMiddleware:
                 clean = path[len("/fineart"):] or "/"
                 return redirect(clean + (f"?{qs}" if qs else ""))
             return self.wsgi(environ, start_response)
-        if path == "/robots.txt" or path.startswith("/static/") or path == "/photography" or path.startswith("/photography/") or path.rstrip("/") == "/films":
+        if path == "/robots.txt" or path.startswith("/static/") or path == "/photography" or path.startswith("/photography/") or path.rstrip("/") in ("/film", "/films") or path.startswith("/film/"):
             return self.wsgi(environ, start_response)
         if path == "/music" or path.startswith("/music/"):
             choir_path = (path.rstrip("/") == "/music/practice" or

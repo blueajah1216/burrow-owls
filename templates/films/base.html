@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101110">
+  <title>{% block title %}Great Films · The Great Gallery{% endblock %}</title>
+  <meta name="description" content="{% block description %}Explore 3,000 great films from 1930 to today, with posters, original languages, genres, audience ratings and Oscar winners.{% endblock %}">
+  <link rel="canonical" href="https://thegreatgallery.art{% block canonical %}/film{% endblock %}">
+  <link rel="icon" href="{{ url_for('static', filename='owl.ico') }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='gallery/gallery.css') }}?v=1">
+  <link rel="stylesheet" href="{{ url_for('static', filename='films/films.css') }}?v=3">
+  <link rel="stylesheet" href="{{ url_for('static', filename='films/library.css') }}?v=1">
+  <noscript><style>.top .menu{display:flex;position:static;flex-wrap:wrap;width:auto}.top{flex-wrap:wrap}.menu-btn{display:none}</style></noscript>
+  {% include 'shared/analytics.html' %}
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="top">
+  <div class="left"><button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="topnav"><span aria-hidden="true">☰</span> Menu</button><a class="brand" href="{{ url_for('fineart.index') }}">The Great <em>Gallery</em><span>FILMS</span></a></div>
+  <nav class="menu" id="topnav" aria-label="Main menu"><a href="{{ url_for('fineart.index') }}">Paintings</a><a href="{{ url_for('photo.index') }}">Photography</a><a href="{{ url_for('music.music_index') }}">Music</a><a href="{{ url_for('films.index') }}">Films</a><a href="{{ url_for('fineart.games') }}">Games</a><a href="{{ url_for('fineart.about') }}">About</a></nav>
+  {% include 'shared/gallery_account.html' %}
+</header>
+<nav class="film-section-nav" aria-label="Film sections"><a href="{{ url_for('films.index') }}" {% if request.endpoint == 'films.index' and not filters.award %}aria-current="page"{% endif %}>All films</a><a href="{{ url_for('films.index', award='any') }}#library" {% if request.endpoint == 'films.index' and filters.award %}aria-current="page"{% endif %}>Oscar winners</a><a href="{{ url_for('films.richard') }}">Richard’s guide</a><a href="{{ url_for('films.selection') }}" {% if request.endpoint == 'films.selection' %}aria-current="page"{% endif %}>About the selection</a></nav>
+<main id="main">{% block content %}{% endblock %}</main>
+<footer class="footer"><a href="{{ url_for('fineart.index') }}">The Great <em>Gallery</em></a><p>A lifetime of cinema. A new place to begin.</p><p class="poster-credit">Film details and audience scores from TMDB and credited film sources. Oscar records through the 2026 ceremony. Poster art belongs to its respective rights holders. <a href="{{ url_for('films.selection') }}">Selection, credits &amp; sources</a></p></footer>
+<script src="{{ url_for('static', filename='fineart/menu.js') }}?v=2"></script><script src="{{ url_for('static', filename='films/library.js') }}?v=1"></script>
+{% include 'shared/gallery_scripts.html' %}
+</body>
+</html>

@@ -8,9 +8,42 @@ for the user's standing direction and public music paths.
 Gallery, and links to account creation and his email for ideas and feature
 requests. It is linked from every collection's navigation.
 
-## Films — Richard's Classic Cinema Guide
+## Film — the cinema library
 
-`https://thegreatgallery.art/films` presents all 165 films from Richard's
+`https://thegreatgallery.art/film` is the main film page, with 3,000 unique
+features released from 1930 through 2026. The charcoal-and-gold library combines
+competitive Oscar-winning features, Richard's 165 classics, audience favourites
+ranked by a vote-weighted TMDB score, and a reserved world-cinema selection.
+Every record has a poster, year, runtime, genres and original language; audience
+scores and vote counts are shown where present. Countries are also displayed.
+
+Search matches titles, original titles, languages, countries, genres and Oscar
+recipients. Combine release years, genre, language, audience score, Oscar
+category and ceremony years. The Best Actor and Best Actress shortcuts each
+include all 50 winners from the 1977–2026 ceremonies. Ceremony years are separate
+from release years. Results paginate at 36 films; normal GET forms and links
+also work without JavaScript, and filter state survives pagination.
+
+- `data/films/library.json`: compiled, offline catalogue; no API key or network
+  metadata requests at runtime. Most new posters load from TMDB's image CDN.
+- `films_build/build_library.py`: deterministic selection and award matching by
+  IMDb ID, using the public TMDB snapshot and DLu's BSD-licensed Oscar records.
+  Inputs are `/private/tmp/gallery-film-library/tmdb.zip` and `oscars.tsv`;
+  download URLs and SHA-256 hashes are in `films_build/library_sources.json`.
+- `films_build/library_supplement.json`: reviewed, source-linked recent Oscar
+  winners and current releases that had stale/incomplete bulk metadata.
+  `supplement_library.py` documents the paced Wikipedia research workflow.
+- `/film/selection`: selection method, rating definitions, award coverage,
+  sources, TMDB attribution and poster credits. A missing audience score stays
+  unavailable; it is never inferred from Oscar wins or replaced by zero.
+- `.venv/bin/python films_build/verify_library.py`: offline data/route checks,
+  including every latest-50 acting ceremony, pagination and redirects.
+- `node films_build/verify_library_browser.cjs`: desktop/mobile browser QA on a
+  disposable local Flask instance at port 5059, using the actual Gallery Host.
+
+### Richard's Classic Cinema Guide
+
+`https://thegreatgallery.art/film/richard` preserves all 165 films from Richard's
 1955–1985 guide, preserving its notes, approximate runtimes, three era chapters,
 and 33 original gold-marked recommendations. Each film lists its production
 country or countries and primary original-release language or languages. Search
@@ -19,6 +52,9 @@ recommendation/watched filters combine. Year
 and film anchors support direct links. The watched checklist is stored only in
 this browser (`gg-cinema-watched-v1`), separately from Gallery account saves.
 The full chronological guide and year links also work without JavaScript.
+Old `/films` URLs permanently redirect to `/film/richard`, preserving queries
+and browser fragments. Existing checklist keys, film IDs and poster paths are
+unchanged. All shared Films navigation now opens `/film`.
 
 - `films.py`, `templates/films/`, `static/films/`: route and responsive dark page.
 - `data/films/films.json`: film content plus individual film/poster source URLs.

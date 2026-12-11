@@ -1,0 +1,59 @@
+{% extends 'films/base.html' %}
+{% block content %}
+{% if not filtered and page == 1 %}
+<section class="hero library-hero" aria-labelledby="film-title">
+  <div class="hero-copy"><p class="eyebrow"><span class="little-frame" aria-hidden="true">▸</span> The cinema library</p><h1 id="film-title">Great <em>Films.</em></h1><p class="hero-years">1930 <span aria-hidden="true">—</span> today</p><p class="hero-intro">Films that stay with you.<br>And a world of stories still to discover.</p><div class="hero-actions"><a class="button" href="#library">Explore the library</a><span>{{ '{:,}'.format(data.films|length) }} films <span class="dot">·</span> Across decades and borders</span></div></div>
+  <div class="hero-art" aria-label="A few films from the library">
+    {% for poster,title,query in [('vertigo-1958.jpg','Vertigo','Vertigo'),('the-godfather-1972.jpg','The Godfather','The Godfather'),('2001-a-space-odyssey-1968.png','2001: A Space Odyssey','2001: A Space Odyssey')] %}<a class="hero-poster hero-poster-{{ loop.index }}" href="{{ url_for('films.index', q=query) }}#library" aria-label="Find {{ title }}"><img src="{{ url_for('static', filename='films/posters/' ~ poster) }}" alt="{{ title }} poster" width="300" height="450"></a>{% endfor %}<p class="hero-caption">Take a seat. Find a story.</p>
+  </div>
+</section>
+<section class="library-paths" aria-labelledby="paths-title"><div class="section-kicker"><h2 id="paths-title">A few ways into cinema</h2><span>Follow your curiosity</span></div><div class="path-grid">
+  <a href="{{ url_for('films.index', award='picture', sort='award-year') }}#library"><span class="eyebrow">The Academy’s biggest prize</span><h3>Best Picture winners</h3><p>Landmark films, year by year.</p><span class="path-action">Explore the winners</span></a>
+  <a href="{{ url_for('films.index', award='actor', award_from=first_fifty, award_to=latest, sort='award-year') }}#library"><span class="eyebrow">{{ first_fifty }}–{{ latest }} ceremonies</span><h3>50 years of Best Actor</h3><p>The films. The roles. The performances.</p><span class="path-action">Find the winning performances</span></a>
+  <a href="{{ url_for('films.index', award='actress', award_from=first_fifty, award_to=latest, sort='award-year') }}#library"><span class="eyebrow">{{ first_fifty }}–{{ latest }} ceremonies</span><h3>50 years of Best Actress</h3><p>Unforgettable performances across generations.</p><span class="path-action">Find the winning performances</span></a>
+</div></section>
+{% endif %}
+<section class="film-library" id="library" aria-labelledby="library-title">
+  <div class="collection-heading"><div><p class="eyebrow">Make a discovery</p><h2 id="library-title">{% if filters.award %}{{ award_name }} <em>winners.</em>{% else %}Find your next <em>great film.</em>{% endif %}</h2></div><a class="richard-link" href="{{ url_for('films.richard') }}">Richard’s personal guide · 165 classics</a></div>
+  <form class="library-filters" method="get" action="{{ url_for('films.index') }}#library" role="search">
+    <div class="library-search"><label for="q">Search the library</label><div><input id="q" name="q" type="search" maxlength="150" value="{{ filters.q }}" placeholder="Film title, Oscar-winning actor, country…"><button class="button" type="submit">Find films</button></div></div>
+    <details class="library-filter-details" open><summary>Filter by genre, language, years &amp; Oscars</summary>
+    <div class="library-filter-row">
+      <label>Genre<select name="genre"><option value="">Every genre</option>{% for genre in options.genres %}<option {{ 'selected' if filters.genre == genre }}>{{ genre }}</option>{% endfor %}</select></label>
+      <label>Original language<select name="language"><option value="">Every language</option>{% for language in options.languages %}<option {{ 'selected' if filters.language == language }}>{{ language }}</option>{% endfor %}</select></label>
+      <label>Release from<input name="from" type="number" inputmode="numeric" min="1930" max="{{ current_year }}" placeholder="1930" value="{{ filters['from'] or '' }}"></label>
+      <label>Release to<input name="to" type="number" inputmode="numeric" min="1930" max="{{ current_year }}" placeholder="{{ current_year }}" value="{{ filters.to or '' }}"></label>
+      <label>Audience score<select name="score"><option value="0">Any score</option>{% for n in [6,7,8,9] %}<option value="{{ n }}" {{ 'selected' if filters.score == n }}>{{ n }}+ / 10 · TMDB</option>{% endfor %}</select></label>
+      <label>Order by<select name="sort">{% for value,label in [('selection','Library selection'),('newest','Newest first'),('oldest','Oldest first'),('title','Title A–Z'),('rating','Audience score'),('oscars','Most Oscar wins'),('award-year','Latest Oscar year')] %}<option value="{{ value }}" {{ 'selected' if filters.sort == value }}>{{ label }}</option>{% endfor %}</select></label>
+    </div>
+    <fieldset class="oscar-filters"><legend>Explore Oscar winners</legend><div class="oscar-filter-row">
+      <label>Award category<select name="award"><option value="">All films</option><option value="any" {{ 'selected' if filters.award == 'any' }}>Any Oscar win</option>{% for award in options.awards %}<option value="{{ award.id }}" {{ 'selected' if filters.award == award.id }}>{{ award.name }}</option>{% endfor %}</select></label>
+      <label>Ceremony from<input name="award_from" type="number" inputmode="numeric" min="1930" max="{{ latest }}" placeholder="Any year" value="{{ filters.award_from or '' }}"></label>
+      <label>Ceremony to<input name="award_to" type="number" inputmode="numeric" min="1930" max="{{ latest }}" placeholder="{{ latest }}" value="{{ filters.award_to or '' }}"></label>
+      <button class="last-fifty" name="period" value="fifty" type="submit">Latest 50 ceremonies</button>
+    </div><p>Oscar years are ceremony years. Best Actor and Best Actress refer to leading roles.</p></fieldset>
+    <div class="filter-actions"><button class="button" type="submit">Apply filters</button><span>Combine release years, language, genre and awards.</span></div>
+    </details>
+  </form>
+  <div class="library-results"><p role="status">{% if total %}{{ start }}–{{ end }} of <strong>{{ '{:,}'.format(total) }} films</strong>{% else %}No films match these filters{% endif %}{% if filters.award_from or filters.award_to %}<span class="result-range"> · {{ filters.award_from or 1930 }}–{{ filters.award_to or latest }} Oscar ceremonies</span>{% endif %}</p>{% if filtered %}<a href="{{ url_for('films.index') }}#library">Clear filters</a>{% else %}<a href="{{ url_for('films.selection') }}">How the library was selected</a>{% endif %}</div>
+  <nav class="decade-links" aria-label="Browse films by decade">{% for decade,count in decade_counts.items() %}<a href="{{ url_for('films.index', **{'from':decade,'to':[decade+9,current_year]|min}) }}#library">{{ decade }}s <span>{{ count }}</span></a>{% endfor %}</nav>
+  <div class="library-grid">
+    {% for film in films %}
+    <article class="library-card" id="{{ film.id }}" aria-labelledby="title-{{ film.id }}">
+      <a class="library-poster" href="{{ film.get('poster_source') or film.source }}" target="_blank" rel="noopener" aria-label="{{ film.title }} poster and source (opens a new tab)"><span class="poster-fallback" aria-hidden="true">{{ film.title }}<small>{{ film.year }}</small></span><img src="{{ film.poster }}" alt="{{ film.title }} movie poster" width="300" height="450" loading="lazy" decoding="async"></a>
+      <div class="library-copy"><p class="library-meta">{{ film.year }} <span>·</span> {{ film.runtime }} min</p><h3 id="title-{{ film.id }}"><a href="{{ film.source }}" target="_blank" rel="noopener">{{ film.title }}</a></h3><p class="library-genre">{{ film.genres|join(' · ') }}</p>
+        <dl class="library-facts"><div><dt>{{ 'Languages' if film.languages|length > 1 else 'Language' }}</dt><dd>{{ film.languages|join(', ') }}</dd></div><div><dt>{{ 'Countries' if film.countries|length > 1 else 'Country' }}</dt><dd>{{ film.countries|join(', ') if film.countries else 'Not recorded' }}</dd></div></dl>
+        <p class="audience-rating">{% if film.rating %}<span aria-hidden="true">★</span> <strong>{{ '%.1f'|format(film.rating) }}</strong><span>/ 10</span><small>TMDB · {{ '{:,}'.format(film.votes) }} votes</small>{% else %}<span class="unrated">Audience score unavailable</span>{% endif %}</p>
+        {% if film.awards %}
+          {% if filters.award and filters.award != 'any' %}<ul class="matching-awards">{% for award in film.matching_awards %}<li><span class="award-diamond" aria-hidden="true">◆</span> {{ award.year }} {{ award.label }}{% if award.recipient %}<span>{{ award.recipient|replace('|', ', ') }}</span>{% endif %}</li>{% endfor %}</ul>{% endif %}
+          <details class="film-awards"><summary>{{ film.awards|length }} Oscar {{ 'win' if film.awards|length == 1 else 'wins' }}</summary><ul>{% for award in film.awards %}<li><a href="https://www.oscars.org/oscars/ceremonies/{{ award.year }}" target="_blank" rel="noopener">{{ award.year }} · {{ award.label }}</a>{% if award.recipient %}<span>{{ award.recipient|replace('|', ', ') }}</span>{% endif %}</li>{% endfor %}</ul></details>
+        {% endif %}
+        <div class="library-card-links"><a href="{{ film.source }}" target="_blank" rel="noopener">Film details &amp; source</a>{% if film.richard_id %}<a href="{{ url_for('films.richard') }}#{{ film.richard_id }}">In Richard’s guide</a>{% endif %}</div>
+      </div>
+    </article>
+    {% else %}<div class="empty-state"><h3>A different way in?</h3><p>Try a shorter title or widen the release and Oscar ceremony years.</p><a class="button" href="{{ url_for('films.index') }}#library">Browse all films</a></div>{% endfor %}
+  </div>
+  {% if pages > 1 %}<nav class="library-pagination" aria-label="Library pages">{% if page > 1 %}<a class="button" href="{{ page_url(page-1) }}">Previous</a>{% else %}<span></span>{% endif %}<span>Page {{ page }} of {{ pages }}</span>{% if page < pages %}<a class="button" href="{{ page_url(page+1) }}">Next</a>{% else %}<span></span>{% endif %}</nav>{% endif %}
+</section>
+<section class="library-colophon"><div><p class="eyebrow">A collection to return to</p><h2>A little more <em>cinema.</em></h2><p>Follow a decade, a language, a favourite genre, or a remarkable performance. This library brings together audience favourites, world cinema, Oscar-winning features, and Richard’s own classics.</p><a href="{{ url_for('films.selection') }}">Read about the selection and sources</a></div><a class="richard-panel" href="{{ url_for('films.richard') }}"><span>Richard’s personal collection</span><h3>165 classics.<br>One thoughtful guide.</h3><p>Explore the original 1955–1985 watchlist, with Richard’s notes and top picks.</p><b>Open Richard’s guide</b></a></section>
+{% endblock %}

@@ -173,14 +173,14 @@ def init_auth(app, db):
     @app.before_request
     def _load_user():
         g.fa_user = None
-        if request.path.startswith(("/fineart", "/photography", "/music", "/films")) and session.get("uid"):
+        if request.path.startswith(("/fineart", "/photography", "/music", "/film")) and session.get("uid"):
             g.fa_user = db.session.get(User, session["uid"])
             if g.fa_user is None:
                 session.pop("uid", None)
 
     @app.context_processor
     def _inject():
-        if not request.path.startswith(("/fineart", "/photography", "/music", "/films")):
+        if not request.path.startswith(("/fineart", "/photography", "/music", "/film")):
             return {}
         user = getattr(g, "fa_user", None)
         ids = gallery_ids(user) if user else {kind: [] for kind in KINDS}

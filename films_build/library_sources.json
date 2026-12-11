@@ -1,0 +1,18 @@
+{
+  "assembled": "2026-12-10",
+  "tmdb": {
+    "source": "https://www.kaggle.com/datasets/asaniczka/tmdb-movies-dataset-2023-930k-movies",
+    "download": "https://www.kaggle.com/api/v1/datasets/download/asaniczka/tmdb-movies-dataset-2023-930k-movies?datasetVersionNumber=1119",
+    "last_updated": "2026-11-13T06:05:46.707Z",
+    "sha256": "d20b15edb590c15b4b3b9345bfc64e718135a3779237b3a95b99d0f4fceb6cc7",
+    "license": "ODC-By",
+    "dataset_version": 1119
+  },
+  "oscars": {
+    "source": "https://github.com/DLu/oscar_data",
+    "download": "https://raw.githubusercontent.com/DLu/oscar_data/main/oscars.csv",
+    "sha256": "3b1d39eedad7303468b83323f51bd1069289a2710ff9873efc4b4298ae1bba78",
+    "license": "BSD-2-Clause"
+  },
+  "supplement": "library_supplement.json stores individually credited source revisions and reviewed metadata for recent films."
+}

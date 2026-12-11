@@ -38,7 +38,7 @@ async function collectionScreenshot(page, filename) {
     await routes(context);
     const page = await context.newPage();
     page.on('pageerror', e => errors.push(e.message));
-    const response = await page.goto(base + '/films');
+    const response = await page.goto(base + '/film/richard');
     assert.equal(response.status(),200);
     await page.locator('#film-filters:visible').waitFor();
     assert.equal(await page.locator(visible).count(),165);
@@ -65,8 +65,8 @@ async function collectionScreenshot(page, filename) {
       return imgs.filter(img => !img.complete || !img.naturalWidth).map(img => img.src);
     });
     assert.deepEqual(images,[],'Broken posters');
-    assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://thegreatgallery.art/films');
-    assert.equal(await page.locator('.gg-login').getAttribute('href'),'/login?next=/films');
+    assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),'https://thegreatgallery.art/film/richard');
+    assert.equal(await page.locator('.gg-login').getAttribute('href'),'/login?next=/film/richard');
     await width(page);
     await page.screenshot({path:artifacts+'/films-desktop.png'});
     await collectionScreenshot(page, 'collection-desktop.png');
@@ -121,7 +121,7 @@ async function collectionScreenshot(page, filename) {
     assert(await page.locator('#year-1985').isVisible());
     for (const size of [{width:390,height:844},{width:320,height:780},{width:768,height:1024}]) {
       await page.setViewportSize(size);
-      await page.goto(base+'/films');
+      await page.goto(base+'/film/richard');
       await page.locator('#film-filters:visible').waitFor();
       await width(page);
       await page.screenshot({path:artifacts+`/films-${size.width}.png`});
@@ -141,7 +141,7 @@ async function collectionScreenshot(page, filename) {
     const nojs = await browser.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});
     await routes(nojs);
     const fallback = await nojs.newPage();
-    await fallback.goto(base+'/films');
+    await fallback.goto(base+'/film/richard');
     assert.equal(await fallback.locator(visible).count(),165);
     assert.equal(await fallback.locator('.film-origin').count(),165);
     assert.equal(await fallback.locator('.watched-control:visible').count(),0);
@@ -155,7 +155,7 @@ async function collectionScreenshot(page, filename) {
     await blocked.addInitScript(() => Object.defineProperty(window,'localStorage',{get(){throw new Error('Storage unavailable');}}));
     const privatePage = await blocked.newPage();
     privatePage.on('pageerror', e=>errors.push(e.message));
-    await privatePage.goto(base+'/films');
+    await privatePage.goto(base+'/film/richard');
     await privatePage.locator('#storage-notice:visible').waitFor();
     await privatePage.locator('[data-watched="east-of-eden-1955"]').check();
     assert.equal(await privatePage.locator('#watched-count').textContent(),'1');
